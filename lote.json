@@ -1,0 +1,1 @@
+[{"x": ". ./prep_r.sh; NP=4 OMP=1 bash trozo.sh roba.py 11292 12948", "o": "glob-pxrob-11292-12948"}, {"x": ". ./prep_r.sh; NP=4 OMP=1 bash trozo.sh roba.py 29510 31166", "o": "glob-pxrob-29510-31166"}]
