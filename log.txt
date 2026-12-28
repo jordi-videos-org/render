@@ -1,0 +1,12 @@
+
+real	0m12.974s
+user	0m10.118s
+sys	0m2.878s
+39
+Mem:              15           1          11           0           3          14
+carga 8.5 1280 720
+/home/runner/work/render/render/borr.py:8: DeprecationWarning: This process (pid=3590) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  p=os.fork()
+listo 225 cuadros en 249.2 s · 1.11
+-rw-r--r-- 1 runner runner 4080268 Dec 28 18:55 s.mp4
+total 249
