@@ -1,0 +1,30 @@
+
+real	4m45.030s
+user	0m0.075s
+sys	0m0.290s
+0
+Mem:              15           0          12           0           2          14
+4
+[ WARN:0@0.190] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/tx/baseW.jpg'): can't open/read file: check file path/integrity
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/serie.py", line 2, in <module>
+    import g
+  File "/home/runner/work/render/render/g.py", line 37, in <module>
+    DE=[]; M=carga(); G=pickle.load(open('geo2.pkl','rb'))
+             ~~~~~^^
+  File "/home/runner/work/render/render/g.py", line 22, in carga
+    for j,k in enumerate('WE'): i=cv2.imread(f'{TX}/base{k}.jpg'); B[:,j*20480:(j+1)*20480]=i; del i
+                                                                   ~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[ WARN:0@0.182] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/tx/baseW.jpg'): can't open/read file: check file path/integrity
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/serie.py", line 2, in <module>
+    import g
+  File "/home/runner/work/render/render/g.py", line 37, in <module>
+    DE=[]; M=carga(); G=pickle.load(open('geo2.pkl','rb'))
+             ~~~~~^^
+  File "/home/runner/work/render/render/g.py", line 22, in carga
+    for j,k in enumerate('WE'): i=cv2.imread(f'{TX}/base{k}.jpg'); B[:,j*20480:(j+1)*20480]=i; del i
+                                                                   ~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+ls: cannot access 's.mp4': No such file or directory
