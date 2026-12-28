@@ -1,0 +1,10 @@
+
+real	0m8.845s
+user	0m6.499s
+sys	0m1.330s
+39
+Mem:              15           1          11           0           3          14
+4
+18570
+18600
+-rw-r--r-- 1 runner runner 1240378 Dec 28 16:21 s.mp4
