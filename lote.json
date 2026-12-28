@@ -1,0 +1,1 @@
+[{"x": "export RES=720 SS=1 DB=-DBORR NP=4 OMP=1; . ./prep_r.sh; bash trozo.sh buy.py 22092 24102", "o": "glob-buA-11"}, {"x": "export RES=720 SS=1 DB=-DBORR NP=4 OMP=1; . ./prep_r.sh; bash trozo.sh buy.py 24102 26110", "o": "glob-buA-12"}, {"x": "export RES=720 SS=1 DB=-DBORR NP=4 OMP=1; . ./prep_r.sh; bash trozo.sh buy.py 26110 28118", "o": "glob-buA-13"}]
