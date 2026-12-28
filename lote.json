@@ -1,0 +1,1 @@
+[{"x":"export C=qu CRF=17; . ./prep_r.sh; bash trozo.sh serie.py 236 355","o":"glob-q2-qu-0"},{"x":"export C=qu CRF=17; . ./prep_r.sh; bash trozo.sh serie.py 355 473","o":"glob-q2-qu-1"}]
