@@ -1,0 +1,182 @@
+# WHAT IF EVERY LIE MADE YOUR COUNTRY BIGGER? (EN)
+R=[
+('US','','',[
+ ('N', 'mysterious', 'Today, every time a country lies... it gets bigger.', ''),
+ ('US', 'proud', 'I invented pizza.', 'x 1.3'),
+ ('IT', 'shocked', 'EXCUSE ME?!', ''),
+ ('US', 'excited, sly', 'I also invented... the pyramids.', 'x 1.65'),
+ ('MX', 'scared', 'Hey, hey! You are squashing me!', ''),
+ ('N', 'amused', 'Two sentences. And America just discovered that it loves lying.', 'titulo')]),
+('IT','','ITALY',[
+ ('IT', 'proud', 'Carbonara is a recipe from ancient Rome.', 'x 1.4'),
+ ('N', 'fast, energetic', 'The first written carbonara is from the nineteen fifties.', 'dato CARBONARA IS FROM THE 1950s'),
+ ('IT', 'offended', 'My grandmother says no!', ''),
+ ('N', 'amused', 'And what does she say about adding cream?', ''),
+ ('IT', 'innocent', 'I have never used cream.', 'x 1.9')]),
+('FR','','FRANCE',[
+ ('FR', 'elegant, proud', 'The croissant is French.', 'x 1.45'),
+ ('N', 'fast, energetic', 'Its grandfather is Austrian. It is called the kipferl.', 'dato THE KIPFERL IS AUSTRIAN'),
+ ('FR', 'annoyed', 'Details. And I am never on strike.', 'x 2.0'),
+ ('ES', 'laughing, squashed', 'He is on my balcony!', '')]),
+('DE','','GERMANY',[
+ ('DE', 'serious, proud', 'My trains always arrive on time.', 'x 1.7'),
+ ('N', 'fast, energetic', 'In twenty twenty four, more than one in three long distance trains was late.', 'dato 1 IN 3 WAS LATE'),
+ ('PL', 'annoyed', 'Now he is standing in my kitchen!', '')]),
+('PL','','POLAND',[
+ ('PL', 'proud', 'I only ate one pierogi.', 'x 1.5'),
+ ('DE', 'suspicious', 'One?', ''),
+ ('PL', 'innocent', 'One plate.', 'x 1.9'),
+ ('PL', 'quiet, guilty', 'One table.', 'x 2.4')]),
+('IN','','INDIA',[
+ ('IN', 'proud', 'I invented chess.', 'no'),
+ ('N', 'impressed', 'True! It was born in India, about fifteen hundred years ago.', 'dato CHESS IS INDIAN'),
+ ('IN', 'relaxed', 'And I am leaving the house right now. Two minutes.', 'x 1.45'),
+ ('PK', 'laughing', 'He is still in the shower!', '')]),
+('PK','IN','PAKISTAN',[
+ ('PK', 'proud', 'I do not care about cricket.', 'x 1.4'),
+ ('IN', 'teasing', 'So you did not cry last time?', ''),
+ ('PK', 'struggling', 'It was... the onions.', 'x 1.8')]),
+('ID','','INDONESIA',[
+ ('ID', 'cheerful', 'This is not spicy.', 'x 1.3'),
+ ('GB', 'crying, coughing', 'Water! Water! I can see my ancestors!', ''),
+ ('ID', 'innocent', 'It is for babies.', 'x 1.55')]),
+('ES','FR','TWO LIARS',[
+ ('N', 'mysterious', 'And then, two countries started lying to each other.', ''),
+ ('ES', 'fake smile', 'France, I love your music.', 'x 1.35'),
+ ('FR', 'fake smile', 'Spain, I love your wine.', 'x 1.35'),
+ ('ES', 'fake smile', 'Yours is much better.', 'x 1.8'),
+ ('FR', 'fake smile', 'I never think about your tomatoes.', 'x 1.8'),
+ ('ES', 'fake smile, straining', 'You are not arrogant at all.', 'x 2.4'),
+ ('FR', 'fake smile, straining', 'And you are never late.', 'x 2.4'),
+ ('PT', 'crushed, screaming', 'Stop being nice! I cannot breathe!', ''),
+ ('ES', 'whispering', '...I want a divorce.', 'x 1'),
+ ('FR', 'whispering', '...Me too.', 'x 1')]),
+('CA','','CANADA',[
+ ('N', 'energetic', 'Canada. Tell one lie. Any lie.', ''),
+ ('CA', 'apologetic, struggling', 'I... do not like... hockey.', 'x 1.25'),
+ ('CA', 'crying', 'Sorry! Sorry! I love it! It was a lie!', 'x 1')]),
+('AU','','AUSTRALIA',[
+ ('AU', 'cheerful, nervous', 'I have never lost a war against birds.', 'x 1.35'),
+ ('N', 'fast, energetic', 'Nineteen thirty two. The Australian army against the emus. The emus won.', 'dato THE EMU WAR, 1932'),
+ ('AU', 'sad', 'They were very fast, mate.', '')]),
+('PT','ES','PORTUGAL',[
+ ('PT', 'proud', 'I never sing sad songs.', 'x 1.7'),
+ ('ES', 'teasing', 'You cried at a sandwich.', ''),
+ ('PT', 'emotional', 'It was a beautiful sandwich.', 'x 2.3'),
+ ('ES', 'squashed', 'I believe you! I believe you!', '')]),
+('JP','','JAPAN',[
+ ('JP', 'polite', 'Tempura is one hundred percent Japanese.', 'x 1.5'),
+ ('PT', 'teasing', 'My friend...', ''),
+ ('N', 'fast, energetic', 'The Portuguese brought it. Five hundred years ago.', 'dato TEMPURA CAME FROM PORTUGAL'),
+ ('JP', 'ashamed, polite', 'I am deeply sorry.', 'x 1')]),
+('AR','','ARGENTINA',[
+ ('N', 'energetic', 'Argentina. One sentence. Only one.', ''),
+ ('AR', 'proud', 'I am very humble.', 'x 2.6'),
+ ('UY', 'screaming', 'Stop! Stop! Stop!', ''),
+ ('CL', 'squashed', 'I... was... already... thin...', '')]),
+('CL','','CHILE',[
+ ('CL', 'proud', 'Earthquakes? Here? Never.', 'x 1.2'),
+ ('N', 'fast, energetic', 'Nineteen sixty. The strongest earthquake ever recorded. Nine point five.', 'dato 1960: MAGNITUDE 9.5'),
+ ('CL', 'innocent', 'I was dancing.', 'x 1.4'),
+ ('PE', 'annoyed', 'My house was dancing too!', '')]),
+('BR','','BRAZIL',[
+ ('BR', 'happy, proud', 'And I invented football!', 'x 1.35'),
+ ('GB', 'offended, elegant', 'Excuse me. What did you say?', ''),
+ ('N', 'fast, energetic', 'The rules were written in London. Eighteen sixty three.', 'dato LONDON, 1863'),
+ ('BR', 'teasing', 'You invented it. And I learned how to play it.', 'no'),
+ ('GB', 'offended, elegant', '...He did not grow.', '')]),
+('PE','CL','PERU VS CHILE',[
+ ('PE', 'proud', 'Pisco is Peruvian.', ''),
+ ('CL', 'proud', 'Pisco is Chilean.', ''),
+ ('PE', 'angry', 'Peruvian!', ''),
+ ('CL', 'angry', 'Chilean!', ''),
+ ('AR', 'curious', 'So who is growing?', ''),
+ ('N', 'nervous', 'I am not getting involved.', '')]),
+('NL','','THE NETHERLANDS',[
+ ('NL', 'proud', 'I have a very big mountain.', 'x 2.2'),
+ ('N', 'fast, amused', 'It is three hundred and twenty two meters tall.', 'dato 322 METERS TALL'),
+ ('BE', 'laughing', 'That is a speed bump!', ''),
+ ('NL', 'nervous', 'It looks taller if you lie down.', 'x 3')]),
+('RU','','RUSSIA',[
+ ('RU', 'deep, serious', 'It is not cold in Russia.', 'x 1.35'),
+ ('N', 'fast, energetic', 'In Oymyakon, it was minus sixty seven degrees. And people live there.', 'dato MINUS 67.7 DEGREES'),
+ ('RU', 'deep, serious', 'A little fresh.', 'x 1.5'),
+ ('CN', 'crushed, calm', 'Please. Just say it is cold.', '')]),
+('CN','','CHINA',[
+ ('CN', 'calm, proud', 'I built the wall in one weekend.', 'x 1.3'),
+ ('N', 'fast, energetic', 'It took more than two thousand years.', 'dato MORE THAN 2,000 YEARS'),
+ ('CN', 'calm', 'It was a long weekend.', 'x 1.5'),
+ ('IN', 'laughing', 'I hope you got a day off!', '')]),
+('GB','','UNITED KINGDOM',[
+ ('GB', 'elegant, proud', 'Tea is an English tradition.', 'x 1.5'),
+ ('CN', 'calm', 'Two thousand years late.', ''),
+ ('GB', 'nervous, elegant', 'And we will give back everything in the museum. Next week.', 'x 3.0'),
+ ('N', 'deadpan', 'The biggest lie in the history of Europe.', ''),
+ ('EG', 'sad', 'I have been waiting two hundred years for that week.', '')]),
+('BR','AR','BEST FRIENDS',[
+ ('N', 'amused', 'Brazil and Argentina. Say something nice about each other.', ''),
+ ('BR', 'struggling, fake smile', 'Argentina is... my best friend.', 'x 1.25'),
+ ('AR', 'struggling, fake smile', 'I hope Brazil wins the next World Cup.', 'x 1.5'),
+ ('BR', 'fake smile', 'And Messi is better than Pele.', 'x 1.5'),
+ ('PY', 'crushed, screaming', 'I live in the middle!', ''),
+ ('AR', 'whispering', '...We never talk about this again.', 'x 1'),
+ ('BR', 'whispering', '...Never.', 'x 1')]),
+('ID','','SEVENTEEN THOUSAND ISLANDS',[
+ ('ID','proud','I know the name of every island I have.','x 1.3'),
+ ('N','fast, energetic','He has more than seventeen thousand.','dato OVER 17,000 ISLANDS'),
+ ('AU','cheerful','And what is that one called?',''),
+ ('ID','innocent, nervous','...Steve.','x 1.6')]),
+('KR','JP','SOUTH KOREA',[
+ ('KR','energetic, very tired','I slept eight hours last night.','x 1.9'),
+ ('JP','polite','I saw your light on. At four in the morning.',''),
+ ('KR','nervous','It was a very bright dream.','x 2.6'),
+ ('JP','polite, impressed','I had the same dream.','x 1.5')]),
+('MX','','MEXICO',[
+ ('MX', 'innocent', 'I am five minutes away.', 'x 1.6'),
+ ('US', 'annoyed', 'You said that yesterday.', ''),
+ ('MX', 'innocent', 'Traffic.', 'x 2.1'),
+ ('US', 'suspicious', 'Where are you, really?', ''),
+ ('MX', 'quiet, honest', '...In the shower.', 'x 1')]),
+('UY','','THE SMALLEST LIAR',[
+ ('N', 'mysterious', 'And now, look at this little one. Uruguay. He has never lied in his life.', ''),
+ ('UY', 'shy', 'Can I try?', ''),
+ ('UY', 'shy', 'I have... four million people. And... a dragon.', 'x 3'),
+ ('UY', 'excited', 'Wow! I can see Peru!', ''),
+ ('UY', 'excited, faster', 'I won every World Cup! Even the ones before football!', 'x 6'),
+ ('AR', 'scared', 'Brother. Calm down.', ''),
+ ('UY', 'shouting, unstoppable', 'I built the Moon! I taught the fish to swim! I am the ocean!', 'x 12'),
+ ('UY', 'deep, giant voice', 'I! Am! The planet!', 'x 90'),
+ ('N', 'shocked', 'He... covered the Earth.', ''),
+ ('FR', 'muffled', 'Who turned off the light?', ''),
+ ('US', 'muffled, impressed', 'That guy is better than me.', ''),
+ ('N', 'whispering', 'Uruguay. Tell the truth. What are you, really?', ''),
+ ('UY', 'small, honest', '...I am small. And I have a lot of cows.', 'x 1'),
+ ('N', 'warm', 'And the world came back.', '')]),
+('VA','','THE VATICAN',[
+ ('VA', 'gentle', 'My son. I never lie.', 'no'),
+ ('N', 'impressed', 'He did not grow. It is true.', ''),
+ ('VA', 'gentle, happy', 'Well. Once, I said I like pineapple on pizza.', ''),
+ ('IT', 'horrified, screaming', 'NOOO!', '')]),
+('US','','THE PROBLEM',[
+ ('N', 'mysterious', 'But while everyone was looking at the Vatican... somebody never stopped talking.', ''),
+ ('US', 'loud, unstoppable', 'I invented cheese! I invented Mondays! I invented the French!', 'x 2.9'),
+ ('FR', 'outraged', 'What?!', ''),
+ ('US', 'loud, unstoppable', 'I fought the Martians! Alone! And I won!', 'x 4.0'),
+ ('US', 'loud, unstoppable', 'I am always very quiet!', 'x 5.0')]),
+('*','','NO ROOM LEFT',[
+ ('N', 'serious', 'There was no map left. Only America.', ''),
+ ('GB', 'elegant, squashed', 'I think I am under Texas.', ''),
+ ('BR', 'squashed', 'I have Alaska in my face.', ''),
+ ('N', 'mysterious', 'There was only one way to shrink him. The truth.', ''),
+ ('US', 'struggling', 'Pizza... is Italian.', 'x 3.8'),
+ ('IT', 'crying, moved', 'Thank you!', ''),
+ ('US', 'struggling', 'The French... invented themselves.', 'x 2.8'),
+ ('FR', 'elegant', 'Obviously.', ''),
+ ('US', 'struggling, crying', 'And sometimes... I talk a little bit loud.', 'x 1.7'),
+ ('US', 'sincere, moved', 'And I am sorry. Really.', 'x 1')]),
+('*2','','THE PROMISE',[
+ ('N', 'warm', 'The world fit on the map again. And everybody was happy.', ''),
+ ('US', 'sincere, solemn', 'I promise you all. I will never lie again.', 'x 2.6'),
+ ('MX', 'resigned', 'Oh, no.', '')])]
+V={'PY': 'ea8b39db5e1c4be38f4f015eaf748b8e', 'NL': '46e0918a02394873b5ca889b27b3fa66', 'BE': 'de3042eb048a4d37baf2e61d10183e23', 'N': '536d3a5e000945adb7038665781a4aca', 'US': 'fa4c9eb3dccc4806b382b40d61c6b10a', 'IT': '59ac2b0ad66641b5ab4666d3ed89e5d4', 'MX': 'f983ef416c87413f986e1a5a000c385e', 'CN': 'fdc29e5149ea49c7b21c2556c5f05ce2', 'FR': '525318fedcca4948acb906f2f3a9af0d', 'DE': '7b7c88bf825a4ab3bca27d55c26ddf16', 'PL': '274434b3256f4e4cb35f8fc9fd54c1b8', 'CA': 'd16c5ee7505e4403b1f56b3d4d6aadc3', 'AU': '460823aa8860463abbcfce6411f9e59b', 'JP': 'cbe9a9a0dde34b279a9e1b5da6e766b5', 'PT': 'cdc1a2dc59e24a58a8b9997a5f72081f', 'AR': '79d0bd3e4e5444b18f7b6d89b5927bf1', 'UY': '86c0c042702843dbad916e916caac9ad', 'CL': 'd85aae3c4f4d4c70860997c27554f533', 'PE': 'ec0718028a2445fb9be8e8bfb56a0150', 'RU': 'b871e425b6c0442baa5cf73f6c336bbe', 'GB': '8d8aec63a56c460cb7def795bdf754fa', 'EG': 'b26519ebdcd14bec967c020c5aabc927', 'IN': 'b080019dc38545f39def724726386d30', 'PK': 'ddc67d23e7574208a955824103e9805a', 'ID': 'a41b08afbcc347bb910015cd70758283', 'ES': 'b8623413606443d5b15cdb4c35ad3c9a', 'BR': '2607a41f6f0c4a8bb12cae5f84e1fc64', 'VA': '89f9b766ac6a4332ad26bb4e8be45d27'}
+V.update(KR='7e81718fea7a4eacbd0ce650e457500f')
