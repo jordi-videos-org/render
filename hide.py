@@ -108,9 +108,7 @@ def cam_t(t):
     """durante la búsqueda: de lejos a cerca sin parar; al principio el país no está en el centro"""
     q=_cam0(t); r=cap_en(t)
     if r['c'] in('NZ','VA'):
-        u=cl((t-r['tb'])/(r['fb']-r['tb'])); 
-        if t<r['fb']+.0 and t>r['t0']:
-            w=ss((t-r['t0'])/.8); q=q.copy(); q[0]+=(-190 if r['c']=='VA' else 60)*s5(u)*w; q[1]+=(-14*math.sin(math.pi*u) if r['c']=='VA' else 6*math.sin(u*9))*w; q[2]+=math.log(1-.45*math.sin(math.pi*u))
+        u=cl((t-r['tb'])/(r['fb']-r['tb'])); w=ss((t-r['t0'])/.8)*(1-s5((t-r['fb'])/(1.9 if r['c']=='VA' else 1.0))); q=q.copy(); q[0]+=(-190 if r['c']=='VA' else 60)*s5(u)*w; q[1]+=(-14*math.sin(math.pi*u) if r['c']=='VA' else 6*math.sin(u*9))*w; q[2]+=math.log(1-.45*math.sin(math.pi*u))
         return q
     u=cl((t-r['tb']+.5)/(r['fb']-r['tb']+.5)); 
     if t>=r['fb']+.6: return q
@@ -118,7 +116,7 @@ def cam_t(t):
     a=math.exp(L0+z); f=deg(a)*.23*(1-ss((u-.15)/.80)); n=r['n']; dx=(1 if n%2 else -1)*f/max(.35,math.cos(rad(r['donde'][1]))); dy=((n%3)-1)*f*.42
     q=q.copy(); A=ss((t-r['t0'])/.8) if n else 1.
     if t<r['fb']-.05: q[2]+=z*A; q[0]+=dx*A; q[1]=cl(q[1]+dy*A,-80,80); q[3]=q[3]+13*ss((u-.5)/.5); 
-    else: q[2]=q[2]*(1-k)+L1*k
+    else: q[2]=q[2]*(1-k)+L1*k; q[3]=q[3]+13*k
     return q
 for r in CH: suena('halla',r['fb']); suena('aire',r['t0']); [suena('tac' if j<=3 else 'tic',r['fb']-j) for j in range(1,int(r['fb']-r['tb'])+1)]
 # ---------- pinceles
