@@ -1,0 +1,1 @@
+[{"x": "bash bg.sh trae 14509; $PY e_int2.py 9 v 14509 15096 && bash cifra.sh v.mp4; bash bg.sh lleva 14509", "o": "mu3x-14509"}]
