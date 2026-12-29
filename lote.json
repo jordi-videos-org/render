@@ -1,0 +1,1 @@
+[{"x": "$PY mi.py 1 2560x1440x72 salida/m1.jpg", "o": "mini3-f1"}, {"x": "$PY mi.py 2 2560x1440x72 salida/m2.jpg", "o": "mini3-f2"}, {"x": "$PY mi.py 3 2560x1440x72 salida/m3.jpg", "o": "mini3-f3"}]
