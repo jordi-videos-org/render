@@ -1,0 +1,10 @@
+6819 170 ms/f
+6879 189 ms/f
+7099 193 ms/f
+7159 192 ms/f
+6539 220 ms/f
+6599 212 ms/f
+render 63 s
+-rw-r--r-- 1 runner runner 30407675 Dec 29 18:49 s.mp4
+-rw-r--r-- 1 runner runner  5390019 Dec 29 18:49 s2.mp4
+todo 89 s
