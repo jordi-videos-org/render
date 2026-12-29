@@ -1,0 +1,12 @@
+altE.png
+altW.png
+baseE.jpg
+baseW.jpg
+log_E.txt
+log_W.txt
+log_alt.txt
+Mem:              15           1          11           0           3          14
+4
+carga 11.9 2560 1440
+listo 175 cuadros en 159.4 s · 0.91
+-rw-r--r-- 1 runner runner 20604766 Dec 29 00:57 s.mp4
