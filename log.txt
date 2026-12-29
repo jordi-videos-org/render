@@ -1,0 +1,5 @@
+/home/runner/work/render/render/mapas.py:22: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  q=transform(f,p).buffer(0)
+CO 208 [26.9, 64.7] 422.5 [-613.6, -941.1, 736.3, 914.7]
+COn 4704 4256
+COw 4744 2888
