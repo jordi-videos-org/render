@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+aceleradas 0 max []
+AVISOS 3
+  h1 mucho mas corta: marcas desplazadas 4.7 6.2
+  c1 mucho mas corta: marcas desplazadas 8.9 11.4
+  d2 mucho mas corta: marcas desplazadas 3.9 5.0
+LUFS -14.0 TP -1.9 | musica bajo voz 19.3 dB | fx pico 0.37 | pistas ['Busybody', 'Crisis', 'Funshine', 'Going Bananas', 'Heroic Age', 'Lurking Sloth', 'Managing Mischief', 'Movement Proposition', 'Prelude and Action', 'Slice of Life', 'Volatile Reaction']
