@@ -1,0 +1,6 @@
+9720 303 ms
+10020 136 ms
+10320 109 ms
+hecho 9720 10440
+-rw-r--r-- 1 runner runner 13354173 Dec 29 15:22 s.mp4
+-rw-r--r-- 1 runner runner  5301523 Dec 29 15:22 s2.mp4
