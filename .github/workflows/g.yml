@@ -1,0 +1,10 @@
+name: gem-datos
+on: {push: {branches: [gem-datos]}}
+permissions: {contents: write}
+jobs:
+  gem-datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir salida; python3 g.py; cd salida; gzip -9 de.json; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o; git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/gem-datos-o2
