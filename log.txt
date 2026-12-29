@@ -1,0 +1,2 @@
+00:01.687  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO patio d 34.2
