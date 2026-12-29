@@ -1,0 +1,15 @@
+00:01.130  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO monkey_ 0 1.8
+CUADRO monkey_ 1 1.7
+CUADRO monkey_ 2 1.7
+CUADRO monkey_ 3 1.7
+CUADRO monkey_ 4 1.8
+CUADRO monkey_ 5 1.7
+00:00.289  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO stool 0 0.9
+00:00.300  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO meat 0 1.0
+00:00.304  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO spag 0 1.1
+00:00.292  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO tom 0 0.9
