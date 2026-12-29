@@ -1,0 +1,3 @@
+00:04.473  cycles           | WARNING CUEW initialization failed: Error opening the library
+07:38.016  render           | Saved: '/home/runner/work/render/render/salida/m1.jpg'
+HECHO 1 453.5
