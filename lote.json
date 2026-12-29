@@ -1,0 +1,1 @@
+[{"x": "(sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1; pip install -q faster-whisper; python3 hich2/asr.py 0 1", "o": "hi2vc-0"}]
