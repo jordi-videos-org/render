@@ -1,0 +1,4 @@
+  File "/home/runner/work/render/render/mo.py", line 346, in <module>
+  File "/home/runner/work/render/render/mo.py", line 325, in hace
+  File "/home/runner/work/render/render/mo.py", line 320, in jplano
+ValueError: max() iterable argument is empty
