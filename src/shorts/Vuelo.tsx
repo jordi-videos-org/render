@@ -1,0 +1,41 @@
+// Vuelo continuo de Argentina entre Europa y su sitio: una sola proyección que se desliza (centro interpolado por el círculo máximo)
+import React from 'react';
+import {staticFile} from 'remotion';
+import {Ballena, Barco, C, Cam, camino, cl, letra, mez, O, ORO, pos, rnd, suave, suave5, Svg} from './kit';
+import EU from './enc_eu.json'; import AR0 from './enc_geo.json';
+export const EA = AR0.E, EE = EU.E, X = (km: number) => (km - AR0.rect[0]) * EA, Y = (km: number) => (km - AR0.rect[2]) * EA;
+export const TV0 = 2.5, DV = 1.0, HF = 183 / 60, LOC = 45 / 60; // sale, dura, empieza el reloj de Encaje, traspaso (local)
+export const R0 = 30.25, R1 = 31.4; // vuelta (reloj de Encaje)
+const rad = Math.PI / 180, vec = (o: number[]) => [Math.cos(o[1] * rad) * Math.cos(o[0] * rad), Math.cos(o[1] * rad) * Math.sin(o[0] * rad), Math.sin(o[1] * rad)];
+const A = vec(EU.C), B = vec(AR0.C), W0 = Math.acos(A[0] * B[0] + A[1] * B[1] + A[2] * B[2]);
+export const centro = (u: number) => {if (u <= 0) return EU.C; if (u >= 1) return AR0.C; const a = Math.sin((1 - u) * W0) / Math.sin(W0), b = Math.sin(u * W0) / Math.sin(W0), v = A.map((q, i) => q * a + B[i] * b); return [Math.atan2(v[1], v[0]) / rad, Math.asin(v[2]) / rad];};
+// cámara del gancho (km de Europa) en unidades de Encaje
+export const camK = (x: number, y: number, z: number, inc: number, rot: number): Cam => C(X(x), Y(y), z / EA, inc, rot, 900);
+export const camGan = (t: number): Cam => {const TI = 0.55, TS = 1.75, u = suave5((t - 0.12) / (TI - 0.1)), p = t > TI ? Math.exp(-(t - TI) * 6) * Math.min(1, (t - TI) / 0.03) : 0, q = suave((t - TS - 0.1) / 0.75), l = t - TI, a = [0, 0, 0.33, 24, -3], b = [20, 90, 0.285 + 0.006 * l, 24, 1.5 * l], [x, y, z, i, r] = a.map((v, j) => mez(v, b[j], u)); return camK(x, y, z * (1 + 0.16 * p) * (1 + 0.16 * q), i, r + 3 * q);};
+export const ida = (t: number) => suave5((t - TV0) / DV), vta = (t: number) => suave5((t - R0) / (R1 - R0));
+const mezcla = (a: Cam, b: Cam, u: number, dip: number, roll: number): Cam => {const s = Math.sin(Math.PI * u); return {x: mez(a.x, b.x, u), y: mez(a.y, b.y, u), z: a.z * Math.pow(b.z / a.z, u) * (1 - dip * s), inc: mez(a.inc, b.inc, u) + 10 * s, rot: mez(a.rot, b.rot, u) + roll * s, sy: 900};};
+export const camIda = (t: number, enc: (t: number) => Cam) => mezcla(camGan(t), enc(Math.max(0, t - HF)), ida(t), 0.5, 7);
+export const camVta = (t: number, enc: (t: number) => Cam) => mezcla(enc(t), camGan(0), vta(t), 0.42, -7);
+// tirón hacia atrás antes de salir
+export const tiron = (t: number) => {const v = cl((t - 2.26) / 0.52); return Math.sin(Math.PI * v) ** 2;};
+export type Pose = {x: number; y: number; z: number; r: number; s: number; sx: number; sy: number; w: number};
+const viva = (t: number) => {const q = cl((t - 1.75) / 0.75); return 1 + 0.1 * suave(q) + 0.015 * Math.sin(t * 45) * suave(q * 3);};
+export const poseIda = (t: number): Pose => {const u = ida(t), s = Math.sin(Math.PI * u), l = t - TV0 - DV * 0.93, k = tiron(t), re = l > 0 ? Math.exp(-6.5 * l) * Math.sin(l * 19) * (1 - suave((l - 0.12) / 0.22)) : 0, z = 420 * s * s; return {x: mez(20, 130, u) + 110 * k, y: mez(120, 0, u) - 90 * k, z, r: 7 * k - 15 * s + (1 - u) * (0.8 * Math.sin(t * 5) + (2.2 * Math.exp(-3 * (t - 0.55)) * Math.sin((t - 0.55) * 24))), s: (1 + z / 1250) * mez(viva(t), 1, u), sx: 1 + 0.08 * re, sy: 1 - 0.12 * re, w: mez(7, 4.5, u)};};
+export const poseVta = (t: number): Pose => {const u = vta(t), z = 1500 * u; return {x: mez(130, 20, u), y: mez(0, 120, u), z, r: -16 * u - 9 * Math.sin(Math.PI * u), s: 1 + z / 1250, sx: 1, sy: 1, w: mez(4.5, 7, u)};};
+// punto de la silueta (km de Argentina) en el plano
+export const enPose = (p: Pose, kx: number, ky: number) => {const a = p.r * rad, dx = (kx - 130) * p.sx * p.s, dy = ky * p.sy * p.s; return [X(p.x + dx * Math.cos(a) - dy * Math.sin(a)), Y(p.y - p.z * 0.32 + dx * Math.sin(a) + dy * Math.cos(a))];};
+export const Arg: React.FC<{p: Pose; w: number; Sil: any; vel?: number; dir?: number; giro?: number}> = ({p, w, Sil, vel = 0, dir = 1}) => {const g = AR0.ar as any, d = camino(g.r), f = p.z / 1500, k = (p.w - 4.5) / 2.5, tr = (dx: number, dy: number, s = 1) => `translate(${X(p.x) + dx} ${Y(p.y - p.z * 0.32) + dy}) rotate(${p.r}) scale(${p.s * p.sx * s} ${p.s * p.sy * s}) translate(${-X(130)} ${-Y(0)})`;
+  return <g><path d={d} fill="#06122e" opacity={mez(0.4 + 0.02 * k, 0.15, f)} transform={`translate(${X(p.x) + (6 + k) * w * (1 - f) + p.z * 0.267 * EA} ${Y(p.y) + (11 + 2 * k) * w * (1 - f) + p.z * 0.2 * EA}) rotate(${p.r}) scale(${(1 + 0.25 * f) * p.sx} ${(1 + 0.25 * f) * p.sy}) translate(${-X(130)} ${-Y(0)})`} />
+    {vel > 0.05 && [4, 3, 2, 1].map((i) => <path key={i} d={d} fill={i % 2 ? '#fff' : '#ffe27a'} opacity={0.2 * vel * (1 - i * 0.17)} transform={tr(dir * i * 150 * vel * EA, -dir * i * 120 * vel * EA, 1 - i * 0.02)} />)}
+    <g transform={tr(0, 0)}><Sil k="ARV" f="e_ar" p={g} w={p.w * EA} cont="#ffd84a" /></g></g>;};
+export const Fondo: React.FC<{f: number; op?: number}> = ({f, op = 1}) => <img src={staticFile(`vuelo/${String(f).padStart(3, '0')}.jpg`)} style={{position: 'absolute', left: -20, top: -20, width: 1120, height: 1960, maxWidth: 'none', opacity: op}} />;
+export const Plano2: React.FC<{c: Cam; children: React.ReactNode}> = ({c, children}) => <div style={{position: 'absolute', inset: 0, perspective: 1700, perspectiveOrigin: `540px ${c.sy}px`}}><div style={{position: 'absolute', left: 540, top: c.sy, width: 0, height: 0, transformOrigin: '0 0', transform: `rotateX(${c.inc}deg) rotateZ(${c.rot}deg) scale(${c.z}) translate(${-c.x}px, ${-c.y}px)`}}><svg width={4000} height={4720} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}>{children}</svg></div></div>;
+export const MAR = [[-80, -30], [-79.5, -45, 1], [-37, -33.5], [-56.5, -46.5], [-81, -21]];
+// t: reloj de Encaje; u: 1 en Argentina
+export const Mar: React.FC<{t: number; z: number; ce: number[]}> = ({t, z, ce}) => {const g = pos({id: '', C: ce, rect: AR0.rect, E: EA}); return <>{MAR.map(([lo, la, b], i) => {const q = g(lo, la), s = (b ? 0.6 : 0.8) / Math.pow(z, 0.8); return <g key={'m' + i} transform={`translate(${q.X + (i % 2 ? -1 : 1) * t * 5} ${q.Y}) scale(${s})`}>{b ? <Ballena t={t + i} x={0} y={0} /> : <Barco t={t + i} x={0} y={0} s={1} />}</g>;})}</>;};
+// viento: rayas en la dirección en que corre el suelo
+export const Viento: React.FC<{t: number; v: number; dir: number}> = ({t, v, dir}) => v < 0.03 ? null : <Svg op={0.7 * Math.min(1, v * 1.2)}><g transform="rotate(-50 540 960)">{Array.from({length: 26}, (_, i) => {const L0 = 220 + 420 * rnd(i + 2), x = ((((rnd(i + 5) * 3400 + dir * t * (4200 + 1500 * rnd(i + 11))) % 3400) + 3400) % 3400) - 1200, y = -250 + i * 95 + 40 * rnd(i); return <line key={i} x1={x} x2={x + L0 * (0.4 + v)} y1={y} y2={y} stroke="#fff" strokeWidth={3 + 6 * rnd(i + 8)} strokeLinecap="round" opacity={0.35 + 0.4 * rnd(i + 3)} />;})}</g></Svg>;
+export const RotA: React.FC<{t: number; dx?: number; dy?: number; r?: number}> = ({t, dx = 0, dy = 0, r = 0}) => {const l = t - 0.55; return <div style={{position: 'absolute', left: 0, right: 0, top: 88, transform: `translate(${dx}px, ${dy}px) scale(${1 + (l > 0 ? 0.13 * Math.exp(-6 * l) * Math.min(1, l / 0.02) : 0.012 * Math.sin(t * 30))}) rotate(${r + (l > 0 ? 2.6 * Math.exp(-4 * l) * Math.sin(l * 40) : -1.2 * (1 - cl(t / 0.55)))}deg)`}}><div style={letra(104, '#ffd84a', 26)}>¡ARGENTINA APLASTA</div><div style={{...letra(196, '#ff4b3e', 34), marginTop: -6}}>EUROPA!</div></div>;};
+export const RotB: React.FC<{dx: number; r: number}> = ({dx, r}) => <div style={{position: 'absolute', left: 0, right: 0, top: 92, transform: `translate(${dx}px, 0px) rotate(${r}deg)`, ...letra(84, '#fff', 20)}}><div style={{fontSize: 76}}>¿CUÁNTOS PAÍSES DE EUROPA</div><div style={{fontSize: 92}}><ORO>CABEN EN ARGENTINA?</ORO></div></div>;
+export const bajo = (p: Pose, x: number, y: number) => {const a = p.r * rad, dx = (x - X(p.x)) / p.s, dy = (y - Y(p.y - p.z * 0.32)) / p.s, qx = dx * Math.cos(a) + dy * Math.sin(a) + X(130), qy = -dx * Math.sin(a) + dy * Math.cos(a) + Y(0), R = (AR0.ar as any).r[0]; let d = false; for (let i = 0, j = R.length - 1; i < R.length; j = i++) if ((R[i][1] > qy) !== (R[j][1] > qy) && qx < ((R[j][0] - R[i][0]) * (qy - R[i][1])) / (R[j][1] - R[i][1]) + R[i][0]) d = !d; return d;};
+export {O};
