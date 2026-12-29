@@ -1,0 +1,14 @@
+name: gem
+on: {push: {branches: [gem-mix]}}
+permissions: {contents: write}
+jobs:
+  gem-mix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          mkdir salida; (pip install -q numpy scipy soundfile; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1
+          { (cd m && python mix.py && ffmpeg -v error -y -i mix.flac -c:a aac -b:a 256k ../salida/mix.m4a); (cd v && python dob.py); } 2>&1 | tee salida/log.txt
+          cd salida; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o; git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/gem-mix-o
