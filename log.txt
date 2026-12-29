@@ -1,0 +1,2 @@
+00:00.964  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO trattoria d 149.6
