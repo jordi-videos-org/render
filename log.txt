@@ -1,0 +1,10 @@
+00:01.444  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO bus 0 10.7
+CUADRO bus 1 10.4
+CUADRO bus 2 10.5
+00:00.372  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO sauce3 0 1.4
+00:00.394  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO rice 0 1.4
+00:00.377  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO soup 0 1.6
