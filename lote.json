@@ -1,0 +1,1 @@
+[{"x":"pip install -q faster-whisper; python3 oye.py N-DE-0 en","o":"cab-asr-2-N-DE-0"},{"x":"pip install -q faster-whisper; python3 oye.py N-DEde-0 de","o":"cab-asr-2-N-DEde-0"},{"x":"pip install -q faster-whisper; python3 oye.py N-IT-0 en","o":"cab-asr-2-N-IT-0"},{"x":"pip install -q faster-whisper; python3 oye.py N-ITit-0 it","o":"cab-asr-2-N-ITit-0"}]
