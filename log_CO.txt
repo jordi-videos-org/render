@@ -1,0 +1,60 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+sustituida f1 7.8
+  alargada h1 pausas 4 +0.35 -> 6.1 de 6.2
+  alargada h3 pausas 6 +0.12 -> 4.7 de 4.7
+  alargada h5 pausas 4 +0.29 -> 8.2 de 8.2
+  alargada h7 pausas 3 +0.25 -> 4.8 de 4.8
+  alargada r1 pausas 4 +0.22 -> 5.8 de 5.8
+  alargada r2 pausas 6 +0.13 -> 5.7 de 5.7
+  alargada r3 pausas 3 +0.29 -> 6.6 de 6.6
+  alargada a2 pausas 8 +0.19 -> 10.2 de 10.2
+  alargada a5 pausas 6 +0.11 -> 5.9 de 5.9
+  alargada a7 pausas 3 +0.35 -> 6.9 de 7.1
+  alargada a9 pausas 1 +0.35 -> 3.0 de 3.1
+  alargada b1 pausas 1 +0.35 -> 3.4 de 3.6
+  alargada b2 pausas 6 +0.22 -> 9.0 de 9.0
+  alargada bb1 pausas 8 +0.13 -> 8.7 de 8.7
+  alargada bb4b pausas 4 +0.24 -> 6.4 de 6.4
+  alargada bb5 pausas 2 +0.20 -> 3.4 de 3.4
+  alargada b10 pausas 4 +0.29 -> 7.4 de 7.4
+  alargada c1 pausas 4 +0.35 -> 10.3 de 11.4
+  alargada d1 pausas 7 +0.12 -> 7.7 de 7.7
+  alargada d2 pausas 3 +0.34 -> 5.0 de 5.0
+  alargada d2b pausas 5 +0.18 -> 10.1 de 10.1
+  alargada d3 pausas 1 +0.35 -> 3.5 de 3.6
+  alargada e3 pausas 10 +0.20 -> 11.9 de 11.9
+  alargada e7 pausas 3 +0.12 -> 3.1 de 3.1
+  alargada e8 pausas 2 +0.35 -> 4.4 de 4.5
+  alargada f1 pausas 6 +0.12 -> 8.4 de 8.4
+  alargada w1 pausas 4 +0.35 -> 8.0 de 8.0
+  alargada f2 pausas 9 +0.20 -> 10.5 de 10.5
+  alargada f3 pausas 1 +0.35 -> 3.3 de 3.6
+  alargada g8 pausas 4 +0.32 -> 8.4 de 8.4
+  alargada v1 pausas 8 +0.10 -> 9.2 de 9.2
+  alargada q4 pausas 2 +0.21 -> 3.0 de 3.0
+  alargada i1 pausas 9 +0.11 -> 9.3 de 9.3
+  alargada j3 pausas 3 +0.18 -> 3.7 de 3.7
+  alargada j7 pausas 2 +0.27 -> 3.9 de 3.9
+  alargada i6 pausas 5 +0.15 -> 6.9 de 6.9
+  alargada i7b pausas 4 +0.14 -> 7.2 de 7.2
+  alargada y1 pausas 7 +0.09 -> 7.0 de 7.0
+  alargada k1 pausas 7 +0.11 -> 8.3 de 8.3
+  alargada j6 pausas 2 +0.35 -> 8.2 de 8.3
+  alargada l0 pausas 5 +0.10 -> 4.2 de 4.2
+  alargada l1 pausas 3 +0.26 -> 6.9 de 6.9
+  alargada l3 pausas 8 +0.14 -> 7.2 de 7.2
+  alargada l6 pausas 1 +0.20 -> 2.7 de 2.7
+  alargada l10 pausas 5 +0.15 -> 5.7 de 5.7
+  alargada m1 pausas 7 +0.12 -> 9.1 de 9.1
+  alargada m2 pausas 5 +0.10 -> 5.8 de 5.8
+  alargada m3 pausas 5 +0.22 -> 9.6 de 9.6
+  alargada m4b pausas 3 +0.34 -> 5.9 de 5.9
+  alargada m5 pausas 2 +0.34 -> 5.4 de 5.4
+  alargada m7 pausas 2 +0.28 -> 6.5 de 6.5
+  alargada n1 pausas 2 +0.31 -> 4.4 de 4.4
+  alargada o3 pausas 5 +0.15 -> 7.6 de 7.6
+  alargada n2 pausas 5 +0.11 -> 6.3 de 6.3
+  alargada n3 pausas 1 +0.35 -> 4.1 de 4.1
+aceleradas 0 max []
+AVISOS 0
+LUFS -14.1 TP -1.9 | musica bajo voz 19.1 dB | fx pico 0.37 | pistas ['Busybody', 'Crisis', 'Funshine', 'Going Bananas', 'Heroic Age', 'Lurking Sloth', 'Managing Mischief', 'Movement Proposition', 'Prelude and Action', 'Slice of Life', 'Volatile Reaction']
