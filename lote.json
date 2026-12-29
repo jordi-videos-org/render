@@ -1,0 +1,1 @@
+[{"x": "mkdir -p salida; $PY mi.py 1 960x540x48 salida/m1.jpg", "o": "mini3-p1"}, {"x": "mkdir -p salida; $PY mi.py 2 960x540x48 salida/m2.jpg", "o": "mini3-p2"}, {"x": "mkdir -p salida; $PY mi.py 3 960x540x48 salida/m3.jpg", "o": "mini3-p3"}]
