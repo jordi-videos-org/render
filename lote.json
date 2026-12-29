@@ -1,0 +1,1 @@
+[{"x": "pip install -q faster-whisper; python3 ver.py 0; bash cifra.sh R.json", "o": "glob-mu3-ver-0"}, {"x": "pip install -q faster-whisper; python3 ver.py 1; bash cifra.sh R.json", "o": "glob-mu3-ver-1"}, {"x": "pip install -q faster-whisper; python3 ver.py 2; bash cifra.sh R.json", "o": "glob-mu3-ver-2"}]
