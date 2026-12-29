@@ -1,0 +1,17 @@
+name: frb-asr
+on: {push: {branches: ['frb-asr*']}}
+permissions: {contents: write}
+jobs:
+  r:
+    name: frb-asr
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: {fail-fast: false, matrix: {x: [BR_n0,BR_n1,BR_p0,BR_p1,CO_n0,CO_n1,CO_p0,CO_p1,PT_n0,PT_n1,PT_p0,PT_p1]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          mkdir -p salida; pip install -q faster-whisper && python asr.py ${{ matrix.x }}
+          cd salida && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          for t in 1 2 3 4 5; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/frbstt-${{ matrix.x }} && exit 0; sleep $((t*5)); done; exit 1
