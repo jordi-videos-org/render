@@ -1,0 +1,38 @@
+NO: 6 [0.63, 0.8, 0.86, 1.15, 1.01, 1.0]
+coro 0.21233436
+0 Funshine
+3.7 None
+4.6 Busybody
+30.6 Find Them
+36.9 Honor Bound
+79.7 Going Bananas
+113.9 None
+117.0 Managing Mischief
+136.1 Managing Mischief
+179.8 Slice of Life
+207.4 Lurking Sloth
+221.2 None
+224.6 Burt's Requiem
+232.0 Going Bananas
+261.6 Slice of Life
+272.4 Lurking Sloth
+295.1 Funshine
+301.9 Busybody
+318.2 Honor Bound
+330.9 Managing Mischief
+338.4 Funshine
+355.0 None
+356.6 Going Bananas
+370.0 Find Them
+390.8 Go On Without Me
+412.4 Find Them
+431.1 Busybody
+478.8 Lurking Sloth
+490.7 Finally See The Light
+503.1 Slice of Life
+508.9 None
+510.6 Busybody
+515.9 Funshine
+521.0 None
+522.4 Busybody
+LUFS -14.0 TP -1.9 musica bajo voz 19.0 pistas ["Burt's Requiem", 'Busybody', 'Finally See The Light', 'Find Them', 'Funshine', 'Go On Without Me', 'Going Bananas', 'Honor Bound', 'Lurking Sloth', 'Managing Mischief', 'Slice of Life'] dur 527.0
