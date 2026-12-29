@@ -1,0 +1,74 @@
+00:03.352  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:15.010  render           | Saved: '/home/runner/work/render/render/fr/4_00210.31.jpg'
+CUADRO 210.31 11.7
+00:26.606  render           | Saved: '/home/runner/work/render/render/fr/4_00213.42.jpg'
+CUADRO 213.42 11.6
+00:38.118  render           | Saved: '/home/runner/work/render/render/fr/4_00216.55.jpg'
+CUADRO 216.55 11.5
+00:49.463  render           | Saved: '/home/runner/work/render/render/fr/4_00220.09.jpg'
+CUADRO 220.09 11.3
+01:01.057  render           | Saved: '/home/runner/work/render/render/fr/4_00222.86.jpg'
+CUADRO 222.86 11.6
+01:12.720  render           | Saved: '/home/runner/work/render/render/fr/4_00226.80.jpg'
+CUADRO 226.8 11.7
+01:24.123  render           | Saved: '/home/runner/work/render/render/fr/4_00230.15.jpg'
+CUADRO 230.15 11.4
+01:36.191  render           | Saved: '/home/runner/work/render/render/fr/4_00233.33.jpg'
+CUADRO 233.33 12.1
+01:47.171  render           | Saved: '/home/runner/work/render/render/fr/4_00238.41.jpg'
+CUADRO 238.41 11.0
+01:58.819  render           | Saved: '/home/runner/work/render/render/fr/4_00241.34.jpg'
+CUADRO 241.34 11.6
+02:10.264  render           | Saved: '/home/runner/work/render/render/fr/4_00243.91.jpg'
+CUADRO 243.91 11.4
+02:20.090  render           | Saved: '/home/runner/work/render/render/fr/4_00248.08.jpg'
+CUADRO 248.08 9.8
+02:31.658  render           | Saved: '/home/runner/work/render/render/fr/4_00252.17.jpg'
+CUADRO 252.17 11.6
+02:42.973  render           | Saved: '/home/runner/work/render/render/fr/4_00254.53.jpg'
+CUADRO 254.53 11.3
+02:54.317  render           | Saved: '/home/runner/work/render/render/fr/4_00256.94.jpg'
+CUADRO 256.94 11.3
+03:05.833  render           | Saved: '/home/runner/work/render/render/fr/4_00259.84.jpg'
+CUADRO 259.84 11.5
+03:17.128  render           | Saved: '/home/runner/work/render/render/fr/4_00262.08.jpg'
+CUADRO 262.08 11.3
+03:28.263  render           | Saved: '/home/runner/work/render/render/fr/4_00266.41.jpg'
+CUADRO 266.41 11.1
+00:02.289  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:13.855  render           | Saved: '/home/runner/work/render/render/fr/5_00270.93.jpg'
+CUADRO 270.93 11.6
+00:25.123  render           | Saved: '/home/runner/work/render/render/fr/5_00273.21.jpg'
+CUADRO 273.21 11.3
+00:36.278  render           | Saved: '/home/runner/work/render/render/fr/5_00274.94.jpg'
+CUADRO 274.94 11.2
+00:47.738  render           | Saved: '/home/runner/work/render/render/fr/5_00278.29.jpg'
+CUADRO 278.29 11.5
+00:59.133  render           | Saved: '/home/runner/work/render/render/fr/5_00281.86.jpg'
+CUADRO 281.86 11.4
+01:10.536  render           | Saved: '/home/runner/work/render/render/fr/5_00285.04.jpg'
+CUADRO 285.04 11.4
+01:21.880  render           | Saved: '/home/runner/work/render/render/fr/5_00288.88.jpg'
+CUADRO 288.88 11.3
+01:33.165  render           | Saved: '/home/runner/work/render/render/fr/5_00291.57.jpg'
+CUADRO 291.57 11.3
+01:43.699  render           | Saved: '/home/runner/work/render/render/fr/5_00293.05.jpg'
+CUADRO 293.05 10.5
+01:54.666  render           | Saved: '/home/runner/work/render/render/fr/5_00295.01.jpg'
+CUADRO 295.01 11.0
+02:05.989  render           | Saved: '/home/runner/work/render/render/fr/5_00297.71.jpg'
+CUADRO 297.71 11.3
+02:16.524  render           | Saved: '/home/runner/work/render/render/fr/5_00301.11.jpg'
+CUADRO 301.11 10.5
+02:27.690  render           | Saved: '/home/runner/work/render/render/fr/5_00303.66.jpg'
+CUADRO 303.66 11.2
+02:38.966  render           | Saved: '/home/runner/work/render/render/fr/5_00305.38.jpg'
+CUADRO 305.38 11.3
+02:50.303  render           | Saved: '/home/runner/work/render/render/fr/5_00310.36.jpg'
+CUADRO 310.36 11.3
+03:01.158  render           | Saved: '/home/runner/work/render/render/fr/5_00314.95.jpg'
+CUADRO 314.95 10.9
+03:12.089  render           | Saved: '/home/runner/work/render/render/fr/5_00317.27.jpg'
+CUADRO 317.27 10.9
+03:23.154  render           | Saved: '/home/runner/work/render/render/fr/5_00322.25.jpg'
+CUADRO 322.25 11.1
