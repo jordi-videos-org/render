@@ -1,0 +1,16 @@
+name: frb-ck
+on: {push: {branches: ['frb-ck*']}}
+permissions: {contents: write}
+jobs:
+  r:
+    name: frb-ck
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          mkdir -p salida; pip install -q faster-whisper soundfile && python t.py
+          cd salida && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/frbck2-r
