@@ -1,0 +1,6 @@
+00:00.943  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO market d 4.8
+00:00.309  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO crater d 3.5
+00:00.304  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO bullet d 4.7
