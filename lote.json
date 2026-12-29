@@ -1,0 +1,1 @@
+[{"x": ". ./prep.sh; mkdir -p fr; ( U=.25 $PY boceto.py 24 fr/a.jpg 1 2 22 25; U=.6 $PY boceto.py 24 fr/b.jpg 1 2 22 25; U=.45 $PY boceto.py 23 fr/c.jpg 0 41 42 46; U=.3 $PY boceto.py 01 fr/d.jpg 0 ) 2>&1 | tail -5; ls fr; bash cifra.sh fr", "o": "us3-b1-0"}]
