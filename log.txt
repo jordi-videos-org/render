@@ -1,0 +1,2 @@
+00:01.211  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO monsoon d 225.3
