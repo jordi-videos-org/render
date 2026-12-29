@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+aceleradas 0 max []
+AVISOS 3
+  a1 palabras 0.75 Noche uno. Un metro.
+  l5 corte sin silencio
+  l6 corte sin silencio
+LUFS -14.0 TP -1.9 | musica bajo voz 19.3 dB | fx pico 0.37 | pistas ['Busybody', 'Crisis', 'Funshine', 'Going Bananas', 'Heroic Age', 'Lurking Sloth', 'Managing Mischief', 'Movement Proposition', 'Prelude and Action', 'Slice of Life', 'Volatile Reaction']
