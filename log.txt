@@ -1,0 +1,5 @@
+/home/runner/work/render/render/mi.py:78: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new('uno'); m.use_nodes=True; n=m.node_tree; b=next(z for z in n.nodes if z.type=='BSDF_PRINCIPLED'); i=n.nodes.new('ShaderNodeTexImage'); i.image=D.images.load(os.path.abspath('fl/_uno.png')); tc=n.nodes.new('ShaderNodeTexCoord'); n.links.new(tc.outputs['UV'],i.inputs[0]); n.links.new(i.outputs[0],b.inputs['Base Color']); b.inputs['Roughness'].default_value=.38; b.inputs['Coat Weight'].default_value=.5
+00:02.653  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:20.052  render           | Saved: '/home/runner/work/render/render/salida/m3.jpg'
+HECHO 3 17.4
