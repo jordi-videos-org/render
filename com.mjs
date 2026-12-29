@@ -1,0 +1,21 @@
+// escenas compartidas por BR y CO
+export default P=>{const{E,F,T,a,b,q,X,Z,GOR,duo,calle}=P;const S=Math.sin,{c,W,H,cl,ss,sm,mix,pop,txt,ic,caja,ball,hs,TAU,INK,YEL,GO,WG,rr}=E;const R=['#ff7a6a','#e8323c'];
+const h=(s,t,t0,d,z=110,g=GO,x=1222,y=155)=>{const k=pop(t-t0,d,.3,.22);if(k>0){let zz=z;const w=E.an(s,z);if(w>1220)zz=z*1220/w;txt(s,x,y,zz,{k,g,rot:S(t*2)*.012})}};
+const lluvia=(t,n=60,cc='rgba(200,225,250,.5)')=>{c.strokeStyle=cc;c.lineWidth=4;for(let i=0;i<n;i++){const y=(hs(i*1.7)*H+t*1100)%H;c.beginPath();c.moveTo(hs(i*2.9)*W,y);c.lineTo(hs(i*2.9)*W-12,y+46);c.stroke()}};
+const arbol=(x,y,z,t,i=0)=>ic('deciduous-tree',x,y,z,{rot:S(t*1.1+i)*.03});
+const selva=(t,luz,y=600)=>{F.cielo(luz,t,{d1:'#6cc3d8',d2:'#e8f8dc'});luz<.5?F.luna(1620,150,64,t):F.sol(1620,150,64,t);F.cerros(y-120,F.col('#1c3f42','#5fae7c',luz),2,60,.004);c.fillStyle=F.col('#143534','#3f8f58',luz);c.fillRect(-60,y-110,W+120,H);for(let j=0;j<18;j++)arbol(j*118-40,y-130+hs(j)*50,210+hs(j*3)*70,t,j);if(luz<.6){c.fillStyle=`rgba(12,22,66,${.42*(1-luz)})`;c.fillRect(0,0,W,H)}};
+// rio con dos orillas: la frontera lo cruza
+const rio=o=>(t,u)=>{const i=q(o.id,o.cruce),v=sm((t-i)/2.1),luz=ss(t,a(o.dia)-.5,a(o.dia)+.6)*.95+.05;selva(t,luz,600);F.agua(610,t,{a:F.col('#2c4f7e',o.agua[0],luz),b:F.col('#1b3360',o.agua[1],luz),h:330});
+ for(const[d,x0]of[[1,330],[-1,W-330]]){c.beginPath();const w=x=>d>0?x:W-x;c.moveTo(w(-60),H+20);c.lineTo(w(-60),740);c.lineTo(w(300),756);c.quadraticCurveTo(w(480),790,w(520),H+20);c.closePath();c.fillStyle=F.col('#2b5a45','#6fae58',luz);c.strokeStyle=INK;c.lineWidth=8;c.fill();c.stroke()}
+ F.cartel(150,760,o.iz[0],{w:230,z:o.iz[2]||42,f:o.iz[1],al:120});F.cartel(1770,760,o.de[0],{w:240,z:o.de[2]||42,f:o.de[1],al:120,k:pop(t-q(o.id,o.cruce)+.1,99)});
+ for(const[n,x,y,z,f]of o.bichos||[]){const k=(t*.55+f)%1,yy=y-Math.max(0,S(k*TAU))*120;c.save();c.beginPath();c.rect(0,0,W,y+20);c.clip();ic(n,x+k*120-60,yy,z,{rot:mix(-.6,.6,k)});c.restore()}
+ c.save();c.translate(mix(560,1390,v),-Math.abs(S(v*Math.PI*4))*56*(v<1?1:0));F.frontera(0,720,1010,t,{inc:60,moja:v>0,m:1});c.restore();
+ for(const[id,x,y,r]of o.b){const l=T.L.find(l=>l.q==id&&l.a>=a(o.id)),k=pop(t-(l?l.a-.35:1e9)+(id==Z?0:0),99,.3);const g=T.hab(id,t),dor=id==Z&&luz<.45,k2=id==Z?1:k;if(k2>0){ball(id,x,y,r,t,{k:k2,m:dor?'dormido':o.m?.[id]||'feliz',talk:g.talk,look:[x>W/2?-1:1,0],gor:id==Z&&!dor?GOR:null,arriba:id==Z&&g.l?1:0})}}
+ for(const[id,x,y,r]of o.b)T.boc(id,t,cl(x,420,1500),y-r*(id==Z&&GOR?1.6:1.25));
+ for(const[s,k,cu,d,z,g]of o.ti)h(s,t,cu?q(k,cu):a(k)+.1,d,z,g)};
+// tepuy
+const tepuy=(x,y,w,hh,cc='#a9785a',al=0)=>{c.lineJoin='round';c.strokeStyle=INK;c.lineWidth=9;c.beginPath();c.moveTo(x-w*.62,y);c.lineTo(x-w*.5,y-hh*.7);c.lineTo(x-w*.47,y-hh);c.lineTo(x+w*.47,y-hh);c.lineTo(x+w*.5,y-hh*.68);c.lineTo(x+w*.64,y);c.closePath();c.fillStyle=cc;c.fill();c.stroke();c.save();c.clip();c.strokeStyle='rgba(60,30,20,.28)';c.lineWidth=10;for(let i=0;i<14;i++){const X=x-w*.5+i*w/13;c.beginPath();c.moveTo(X,y-hh+30+hs(i)*40);c.lineTo(X+hs(i*3)*20-10,y);c.stroke()}c.restore();c.fillStyle='#5f9f52';c.strokeStyle=INK;c.lineWidth=8;rr(x-w*.49,y-hh-20,w*.98,42,18);c.fill();c.stroke()};
+const banderin=(k,x,y,t,s=1)=>{c.save();c.translate(x,y);c.scale(s,s);c.lineWidth=9;c.strokeStyle=INK;c.beginPath();c.moveTo(0,0);c.lineTo(0,-150);c.stroke();for(let i=0;i<14;i++){const f=i/14;c.drawImage(E.img('f_'+k),f*1024,0,74,768,f*120,-150+S(t*5-i*.5)*5*f,120/14+1,78)}c.restore()};
+// obelisco de Buenos Aires
+const obel=(t,v=0)=>{F.cielo(1,t,{d1:'#59b7ea',d2:'#eaf6ff'});F.sol(300,170,72,t);F.nubes(t,110,5,.85);P.skyl(-40,800,28,1.1,['#d9cbb0','#c9b594','#b8a58a']);const x=960,y=830;c.lineJoin='round';c.strokeStyle=INK;c.lineWidth=9;const forma=()=>{c.beginPath();c.moveTo(x-62,y);c.lineTo(x-44,y-610);c.lineTo(x,y-690);c.lineTo(x+44,y-610);c.lineTo(x+62,y);c.closePath()};forma();c.fillStyle='#f4f1ea';c.fill();c.save();forma();c.clip();c.fillStyle='rgba(20,30,50,.12)';c.fillRect(x+8,y-700,80,720);if(v>0){c.globalAlpha=.9;c.drawImage(E.img('f_'+Z),x-120,y-700*v,240,700*v+4)}c.restore();forma();c.stroke();F.suelo(830,'#8b93a5','#5b6172');for(let i=0;i<9;i++){c.fillStyle='rgba(255,255,255,.7)';c.fillRect(i*240+20,960,120,12)}};
+return{h,R,lluvia,selva,rio,tepuy,banderin,obel,arbol}}
