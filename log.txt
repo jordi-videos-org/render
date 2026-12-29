@@ -1,0 +1,22 @@
+
+real	0m14.331s
+user	0m8.090s
+sys	0m1.494s
+39
+Mem:              15           1          11           0           3          14
+4
+/home/runner/work/render/render/fot.py:5: DeprecationWarning: This process (pid=3390) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  p=os.fork()
+93.28 4.26
+48.27 7.82
+11.2 8.01
+134.57 17.45
+212.89 20.83
+254.07 24.56
+171.13 22.93
+326.48 4.47
+283.7 17.36
+308.7 4.31
+443.05 4.31
+391.41 5.44
+356.7 12.89
