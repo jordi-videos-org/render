@@ -1,0 +1,7 @@
+/home/runner/work/render/render/mi.py:77: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new('uno'); m.use_nodes=True; n=m.node_tree; b=next(z for z in n.nodes if z.type=='BSDF_PRINCIPLED'); i=n.nodes.new('ShaderNodeTexImage'); i.image=D.images.load(os.path.abspath('fl/_uno.png')); tc=n.nodes.new('ShaderNodeTexCoord'); n.links.new(tc.outputs['UV'],i.inputs[0]); n.links.new(i.outputs[0],b.inputs['Base Color']); b.inputs['Roughness'].default_value=.38; b.inputs['Coat Weight'].default_value=.5
+/home/runner/work/render/render/mi.py:86: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  me_=D.meshes.new('n'); me_.from_pydata([(-27,24,-13),(27,24,-13),(27,24,17.4),(-27,24,17.4)],[],[(0,1,2,3)]); uv=me_.uv_layers.new(); [setattr(uv.data[k_],'uv',u_) for k_,u_ in enumerate(((0,0),(1,0),(1,1),(0,1)))]; mm=D.materials.new('neb'); mm.use_nodes=True; nn=mm.node_tree; bb=next(z for z in nn.nodes if z.type=='BSDF_PRINCIPLED'); ii=nn.nodes.new('ShaderNodeTexImage'); ii.image=D.images.load(os.path.abspath('fl/_neb.png')); nn.links.new(ii.outputs[0],bb.inputs['Emission Color']); bb.inputs['Emission Strength'].default_value=.95; bb.inputs['Base Color'].default_value=(0,0,0,1); bb.inputs['Roughness'].default_value=1; me_.materials.append(mm); link(D.objects.new('n',me_))
+00:02.781  cycles           | WARNING CUEW initialization failed: Error opening the library
+03:01.166  render           | Saved: '/home/runner/work/render/render/salida/m3.jpg'
+HECHO 3 178.4
