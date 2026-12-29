@@ -1,0 +1,10 @@
+  File "<string>", line 18, in <module>
+  File "/home/runner/work/render/render/esc4.py", line 227, in S_intro
+    R1,R2=M.letrero('12 TESTS',150,(255,206,58)),M.letrero('LOSE = NO MUG!',150,(255,255,255),(190,24,40))
+          ^^^^^^^^^
+AttributeError: module '__main__' has no attribute 'letrero'
+  File "<string>", line 18, in <module>
+  File "/home/runner/work/render/render/esc4.py", line 227, in S_intro
+    R1,R2=M.letrero('12 TESTS',150,(255,206,58)),M.letrero('LOSE = NO MUG!',150,(255,255,255),(190,24,40))
+          ^^^^^^^^^
+AttributeError: module '__main__' has no attribute 'letrero'
