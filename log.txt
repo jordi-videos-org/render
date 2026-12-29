@@ -1,0 +1,6 @@
+00:01.501  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO monsoon d 11.4
+00:01.042  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO arc d 11.0
+00:00.510  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO highway d 9.1
