@@ -1,0 +1,6 @@
+00:01.659  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO jungle d 10.8
+00:00.481  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO train s 9.5
+00:00.505  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO trattoria d 11.0
