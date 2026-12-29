@@ -1,0 +1,1 @@
+[{"x": ". ./pt.sh; cd c; python3 tarea.py multi 4204-4273,4273-4379,4773-4814,4814-4878,4983-5044,5044-5081 ../s; cd ../s; for f in *.mp4; do mv $f v${f}; done", "o": "hi2e-40"}, {"x": ". ./pt.sh; cd c; python3 tarea.py multi 35291-35910 ../s; cd ../s; for f in *.mp4; do mv $f v${f}; done", "o": "hi2e-41"}]
