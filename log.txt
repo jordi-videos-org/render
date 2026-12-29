@@ -1,0 +1,7 @@
+00:03.973  cycles           | WARNING CUEW initialization failed: Error opening the library
+  File "/home/runner/work/render/render/e_eu2.py", line 229, in <module>
+  File "/home/runner/work/render/render/vivo.py", line 111, in corre
+    for t in fr: z=time.time(); pinta(t); C.view_layer.update(); S.render.filepath=os.path.abspath(f'{out}/{round(t*30):05d}.jpg'); bpy.ops.render.render(write_still=True); print('CUADRO',round(t,2),round(time.time()-z,1),flush=True)
+  File "/home/runner/work/render/render/e_eu2.py", line 143, in pinta
+  File "/home/runner/work/render/render/e_eu2.py", line 6, in quien
+TypeError: 'Object' object is not iterable
