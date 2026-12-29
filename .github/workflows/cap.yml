@@ -1,0 +1,14 @@
+name: cap
+on: {push: {branches: ["cap-*"]}}
+permissions: {contents: read}
+jobs:
+  arm:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 3
+    strategy: {fail-fast: false, matrix: {a: [0,1,2,3,4,5], b: [0,1,2,3,4,5,6,7,8,9]}}
+    steps: [{run: "nproc; free -g | sed -n 2p; sleep 45"}]
+  slim:
+    runs-on: ubuntu-slim
+    timeout-minutes: 3
+    strategy: {fail-fast: false, matrix: {a: [0,1,2,3], b: [0,1,2,3,4,5,6,7,8,9]}}
+    steps: [{run: "nproc; free -g | sed -n 2p; sleep 45"}]
