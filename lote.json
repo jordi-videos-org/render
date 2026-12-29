@@ -1,0 +1,1 @@
+[{"x":"sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q numpy scipy soundfile; python3 mix.py; tar cf a.tar mix.flac fondo.flac && bash cifra.sh a.tar; bash parte.sh","o":"eurz-3"}]
