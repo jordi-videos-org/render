@@ -1,0 +1,10 @@
+i 0.0  Cuatro capitales en una sola noche.
+i 2.9  Parce, yo salí por un tinto y volví a Brasil.
+i 6.6  Un momento, si ahora soy Brasil, ¿tengo mar?
+i 9.8  Siete mil kilómetros de playa.
+i 12.4  ¡Mamá! ¡Tenemos mar!
+i 15.1  Y pasa algo.
+l5 0.0  noite 23 chega e ainda sobra
+a7 0.0  Noite 7, 127 metros
+a7 3.8  Em uma semana, avançou mais ou menos um campo de futebol
+a7 7.9  Um campo por semana
