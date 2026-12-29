@@ -1,0 +1,10 @@
+01:58:03
+00:08.933  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 14.2 7.8
+CUADRO 16.2 7.1
+CUADRO 18.8 6.7
+CUADRO 20.1 7.2
+CUADRO 20.8 6.8
+CUADRO 21.7 6.8
+CUADRO 22.3 6.2
+01:59:01
