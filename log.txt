@@ -1,0 +1,5 @@
+/home/runner/work/render/render/mapas.py:22: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  q=transform(f,p).buffer(0)
+BR 205 [640.6, -58.0] 1082.9 [-2088.3, -2018.7, 2219.5, 2294.5]
+BRn 4752 4176
+BRw 4744 2888
