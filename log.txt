@@ -1,0 +1,82 @@
+00:03.622  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:15.059  render           | Saved: '/home/runner/work/render/render/fr/12_00723.01.jpg'
+CUADRO 723.01 11.4
+00:25.450  render           | Saved: '/home/runner/work/render/render/fr/12_00727.61.jpg'
+CUADRO 727.61 10.4
+00:36.374  render           | Saved: '/home/runner/work/render/render/fr/12_00730.72.jpg'
+CUADRO 730.72 10.9
+00:47.665  render           | Saved: '/home/runner/work/render/render/fr/12_00732.79.jpg'
+CUADRO 732.79 11.3
+00:57.288  render           | Saved: '/home/runner/work/render/render/fr/12_00736.03.jpg'
+CUADRO 736.03 9.6
+01:07.640  render           | Saved: '/home/runner/work/render/render/fr/12_00740.09.jpg'
+CUADRO 740.09 10.4
+01:18.623  render           | Saved: '/home/runner/work/render/render/fr/12_00744.29.jpg'
+CUADRO 744.29 11.0
+01:29.655  render           | Saved: '/home/runner/work/render/render/fr/12_00747.36.jpg'
+CUADRO 747.36 11.0
+01:40.786  render           | Saved: '/home/runner/work/render/render/fr/12_00749.54.jpg'
+CUADRO 749.54 11.1
+01:51.613  render           | Saved: '/home/runner/work/render/render/fr/12_00752.32.jpg'
+CUADRO 752.32 10.8
+02:02.148  render           | Saved: '/home/runner/work/render/render/fr/12_00755.62.jpg'
+CUADRO 755.62 10.5
+02:12.916  render           | Saved: '/home/runner/work/render/render/fr/12_00758.61.jpg'
+CUADRO 758.61 10.8
+02:23.444  render           | Saved: '/home/runner/work/render/render/fr/12_00760.55.jpg'
+CUADRO 760.55 10.5
+02:34.294  render           | Saved: '/home/runner/work/render/render/fr/12_00762.96.jpg'
+CUADRO 762.96 10.8
+02:44.427  render           | Saved: '/home/runner/work/render/render/fr/12_00766.11.jpg'
+CUADRO 766.11 10.1
+02:53.272  render           | Saved: '/home/runner/work/render/render/fr/12_00768.98.jpg'
+CUADRO 768.98 8.8
+03:01.796  render           | Saved: '/home/runner/work/render/render/fr/12_00774.85.jpg'
+CUADRO 774.85 8.5
+03:12.619  render           | Saved: '/home/runner/work/render/render/fr/12_00778.58.jpg'
+CUADRO 778.58 10.8
+03:23.130  render           | Saved: '/home/runner/work/render/render/fr/12_00782.51.jpg'
+CUADRO 782.51 10.5
+03:34.811  render           | Saved: '/home/runner/work/render/render/fr/12_00788.48.jpg'
+CUADRO 788.48 11.7
+03:45.848  render           | Saved: '/home/runner/work/render/render/fr/12_00793.83.jpg'
+CUADRO 793.83 11.0
+03:56.487  render           | Saved: '/home/runner/work/render/render/fr/12_00796.58.jpg'
+CUADRO 796.58 10.6
+04:07.374  render           | Saved: '/home/runner/work/render/render/fr/12_00799.99.jpg'
+CUADRO 799.99 10.9
+/home/runner/work/render/render/e_int2.py:184: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  MP=vac(5.0,2.6,0); caja(0,0,2.3,3.8,.12,2.5,mat('#12183a',.4),MP,.08); o=D.materials.new('mp'); o.use_nodes=True; n=o.node_tree; b=next(q for q in n.nodes if q.type=='BSDF_PRINCIPLED'); im=n.nodes.new('ShaderNodeTexImage'); im.image=D.images.load(os.path.abspath('fl/_gb.png')); n.links.new(im.outputs[0],b.inputs['Base Color']); n.links.new(im.outputs[0],b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value=.55; me=D.meshes.new('m'); me.from_pydata([(-1.8,-.07,1.4),(1.8,-.07,1.4),(1.8,-.07,3.2),(-1.8,-.07,3.2)],[],[(0,1,2,3)]); u=me.uv_layers.new(); [setattr(u.data[i],'uv',c) for i,c in enumerate(((0,.08),(1,.08),(1,.95),(0,.95)))]; me.materials.append(o); link(D.objects.new('m',me),MP)
+00:01.828  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:10.476  render           | Saved: '/home/runner/work/render/render/fr/22_00804.42.jpg'
+CUADRO 804.42 8.6
+00:19.709  render           | Saved: '/home/runner/work/render/render/fr/22_00809.47.jpg'
+CUADRO 809.47 9.2
+00:28.205  render           | Saved: '/home/runner/work/render/render/fr/22_00814.69.jpg'
+CUADRO 814.69 8.5
+00:37.649  render           | Saved: '/home/runner/work/render/render/fr/22_00817.88.jpg'
+CUADRO 817.88 9.4
+00:46.700  render           | Saved: '/home/runner/work/render/render/fr/22_00821.10.jpg'
+CUADRO 821.1 9.1
+00:55.825  render           | Saved: '/home/runner/work/render/render/fr/22_00824.48.jpg'
+CUADRO 824.48 9.1
+01:05.112  render           | Saved: '/home/runner/work/render/render/fr/22_00829.53.jpg'
+CUADRO 829.53 9.3
+01:15.461  render           | Saved: '/home/runner/work/render/render/fr/22_00833.22.jpg'
+CUADRO 833.22 10.3
+01:26.466  render           | Saved: '/home/runner/work/render/render/fr/22_00834.83.jpg'
+CUADRO 834.83 11.0
+01:37.571  render           | Saved: '/home/runner/work/render/render/fr/22_00836.33.jpg'
+CUADRO 836.33 11.1
+01:47.073  render           | Saved: '/home/runner/work/render/render/fr/22_00839.35.jpg'
+CUADRO 839.35 9.5
+01:56.708  render           | Saved: '/home/runner/work/render/render/fr/22_00845.18.jpg'
+CUADRO 845.18 9.6
+02:05.892  render           | Saved: '/home/runner/work/render/render/fr/22_00848.96.jpg'
+CUADRO 848.96 9.2
+02:17.201  render           | Saved: '/home/runner/work/render/render/fr/22_00850.11.jpg'
+CUADRO 850.11 11.3
+02:26.232  render           | Saved: '/home/runner/work/render/render/fr/22_00853.24.jpg'
+CUADRO 853.24 9.0
+02:37.589  render           | Saved: '/home/runner/work/render/render/fr/22_00858.44.jpg'
+CUADRO 858.44 11.4
