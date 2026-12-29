@@ -1,0 +1,1 @@
+[{"x":"pip install -q faster-whisper; python3 asr.py m0","o":"us3-asrm-m0"},{"x":"pip install -q faster-whisper; python3 asr.py m1","o":"us3-asrm-m1"},{"x":"pip install -q faster-whisper; python3 asr.py m2","o":"us3-asrm-m2"},{"x":"pip install -q faster-whisper; python3 asr.py m3","o":"us3-asrm-m3"}]
