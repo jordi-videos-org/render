@@ -1,0 +1,1 @@
+[{"x": "python a.py n0.wav", "o": "eura-0"}, {"x": "python a.py n1.wav", "o": "eura-1"}, {"x": "python a.py p0.wav no.wav", "o": "eura-2"}, {"x": "python a.py p1.wav", "o": "eura-3"}, {"x": "python a.py p2.wav", "o": "eura-4"}]
