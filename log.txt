@@ -1,0 +1,48 @@
+00:06.428  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:17.841  render           | Saved: '/home/runner/work/render/render/fr/27_00100.46.jpg'
+CUADRO 100.46 11.4
+00:28.008  render           | Saved: '/home/runner/work/render/render/fr/27_00102.97.jpg'
+CUADRO 102.97 10.2
+00:38.823  render           | Saved: '/home/runner/work/render/render/fr/27_00106.62.jpg'
+CUADRO 106.62 10.8
+00:50.195  render           | Saved: '/home/runner/work/render/render/fr/27_00108.87.jpg'
+CUADRO 108.87 11.4
+01:01.913  render           | Saved: '/home/runner/work/render/render/fr/27_00110.49.jpg'
+CUADRO 110.49 11.7
+01:13.379  render           | Saved: '/home/runner/work/render/render/fr/27_00112.24.jpg'
+CUADRO 112.24 11.5
+01:24.660  render           | Saved: '/home/runner/work/render/render/fr/27_00114.68.jpg'
+CUADRO 114.68 11.3
+01:35.662  render           | Saved: '/home/runner/work/render/render/fr/27_00117.62.jpg'
+CUADRO 117.62 11.0
+01:47.063  render           | Saved: '/home/runner/work/render/render/fr/27_00120.00.jpg'
+CUADRO 120.0 11.4
+01:58.839  render           | Saved: '/home/runner/work/render/render/fr/27_00123.15.jpg'
+CUADRO 123.15 11.8
+00:04.544  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:15.831  render           | Saved: '/home/runner/work/render/render/fr/20_01328.77.jpg'
+CUADRO 1328.77 11.3
+00:27.094  render           | Saved: '/home/runner/work/render/render/fr/20_01330.66.jpg'
+CUADRO 1330.66 11.3
+00:37.626  render           | Saved: '/home/runner/work/render/render/fr/20_01331.83.jpg'
+CUADRO 1331.83 10.5
+00:49.242  render           | Saved: '/home/runner/work/render/render/fr/20_01332.75.jpg'
+CUADRO 1332.75 11.6
+01:00.474  render           | Saved: '/home/runner/work/render/render/fr/20_01334.39.jpg'
+CUADRO 1334.39 11.2
+01:10.624  render           | Saved: '/home/runner/work/render/render/fr/20_01338.37.jpg'
+CUADRO 1338.37 10.1
+00:06.856  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:18.172  render           | Saved: '/home/runner/work/render/render/fr/18_01224.60.jpg'
+CUADRO 1224.6 11.3
+00:29.379  render           | Saved: '/home/runner/work/render/render/fr/18_01227.27.jpg'
+CUADRO 1227.27 11.2
+00:41.169  render           | Saved: '/home/runner/work/render/render/fr/18_01230.18.jpg'
+CUADRO 1230.18 11.8
+00:07.040  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:18.222  render           | Saved: '/home/runner/work/render/render/fr/31_01260.07.jpg'
+CUADRO 1260.07 11.2
+00:29.920  render           | Saved: '/home/runner/work/render/render/fr/31_01263.67.jpg'
+CUADRO 1263.67 11.7
+00:40.448  render           | Saved: '/home/runner/work/render/render/fr/31_01267.68.jpg'
+CUADRO 1267.68 10.5
