@@ -1,0 +1,1 @@
+[{"x": ". ./pt.sh; cd c; python3 prueba.py", "o": "hi2p-0"},{"x": ". ./pt.sh; cd c; python3 tarea.py 21000 21054 ../s/taj.mp4", "o": "hi2p-1"}]
