@@ -1,0 +1,21 @@
+00:01.200  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO capy 0 2.4
+CUADRO capy 1 2.2
+CUADRO capy 2 2.3
+CUADRO capy 3 2.2
+CUADRO capy 4 2.2
+CUADRO capy 5 2.3
+CUADRO capy 6 2.3
+CUADRO capy 7 2.2
+00:00.297  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO car_ 0 2.3
+CUADRO car_ 1 2.2
+CUADRO car_ 2 2.2
+00:00.305  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO hat 0 1.4
+00:00.303  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO paella 0 1.1
+00:00.297  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO gavel 0 1.7
+CUADRO gavel 1 1.5
+CUADRO gavel 2 1.5
