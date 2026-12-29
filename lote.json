@@ -1,0 +1,1 @@
+[{"x":"bash jpg.sh asa.py 1920x1080x12 28 36","o":"o3dm-c0"},{"x":"export RAP=1; bash jpg.sh asa.py 1920x1080x6 28 36","o":"o3dm-c1"},{"x":"export RAP=1; bash jpg.sh asa.py 1600x900x8 28 36","o":"o3dm-c2"},{"x":"export RAP=1; bash jpg.sh fron.py 1920x1080x6 4.9 6.6","o":"o3dm-c3"}]
