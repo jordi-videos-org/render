@@ -1,0 +1,1 @@
+[{"x": ". ./pt.sh; cd c; python3 tarea.py multi 36508-36532 ../s", "o": "hi2d-080"}, {"x": ". ./pt.sh; cd c; python3 tarea.py multi 36390-36484 ../s", "o": "hi2d-152"}]
