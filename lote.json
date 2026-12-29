@@ -1,0 +1,1 @@
+[{"x": ". ./pc.sh; cd c; AS=../as/s python3 comp.py 8500 9000 ../s/017.mp4", "o": "c5di-017"}]
