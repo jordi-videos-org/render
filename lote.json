@@ -1,0 +1,1 @@
+[{"x": ". ./prep.sh; export TLF=tl_i.json; mkdir -p fr; U=.12 $PY boceto.py i0 fr/a.jpg 0 1 2 3 4 5 7 8 9 10 11 12 2>&1 | tail -5; U=.85 $PY boceto.py i0 fr/b.jpg 0 1 2 3 4 5 7 8 9 10 11 12 2>&1 | tail -5; bash cifra.sh fr", "o": "us3-b3-0"}]
