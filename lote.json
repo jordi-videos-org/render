@@ -1,0 +1,1 @@
+[{"x": "(sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1; pip install -q faster-whisper; cd asr2; mkdir salida; python3 asr.py mix; cp salida/mix.json ../s/", "o": "hi2w-0"}]
