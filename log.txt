@@ -1,0 +1,5 @@
+    _check_status(cairo.cairo_status(self._pointer))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/__init__.py", line 100, in _check_status
+    raise exception(message, status)
+cairocffi.CairoError: cairo returned CAIRO_STATUS_INVALID_MATRIX: b'invalid matrix (not invertible)'
