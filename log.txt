@@ -1,0 +1,148 @@
+MAL 11 s4 it 1.0 cerca 0.0 ['fuera'] -> ARREGLA [-3.9, -5.58, 1.27] 0 0.0
+MAL 11 s8 gb 3.6 cerca 0.23 ['e.183', 'e.182'] -> ARREGLA [1.19, -6.94, 2.3] 0 0.0
+MAL 11 s14 ar 1.0 cerca 0.18 ['fuera'] -> ARREGLA [4.44, -3.69, 1.88] 0 0.05
+REVISADO 11 3 arreglos
+00:03.590  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:16.362  render           | Saved: '/home/runner/work/render/render/fr/11_00663.25.jpg'
+CUADRO 663.25 12.8
+00:28.517  render           | Saved: '/home/runner/work/render/render/fr/11_00667.26.jpg'
+CUADRO 667.26 12.2
+00:40.241  render           | Saved: '/home/runner/work/render/render/fr/11_00669.28.jpg'
+CUADRO 669.28 11.7
+00:52.846  render           | Saved: '/home/runner/work/render/render/fr/11_00671.47.jpg'
+CUADRO 671.47 12.6
+01:05.322  render           | Saved: '/home/runner/work/render/render/fr/11_00673.99.jpg'
+CUADRO 673.99 12.5
+01:17.960  render           | Saved: '/home/runner/work/render/render/fr/11_00676.73.jpg'
+CUADRO 676.73 12.6
+01:29.905  render           | Saved: '/home/runner/work/render/render/fr/11_00680.23.jpg'
+CUADRO 680.23 11.9
+01:41.764  render           | Saved: '/home/runner/work/render/render/fr/11_00682.85.jpg'
+CUADRO 682.85 11.9
+01:54.236  render           | Saved: '/home/runner/work/render/render/fr/11_00684.46.jpg'
+CUADRO 684.46 12.5
+02:06.126  render           | Saved: '/home/runner/work/render/render/fr/11_00687.02.jpg'
+CUADRO 687.02 11.9
+02:18.596  render           | Saved: '/home/runner/work/render/render/fr/11_00689.35.jpg'
+CUADRO 689.35 12.5
+02:30.317  render           | Saved: '/home/runner/work/render/render/fr/11_00694.09.jpg'
+CUADRO 694.09 11.7
+02:42.308  render           | Saved: '/home/runner/work/render/render/fr/11_00698.96.jpg'
+CUADRO 698.96 12.0
+02:54.396  render           | Saved: '/home/runner/work/render/render/fr/11_00701.86.jpg'
+CUADRO 701.86 12.1
+03:06.256  render           | Saved: '/home/runner/work/render/render/fr/11_00703.95.jpg'
+CUADRO 703.95 11.9
+03:18.628  render           | Saved: '/home/runner/work/render/render/fr/11_00706.43.jpg'
+CUADRO 706.43 12.4
+03:30.813  render           | Saved: '/home/runner/work/render/render/fr/11_00708.23.jpg'
+CUADRO 708.23 12.2
+03:42.825  render           | Saved: '/home/runner/work/render/render/fr/11_00711.62.jpg'
+CUADRO 711.62 12.0
+03:54.696  render           | Saved: '/home/runner/work/render/render/fr/11_00717.44.jpg'
+CUADRO 717.44 11.9
+<string>:2: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+MAL 16 k1 tie 3.6 cerca 0.22 ['x.441', 'x.313'] -> SIN SALIDA [0.29, -13.02, 6.1] 3.6 0.07
+MAL 16 k4 cl 2.4 cerca 0.2 ['us'] -> SIN SALIDA [2.8, -1.53, 2.89] 1.2 0.12
+MAL 16 k5 tie 4.6 cerca 0.0 ['fuera', 't.019', 'x.313', 'x.280'] -> SIN SALIDA [0.07, -13.0, 6.25] 3.6 0.03
+MAL 16 k6 gb 1.2 cerca 0.28 ['ar'] -> ARREGLA [2.0, -3.53, 1.72] 0 0.1
+MAL 16 k9 tie 4.6 cerca 0.0 ['x.279', 'fuera', 'x.313', 'x.440'] -> SIN SALIDA [-0.01, -13.01, 6.23] 3.6 0.03
+MAL 16 k11 tie 4.6 cerca 0.0 ['fuera', 't.019', 'x.313', 'x.280'] -> SIN SALIDA [0.28, -12.93, 6.38] 3.6 0.02
+MAL 16 k12 tie 4.6 cerca 0.03 ['fuera', 'x.187', 'x.313', 'x.284'] -> SIN SALIDA [0.26, -12.92, 6.39] 3.6 0.02
+MAL 16 k16 co 2.4 cerca 0.25 ['mx', 'it'] -> ARREGLA [-3.92, -3.56, 2.92] 0 0.0
+MAL 16 k17 de 2.4 cerca 0.47 ['br'] -> ARREGLA [-0.13, -2.77, 2.95] 0 0.05
+MAL 16 k18 tie 4.6 cerca 0.0 ['x.279', 'fuera', 'x.283', 'x.440'] -> SIN SALIDA [-0.38, -13.02, 6.18] 3.6 0.03
+LETRA 16 1122.96 UN SOLO EQUIPO [0.71, 1.0, 0.75, 0.81]
+LETRA 16 1128.65 UN SOLO EQUIPO [0.84, 1.12, 0.76, 0.83]
+LETRA 16 1134.4 UN SOLO EQUIPO [0.96, 1.21, 0.72, 0.78]
+LETRA 16 1158.38 UN SOLO PAÍS [0.02, 0.16, 0.58, 0.62]
+LETRA 16 1158.38 UN SOLO EQUIPO [0.82, 0.99, 0.58, 0.61]
+LETRA 16 1162.68 UN SOLO PAÍS [-0.17, 0.08, 0.6, 0.67]
+LETRA 16 1163.89 UN SOLO PAÍS [0.01, 0.25, 0.76, 0.83]
+REVISADO 16 10 arreglos
+<string>:2: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:03.929  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:12.876  render           | Saved: '/home/runner/work/render/render/fr/16_01113.97.jpg'
+CUADRO 1113.97 8.9
+00:20.222  render           | Saved: '/home/runner/work/render/render/fr/16_01116.22.jpg'
+CUADRO 1116.22 7.3
+00:27.539  render           | Saved: '/home/runner/work/render/render/fr/16_01118.12.jpg'
+CUADRO 1118.12 7.3
+00:35.091  render           | Saved: '/home/runner/work/render/render/fr/16_01120.03.jpg'
+CUADRO 1120.03 7.6
+00:45.079  render           | Saved: '/home/runner/work/render/render/fr/16_01123.04.jpg'
+CUADRO 1123.04 10.0
+00:53.169  render           | Saved: '/home/runner/work/render/render/fr/16_01125.90.jpg'
+CUADRO 1125.9 8.1
+01:03.822  render           | Saved: '/home/runner/work/render/render/fr/16_01128.72.jpg'
+CUADRO 1128.72 10.7
+01:11.547  render           | Saved: '/home/runner/work/render/render/fr/16_01132.30.jpg'
+CUADRO 1132.3 7.7
+01:22.526  render           | Saved: '/home/runner/work/render/render/fr/16_01134.42.jpg'
+CUADRO 1134.42 11.0
+01:33.399  render           | Saved: '/home/runner/work/render/render/fr/16_01135.42.jpg'
+CUADRO 1135.42 10.9
+01:41.553  render           | Saved: '/home/runner/work/render/render/fr/16_01136.62.jpg'
+CUADRO 1136.62 8.2
+01:52.989  render           | Saved: '/home/runner/work/render/render/fr/16_01139.03.jpg'
+CUADRO 1139.03 11.4
+02:01.089  render           | Saved: '/home/runner/work/render/render/fr/16_01145.93.jpg'
+CUADRO 1145.93 8.1
+02:09.228  render           | Saved: '/home/runner/work/render/render/fr/16_01153.72.jpg'
+CUADRO 1153.72 8.1
+02:19.079  render           | Saved: '/home/runner/work/render/render/fr/16_01158.44.jpg'
+CUADRO 1158.44 9.9
+02:29.787  render           | Saved: '/home/runner/work/render/render/fr/16_01161.09.jpg'
+CUADRO 1161.09 10.7
+02:41.556  render           | Saved: '/home/runner/work/render/render/fr/16_01162.71.jpg'
+CUADRO 1162.71 11.8
+02:52.310  render           | Saved: '/home/runner/work/render/render/fr/16_01163.91.jpg'
+CUADRO 1163.91 10.8
+03:02.887  render           | Saved: '/home/runner/work/render/render/fr/16_01167.83.jpg'
+CUADRO 1167.83 10.6
+03:11.286  render           | Saved: '/home/runner/work/render/render/fr/16_01170.90.jpg'
+CUADRO 1170.9 8.4
+03:19.118  render           | Saved: '/home/runner/work/render/render/fr/16_01173.02.jpg'
+CUADRO 1173.02 7.8
+03:27.264  render           | Saved: '/home/runner/work/render/render/fr/16_01176.28.jpg'
+CUADRO 1176.28 8.1
+<string>:2: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+MAL 17 l1 tie 4.6 cerca 0.0 ['fuera', 'x.439', 'x.278', 'x.312'] -> SIN SALIDA [-0.36, -13.0, 6.24] 3.6 0.02
+MAL 17 l10 de 1.2 cerca 0.0 ['mx'] -> ARREGLA [0.86, -3.15, 0.95] 0 0.08
+MAL 17 l11 tie 4.6 cerca 0.0 ['x.279', 'fuera', 't.019', 'x.312'] -> SIN SALIDA [-0.15, -12.99, 6.26] 3.6 0.02
+LETRA 17 1184.24 UN SOLO PAÍS [-0.18, 0.0, 0.72, 0.78]
+LETRA 17 1187.71 UN SOLO PAÍS [0.07, 0.19, 0.98, 1.01]
+LETRA 17 1187.71 UN SOLO EQUIPO [0.79, 0.95, 0.97, 1.0]
+LETRA 17 1190.72 UN SOLO PAÍS [-0.04, 0.17, 0.58, 0.64]
+LETRA 17 1193.11 UN SOLO EQUIPO [0.83, 1.06, 0.64, 0.69]
+LETRA 17 1222.17 UN SOLO PAÍS [-0.0, 0.14, 0.45, 0.49]
+LETRA 17 1222.17 UN SOLO EQUIPO [0.84, 1.02, 0.44, 0.48]
+REVISADO 17 3 arreglos
+<string>:2: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:04.768  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:13.850  render           | Saved: '/home/runner/work/render/render/fr/17_01180.47.jpg'
+CUADRO 1180.47 9.1
+00:24.142  render           | Saved: '/home/runner/work/render/render/fr/17_01184.31.jpg'
+CUADRO 1184.31 10.3
+00:34.172  render           | Saved: '/home/runner/work/render/render/fr/17_01187.78.jpg'
+CUADRO 1187.78 10.0
+00:44.956  render           | Saved: '/home/runner/work/render/render/fr/17_01190.77.jpg'
+CUADRO 1190.77 10.8
+00:55.499  render           | Saved: '/home/runner/work/render/render/fr/17_01193.15.jpg'
+CUADRO 1193.15 10.5
+01:02.933  render           | Saved: '/home/runner/work/render/render/fr/17_01197.35.jpg'
+CUADRO 1197.35 7.4
+01:10.290  render           | Saved: '/home/runner/work/render/render/fr/17_01201.44.jpg'
+CUADRO 1201.44 7.4
+01:17.820  render           | Saved: '/home/runner/work/render/render/fr/17_01204.41.jpg'
+CUADRO 1204.41 7.5
+01:25.321  render           | Saved: '/home/runner/work/render/render/fr/17_01208.90.jpg'
+CUADRO 1208.9 7.5
+01:35.703  render           | Saved: '/home/runner/work/render/render/fr/17_01212.75.jpg'
+CUADRO 1212.75 10.4
+01:46.002  render           | Saved: '/home/runner/work/render/render/fr/17_01215.27.jpg'
+CUADRO 1215.27 10.3
+01:56.418  render           | Saved: '/home/runner/work/render/render/fr/17_01218.14.jpg'
+CUADRO 1218.14 10.4
+02:04.482  render           | Saved: '/home/runner/work/render/render/fr/17_01221.53.jpg'
+CUADRO 1221.53 8.1
