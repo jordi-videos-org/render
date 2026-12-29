@@ -1,0 +1,6 @@
+00:01.610  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO beach n 8.2
+00:00.580  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO komodo d 7.4
+00:00.377  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO station d 6.9
