@@ -1,0 +1,1 @@
+[{"x": ". ./prep_r.sh; NP=4 OMP=1 bash trozo.sh hide.py 22332 22680", "o": "glob-hid2k-64"}]
