@@ -1,0 +1,19 @@
+name: frb-mix
+on: {push: {branches: ['frb-mix*']}}
+permissions: {contents: write}
+jobs:
+  r:
+    name: frb-mix
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy: {fail-fast: false, matrix: {x: [BR, CO]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          mkdir -p salida; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg rubberband-cli >/dev/null 2>&1; pip install -q numpy scipy soundfile faster-whisper
+          Z=${{ matrix.x }}; (python mix.py $Z; ffmpeg -v error -i $Z/mix.flac -c:a aac -b:a 256k salida/mix_$Z.m4a; ffmpeg -v error -i $Z/mix.flac -ac 1 -ar 16000 a.wav; python asr2.py $Z a.wav es
+          if [ $Z = BR ]; then python mez.py PT salida/audio_pt.m4a; ffmpeg -v error -i salida/audio_pt.m4a -ac 1 -ar 16000 b.wav; python asr2.py PT b.wav pt; fi) 2>&1 | tee salida/log_$Z.txt
+          cd salida && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          for t in 1 2 3 4 5; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/frbmix2-${{ matrix.x }} && exit 0; sleep $((t*5)); done; exit 1
