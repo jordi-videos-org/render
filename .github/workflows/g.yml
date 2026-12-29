@@ -1,0 +1,15 @@
+name: frb-pal
+on: {push: {branches: ['frb-cla*']}}
+permissions: {contents: write}
+jobs:
+  r:
+    strategy: {matrix: {f: [0,1,2,3,4,5,6,7]}}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q faster-whisper; python a.py ${{ matrix.f }}; mkdir o; mv out.json o/${{ matrix.f }}.json; cd o; git init -q -b o; git add -A; git -c user.name=a -c user.email=a@b commit -qm o
+          for t in 1 2 3 4 5; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/frbclao-${{ matrix.f }} && exit 0; sleep 5; done; exit 1
