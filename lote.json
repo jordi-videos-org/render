@@ -1,0 +1,1 @@
+[{"x": "pip install -q numpy shapely; python3 geo_gh.py; mv anillo.json sil.json salida/", "o": "rod-geo"}]
