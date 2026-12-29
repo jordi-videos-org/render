@@ -1,0 +1,43 @@
+00:04.066  cycles           | WARNING CUEW initialization failed: Error opening the library
+06:44.150  render           | Saved: '/home/runner/work/render/render/_b.png'
+FONDO 235.8 400.3
+10:06.107  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7074 602.3
+13:28.833  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7075 202.7
+16:49.466  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7076 200.6
+20:10.256  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7077 200.8
+23:31.940  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7078 201.7
+26:55.300  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7079 203.4
+30:15.629  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7080 200.3
+33:35.863  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7081 200.2
+36:55.535  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7082 199.7
+40:15.397  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7083 199.9
+43:35.373  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7084 200.0
+46:54.887  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7085 199.5
+50:14.236  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7086 199.4
+53:32.747  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7087 198.5
+56:51.785  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7088 199.0
+01:00:10.533  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7089 198.7
+01:03:29.971  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7090 199.4
+01:06:48.999  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7091 199.0
+01:10:07.478  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7092 198.5
+01:13:25.755  render           | Saved: '/home/runner/work/render/render/_c.png'
+CUADRO 7093 198.3
