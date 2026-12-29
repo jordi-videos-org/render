@@ -1,0 +1,66 @@
+15241 564 ms
+15361 201 ms
+15481 205 ms
+15601 208 ms
+node:fs:625
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/render/render/v3d.json'
+    at Object.openSync (node:fs:625:18)
+    at Object.readFileSync (node:fs:491:35)
+    at Module.J (file:///home/runner/work/render/render/eng.mjs:8:33)
+    at lee3d (file:///home/runner/work/render/render/play.mjs:198:45)
+    at prep3d (file:///home/runner/work/render/render/play.mjs:200:283)
+    at file:///home/runner/work/render/render/play.mjs:210:50 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/render/render/v3d.json'
+}
+
+Node.js v24.24.0
+15241 552 ms
+15361 198 ms
+15481 204 ms
+15601 210 ms
+node:fs:625
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/render/render/v3d.json'
+    at Object.openSync (node:fs:625:18)
+    at Object.readFileSync (node:fs:491:35)
+    at Module.J (file:///home/runner/work/render/render/eng.mjs:8:33)
+    at lee3d (file:///home/runner/work/render/render/play.mjs:198:45)
+    at prep3d (file:///home/runner/work/render/render/play.mjs:200:283)
+    at file:///home/runner/work/render/render/play.mjs:210:50 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/render/render/v3d.json'
+}
+
+Node.js v24.24.0
+15241 554 ms
+15361 204 ms
+15481 208 ms
+15601 213 ms
+node:fs:625
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/render/render/v3d.json'
+    at Object.openSync (node:fs:625:18)
+    at Object.readFileSync (node:fs:491:35)
+    at Module.J (file:///home/runner/work/render/render/eng.mjs:8:33)
+    at lee3d (file:///home/runner/work/render/render/play.mjs:198:45)
+    at prep3d (file:///home/runner/work/render/render/play.mjs:200:283)
+    at file:///home/runner/work/render/render/play.mjs:210:50 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/render/render/v3d.json'
+}
+
+Node.js v24.24.0
