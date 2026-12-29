@@ -1,0 +1,1 @@
+[{"x": "$PY e_int.py 4 v 7014 7104; mkdir -p fr; mv v.mp4 fr/; bash cifra.sh fr", "o": "mu3o-b2-4"}, {"x": "$PY e_fron.py 27 v 3122 3182; mkdir -p fr; mv v.mp4 fr/; bash cifra.sh fr", "o": "mu3o-b2-27"}, {"x": "$PY e_est.py 17 v 35693 35753; mkdir -p fr; mv v.mp4 fr/; bash cifra.sh fr", "o": "mu3o-b2-17"}]
