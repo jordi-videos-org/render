@@ -1,0 +1,1 @@
+[{"x": "pip install -q faster-whisper >/dev/null 2>&1; python3 asr.py US0 US1 US2 MX0 h0 h1 h2", "o": "vis-asr"}, {"x": "pip install -q onnxruntime opencv-python-headless >/dev/null 2>&1; for f in raw/*.png; do python3 sube.py g.onnx $f salida/$(basename $f .png).jpg; done", "o": "vis-2k"}]
