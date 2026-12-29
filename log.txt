@@ -1,0 +1,7 @@
+00:00.993  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 90 27.7
+CUADRO 91 54.6
+CUADRO 92 81.0
+CUADRO 93 107.8
+CUADRO 94 134.3
+CUADRO 95 161.8
