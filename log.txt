@@ -1,0 +1,6 @@
+00:01.829  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO volcano n 8.7
+00:00.699  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO plaza d 9.3
+00:00.535  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO wall s 7.4
