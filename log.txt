@@ -1,0 +1,21 @@
+
+Node.js v22.24.0
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55e32b7c7040] moov atom not found
+[concat @ 0x55e32b7bdf00] Impossible to open 'p2.mp4'
+[in#0/concat @ 0x55e32b7bdc40] Error during demuxing: Invalid data found when processing input
+FALTAN
+==> p0.log <==
+
+==> p1.log <==
+
+==> p2.log <==
+werCase()==l.q)){let o=null;if(ec&&ec.c.toLowerCase()==l.q)o=G.CL[ec.c]?.o[Math.floor(G.CL[ec.c].n*.3)];else o=RO[r].find(x=>x.k.toLowerCase()==l.q)?.o;if(o?.b){const[a,b]=M.px([(o.b[0]+o.b[2])/2,(o.b[1]+o.b[3])/2]),R=cl(Math.min(o.b[2]-o.b[0],o.b[3]-o.b[1])*s*.42,34,72);c.save();c.beginPath();c.arc(a,b,R*1.15,0,TAU);c.save();c.clip();c.drawImage(E.img('b_'+l.q),a-R*1.15,b-R*1.15,R*2.3,R*2.3);c.restore();c.lineWidth=6;c.strokeStyle='#fff';c.stroke();c.lineWidth=2.5;c.strokeStyle=INK;c.stroke();c.restore();E.cara(a,b,R*.95,t,l.q,{m:'feliz',talk:bocaT(t,l.q)});burbuja(t,l.q,a,b-R*1.1)}else throw Error('sin sitio para '+l.id)}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              ^
+
+Error: sin sitio para r11a
+    at cuadro (file:///home/runner/work/render/render/play.mjs:115:687)
+    at file:///home/runner/work/render/render/play.mjs:167:25
+
+Node.js v22.24.0
+
+==> p3.log <==
