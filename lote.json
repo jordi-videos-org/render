@@ -1,0 +1,1 @@
+[{"x": ". ./prep.sh; ESC=.8 SF=20 $PY mo.py 24 fr r 34271 34413 2>&1 | grep -E \"CUADRO|PLACA|rror|File|line\" | tail -400; bash cifra.sh fr", "o": "us3-q4-0"}]
