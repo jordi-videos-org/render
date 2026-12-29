@@ -1,0 +1,16 @@
+name: gem-w
+on: {push: {branches: [gem-w]}}
+permissions: {contents: write}
+jobs:
+  gem-w:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: {f: [en_n0,en_n1,en_n2,en_n3,en_p0,de_n0,de_n1,de_n2,de_n3,de_p0]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q faster-whisper; mkdir salida; python w.py ${{ matrix.f }}; cd salida; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          for t in 1 2 3 4 5; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/gem-w-${{ matrix.f }} && exit 0; sleep 5; done
