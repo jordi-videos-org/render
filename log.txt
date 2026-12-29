@@ -1,0 +1,6 @@
+00:01.008  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO wedding d 4.7
+00:00.304  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO tower d 4.1
+00:00.272  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO motel d 5.5
