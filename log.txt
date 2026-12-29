@@ -1,0 +1,3 @@
+NO: 6 [0.63, 0.8, 0.86, 1.15, 1.01, 1.0]
+coro 0.21233436
+LUFS -14.0 TP -1.9 musica bajo voz 19.0 pistas ['Busybody', 'Finally See The Light', 'Find Them', 'Funshine', 'Going Bananas', 'Honor Bound', 'Lurking Sloth', 'Managing Mischief', 'Slice of Life', 'Wisdom in the Sun'] dur 527.0
