@@ -1,0 +1,7 @@
+  File "/home/runner/work/render/render/mo.py", line 297, in <module>
+  File "/home/runner/work/render/render/mo.py", line 289, in hace
+  File "/home/runner/work/render/render/mo.py", line 178, in fondo
+  File "/home/runner/work/render/render/mo.py", line 123, in pinta
+  File "/home/runner/work/render/render/mo.py", line 84, in pose
+  File "/home/runner/work/render/render/mo.py", line 60, in pos
+TypeError: unsupported operand type(s) for -: 'float' and 'NoneType'
