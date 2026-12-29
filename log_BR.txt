@@ -1,0 +1,4 @@
+LUFS -14.2 TP -1.9 | musica bajo voz 19.1 dB | fx pico 0.37 | pistas ['Busybody', 'Crisis', 'Funshine', 'Going Bananas', 'Heroic Age', 'Lurking Sloth', 'Managing Mischief', 'Movement Proposition', 'Prelude and Action', 'Slice of Life', 'Volatile Reaction']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+mezcla original = voz*1.714 + fondo*0.995
+salida/audio_pt.m4a LUFS -14.1 dur 685.433000 685.4333 voz-fondo dB 18.0 aceleradas 16 max [('e1', 1.12), ('h4', 1.11), ('b4', 1.08), ('h1', 1.07), ('i3', 1.07), ('l3', 1.07), ('n2', 1.07), ('g3', 1.05)]
