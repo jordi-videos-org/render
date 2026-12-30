@@ -1,0 +1,14 @@
+cand None 4
+cand 70.0 5
+cand 280.0 6
+it 0 err max 0.11495 8
+it 1 err max 0.03210 8
+it 2 err max 0.05219 9
+it 3 err max 0.07199 10
+it 4 err max 0.08996 10
+it 5 err max 0.10612 11
+it 6 err max 0.11828 12
+it 7 err max 0.12933 12
+it 8 err max 0.13455 13
+AREA err max 0.1345 MH medio 0.00316 n 189 lleno 0.9503 huecos sueltos []
+hecho s_mercury 47
