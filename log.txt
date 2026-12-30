@@ -1,0 +1,22 @@
+00:01.163  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO venus_d A 13.9
+CUADRO venus_d B 25.2
+CUADRO venus_d C 41.1
+00:00.310  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO nubes_d A 12.3
+CUADRO nubes_d B 22.8
+CUADRO nubes_d C 38.5
+00:00.577  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO nubes_c A 17.8
+CUADRO nubes_c B 32.8
+CUADRO nubes_c C 51.5
+nubes_c_A.jpg
+nubes_c_B.jpg
+nubes_c_C.jpg
+nubes_d_A.jpg
+nubes_d_B.jpg
+nubes_d_C.jpg
+venus_d_A.jpg
+venus_d_B.jpg
+venus_d_C.jpg
+venus_d_fg.png
