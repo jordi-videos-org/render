@@ -1,0 +1,4 @@
+mercury_big 32 dentro 118 lleno 0.776 fuera ['BR', 'AU', 'US', 'AR', 'KZ', 'CD', 'SA', 'MX', 'ID', 'LY', 'US2', 'IR'] 14 s
+mercury_big 31 dentro 114 lleno 0.791 fuera ['CN', 'AU', 'IN', 'AR', 'KZ', 'DZ', 'CD', 'SA', 'MX', 'ID', 'SD', 'LY'] 14 s
+mercury_big 33 dentro 116 lleno 0.768 fuera ['BR', 'AU', 'US', 'KZ', 'DZ', 'CD', 'GL', 'SA', 'MX', 'ID', 'SD', 'LY'] 14 s
+mercury_big 30 dentro 118 lleno 0.77 fuera ['CN', 'BR', 'US', 'KZ', 'DZ', 'CD', 'GL', 'SA', 'MX', 'ID', 'SD', 'US2'] 14 s
