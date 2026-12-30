@@ -1,0 +1,93 @@
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f
+Retrying in 1s [Retry 1/5].
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f
+Retrying in 2s [Retry 2/5].
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f
+Retrying in 4s [Retry 3/5].
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f
+Retrying in 8s [Retry 4/5].
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f
+Retrying in 8s [Retry 5/5].
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f
+Traceback (most recent call last):
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_http.py", line 880, in hf_raise_for_status
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/httpx2/_models.py", line 843, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx2.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f?recursive=true&expand=false'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/_snapshot_download.py", line 295, in snapshot_download
+    for f in api.list_repo_tree(
+             ~~~~~~~~~~~~~~~~~~^
+        repo_id=repo_id, recursive=True, revision=commit_hash, repo_type=repo_type
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/hf_api.py", line 4219, in list_repo_tree
+    for page, _ in self._iter_repo_tree_pages(
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        repo_id,
+        ^^^^^^^^
+    ...<5 lines>...
+        token=token,
+        ^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/hf_api.py", line 4254, in _iter_repo_tree_pages
+    for page, finished in _paginate_pages(
+                          ~~~~~~~~~~~~~~~^
+        path=tree_url, headers=headers, params={"recursive": recursive, "expand": expand}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_pagination.py", line 41, in _paginate_pages
+    r = http_backoff("GET", path, params=params, headers=headers, timeout=timeout)
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_http.py", line 643, in http_backoff
+    return next(
+        _http_backoff_base(
+    ...<9 lines>...
+        )
+    )
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_http.py", line 549, in _http_backoff_base
+    if not _should_retry(response):
+           ~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_http.py", line 524, in _should_retry
+    hf_raise_for_status(response)  # Will raise uncaught exception
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_http.py", line 1007, in hf_raise_for_status
+    raise _format(HfHubHTTPError, message, response) from e
+huggingface_hub.errors.HfHubHTTPError: (Amz CF ID: Wgd4F7JkUBSZGxSeNjB__ZjLUSC0dJVN0wVJup0FDvbXActJLnk6dw==)
+
+429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f?recursive=true&expand=false.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/asr.py", line 5, in <module>
+    m=WhisperModel('medium',device='cpu',compute_type='int8',cpu_threads=4)
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/transcribe.py", line 681, in __init__
+    model_path = download_model(
+        model_size_or_path,
+    ...<3 lines>...
+        use_auth_token=use_auth_token,
+    )
+  File "/home/runner/.local/lib/python3.14/site-packages/faster_whisper/utils.py", line 116, in download_model
+    return huggingface_hub.snapshot_download(repo_id, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/utils/_http.py", line 277, in _inner
+    return fn(*args, **kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/huggingface_hub/_snapshot_download.py", line 411, in snapshot_download
+    raise LocalEntryNotFoundError(
+    ...<4 lines>...
+    ) from api_call_error
+huggingface_hub.errors.LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: Wgd4F7JkUBSZGxSeNjB__ZjLUSC0dJVN0wVJup0FDvbXActJLnk6dw==)
+
+429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f?recursive=true&expand=false.
+An error happened while trying to locate the files on the Hub, and we cannot find the appropriate snapshot folder for the specified revision on the local disk. Please check your internet connection and try again.
