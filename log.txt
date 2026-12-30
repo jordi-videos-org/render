@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/e_can.py", line 28, in <module>
+    fb=bandera(f'fl/{SEQ[i]}.png'); bs=next(n for n in fb.node_tree.nodes if n.type=='BSDF_PRINCIPLED'); im=next(n for n in fb.node_tree.nodes if n.type=='TEX_IMAGE'); fb.node_tree.links.new(im.outputs[0],bs.inputs['Emission Color']); bs.inputs['Emission Strength'].default_value=.1
+  File "/home/runner/work/render/render/base.py", line 52, in bandera
+    m=D.materials.new('b'); m.use_nodes=True; n=m.node_tree; b=next(x for x in n.nodes if x.type=='BSDF_PRINCIPLED'); g=n.nodes.new('ShaderNodeTexCoord'); mp=n.nodes.new('ShaderNodeMapping'); im=n.nodes.new('ShaderNodeTexImage'); im.image=D.images.load(os.path.abspath(f)); im.extension='EXTEND'; w,h=im.image.size
+                                                                                                                                                                                                                                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Error: Cannot read '/home/runner/work/render/render/fl/tn.png': No such file or directory
+
+tar: fr: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
