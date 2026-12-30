@@ -1,0 +1,5 @@
+00:01.953  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_falange_032.jpg 55.4
+CUADRO fr/c_falange_033.jpg 54.7
+CUADRO fr/c_falange_034.jpg 54.4
+CUADRO fr/c_falange_035.jpg 54.7
