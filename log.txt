@@ -1,0 +1,15 @@
+00:01.587  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_corona_030.jpg 27.9
+CUADRO fr/c_corona_031.jpg 28.2
+CUADRO fr/c_corona_032.jpg 28.0
+CUADRO fr/c_corona_033.jpg 28.5
+CUADRO fr/c_corona_034.jpg 28.3
+CUADRO fr/c_corona_035.jpg 28.7
+CUADRO fr/c_corona_036.jpg 28.3
+CUADRO fr/c_corona_037.jpg 28.8
+CUADRO fr/c_corona_038.jpg 28.5
+CUADRO fr/c_corona_039.jpg 28.9
+CUADRO fr/c_corona_040.jpg 28.5
+CUADRO fr/c_corona_041.jpg 28.8
+CUADRO fr/c_corona_042.jpg 28.6
+CUADRO fr/c_corona_043.jpg 28.9
