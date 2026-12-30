@@ -1,0 +1,73 @@
+00:03.405  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 36 34.3
+CUADRO 37 66.7
+CUADRO 38 99.2
+CUADRO 39 131.9
+CUADRO 40 165.2
+CUADRO 41 199.7
+CUADRO 42 234.0
+CUADRO 43 267.4
+CUADRO 44 301.8
+CUADRO 45 336.5
+CUADRO 46 369.9
+CUADRO 47 402.5
+CUADRO 48 435.5
+CUADRO 49 468.2
+CUADRO 50 500.9
+CUADRO 51 533.1
+CUADRO 52 566.1
+CUADRO 53 598.9
+CUADRO 54 632.1
+CUADRO 55 665.8
+CUADRO 56 699.7
+CUADRO 57 735.0
+CUADRO 58 769.4
+CUADRO 59 803.9
+CUADRO 60 837.8
+CUADRO 61 871.9
+CUADRO 62 906.5
+CUADRO 63 940.7
+CUADRO 64 974.6
+CUADRO 65 1007.6
+CUADRO 66 1040.3
+CUADRO 67 1073.1
+CUADRO 68 1105.8
+CUADRO 69 1138.7
+CUADRO 70 1171.6
+CUADRO 71 1203.6
+marte_d_v036.jpg
+marte_d_v037.jpg
+marte_d_v038.jpg
+marte_d_v039.jpg
+marte_d_v040.jpg
+marte_d_v041.jpg
+marte_d_v042.jpg
+marte_d_v043.jpg
+marte_d_v044.jpg
+marte_d_v045.jpg
+marte_d_v046.jpg
+marte_d_v047.jpg
+marte_d_v048.jpg
+marte_d_v049.jpg
+marte_d_v050.jpg
+marte_d_v051.jpg
+marte_d_v052.jpg
+marte_d_v053.jpg
+marte_d_v054.jpg
+marte_d_v055.jpg
+marte_d_v056.jpg
+marte_d_v057.jpg
+marte_d_v058.jpg
+marte_d_v059.jpg
+marte_d_v060.jpg
+marte_d_v061.jpg
+marte_d_v062.jpg
+marte_d_v063.jpg
+marte_d_v064.jpg
+marte_d_v065.jpg
+marte_d_v066.jpg
+marte_d_v067.jpg
+marte_d_v068.jpg
+marte_d_v069.jpg
+marte_d_v070.jpg
+marte_d_v071.jpg
