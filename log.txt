@@ -1,0 +1,14 @@
+00:01.367  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO jupiter_d A 13.8
+CUADRO jupiter_d B 24.9
+CUADRO jupiter_d C 42.5
+00:00.282  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO jupiter_c A 16.4
+CUADRO jupiter_c B 30.3
+CUADRO jupiter_c C 44.2
+jupiter_c_A.jpg
+jupiter_c_B.jpg
+jupiter_c_C.jpg
+jupiter_d_A.jpg
+jupiter_d_B.jpg
+jupiter_d_C.jpg
