@@ -1,0 +1,1 @@
+titan_peq K 190 err max 0.0384 medio 0.00221 trozos 49 t 32.0
