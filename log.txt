@@ -1,0 +1,1 @@
+mars_peq K 195 err max 0.0223 medio 0.00251 trozos 8 t 53.0
