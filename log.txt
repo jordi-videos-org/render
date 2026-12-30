@@ -1,0 +1,1 @@
+mercury_peq K 189 err max 0.0142 medio 0.00170 trozos 15 t 44.9
