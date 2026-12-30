@@ -1,0 +1,89 @@
+en0 b2 na 4.59 | And at one thousand four hundred and seventy-seven kilos... it breaks. | and at 1 477 kilos it breaks
+en0 f2 na 1.67 | Kazakhstan. Twenty-one. | kazakhstan 21
+en0 i2 na 3.82 | Chile. Four thousand kilometers long. Twenty kilos. | chile 4 000 kilometers long 20 kilos
+en0 m2 na 5.37 | Bangladesh! One hundred and fifteen times smaller. One hundred and seventy-eight! | bangladesh 115 times smaller 178 time
+en0 n1 na 1.04 | Time for Europe. | for europe france
+en0 n4 na 2.33 | France. Sixty-six point seven. | 66 7 italy
+en0 o2 na 2.47 | Italy kicks its way in. Fifty-nine. | kicks its way in 59 spain
+en0 p2 na 1.6 | Spain. Forty-eight. | 48 norway
+en0 r2 na 3.54 | Norway. A perfect ten. Weighs five point seven. | a perfect 10 weighs 5 7
+en0 bc2 na 3.04 | Ireland. Five point four, and no pot of gold. | ireland 5 4 and no pot of gold portugal
+en0 s2 na 1.18 | Portugal, ten. | 10
+en0 v2 na 1.38 | Turkey. Eighty-eight. | turkey 88
+en0 bd2 na 1.87 | Madagascar. Thirty-four. | madagascar 34
+en0 y2 na 1.51 | Kenya. Fifty-nine. | kenya 59
+en0 z2 na 5.15 | Ethiopia! One hundred and thirty-nine. No country without a coast weighs more. | ethiopia 139 no country without a coast weighs more egypt
+en0 aa2 na 4.15 | Egypt. One hundred and twenty. Almost all of them along one river. | 120 almost all of them along one river from
+en0 ab3 na 4.36 | One hundred and thirty-three! The heaviest Spanish speaker on Earth! | 133 the heaviest spanish speaker on earth
+en0 ac2 na 1.92 | Argentina. Forty-six. | argentina 46
+en0 ad2 na 1.66 | Colombia. Fifty-four. | colombia 54
+en0 af2 na 1.83 | South Korea. Fifty-two. | south korea 52
+en0 ag2 na 2.34 | Vietnam. One hundred and two! | vietnam 102 202
+en0 bg2 na 1.75 | Thailand. Seventy-two. | thailand 72
+en0 ah2 na 2.4 | The Philippines. One hundred and eighteen. | the philippines 118
+en0 ai2 na 3.25 | Indonesia. Seventeen thousand islands... | indonesia 17 000 islands
+en0 ai4 na 3.76 | Two hundred and eighty-eight kilos! Double Russia! | 288 kilos double russia
+en0 aj2 na 4.95 | Tuvalu, nine grams. Nauru, twelve. Monaco, thirty-eight. | tuvalu 9 grams nauru 12 monaco 38 50
+en0 aj3 na 5.11 | Fifty countries, thirty-one kilos! One hundred countries, three hundred! | countries 31 kilos 100 countries 300 it
+en0 al2 na 7.16 | Nigeria. Two hundred and forty-two. By twenty one hundred, the UN expects four hundred and seventy-seven. | nigeria 242 by 2100 the un expects 477
+en0 am2 na 2.53 | DR Congo. One hundred and sixteen. | dr congo 116 brazil
+en0 an2 na 4.31 | Brazil! Two hundred and fourteen. Almost half of South America. | 214 almost half of south america pakistan
+en0 ao3 na 3.77 | Pakistan. Two hundred and fifty-nine! Fifth in the world. | 259 fifth in the world
+en0 ap4 na 4.51 | Eight hundred. Twelve hundred. One thousand four hundred and thirteen! | 800 1 200 1 413
+en0 aq5 na 7.01 | One thousand. Fourteen hundred. One thousand four hundred and seventy-six point six. | 1 000 1 400 1 476 6
+ep0 a1 ca 1.69 | Whoa, whoa, WHOAAA! | woah woah woah
+ep0 u3 de 3.32 | Eighty-three point six. Exactly on time. | 83 6 exactly on time
+ep0 ac1 ar 2.43 | Tangoooo! | tango finally
+ep0 be1 bo 2.75 | Finally, the seaaa! | the sea is
+ep0 af1 kr 1.31 | Is my hair okayyy? | my hair okay boing
+ep0 ah1 ph 2.19 | Sorry! We're seven thousand islands! | sorry were 7 000 islands
+ep1 bc1 ie 1.71 | Weeeeee! | whee ow
+ep1 ak3 us 4.37 | Three hundred and forty-nine! U S A! | 349 usa
+ep1 ap5 sc 1.68 | I'm... okay... | okay i
+ep1 aq6 sc 1.43 | Nobody... breathe. | breathe
+ep2 r1 no 1.75 | Ski juuump! | jump
+ep2 an1 br 1.64 | Goooooal! | 
+ex0 cc2 na 2.14 | Belgium. Eleven point eight. | belgium 11 8
+sn0 b2 na 4.18 | Y a los mil cuatrocientos setenta y siete kilos... se rompe. | y a los 1 477 kilos se rompe
+sn0 d2 na 3.82 | Nepal. Cincuenta veces más pequeño. Casi treinta kilos. | 50 veces mas pequeno casi 30 kilos
+sn0 f2 na 2.03 | Kazajistán. Veintiuno. | kazajistan 21
+sn0 m2 na 5.79 | ¡Bangladés! Ciento quince veces más pequeño. ¡Ciento setenta y ocho! | bangladesh 115 veces mas pequeno 178
+sn0 n4 na 2.82 | Francia. Sesenta y seis con siete. | francia 66 7 7
+sn0 o2 na 3.33 | Italia entra a patadas. Cincuenta y nueve. | italia entra a patadas 59
+sn0 p2 na 2.11 | España. Cuarenta y ocho. | espana 48
+sn0 r2 na 4.29 | Noruega. Un diez de nota. Pesa cinco con siete. | noruega un 10 de nota pesa 5 7
+sn0 v2 na 1.88 | Turquía. Ochenta y ocho. | turquia 88
+sn0 bd2 na 2.08 | Madagascar. Treinta y cuatro. | madagascar 34
+sn0 y2 na 1.86 | Kenia. Cincuenta y nueve. | kenia 59
+sn0 z2 na 5.24 | ¡Etiopía! Ciento treinta y nueve. Ningún país sin mar pesa más. | etiopia 139 ningun pais sin mar pesa mas
+sn0 ac2 na 2.28 | Argentina. Cuarenta y seis. | argentina 46
+sn0 ad2 na 2.05 | Colombia. Cincuenta y cuatro. | colombia 54
+sn0 af2 na 2.36 | Corea del Sur. Cincuenta y dos. | corea del sur 52
+sn0 ag2 na 2.17 | Vietnam. ¡Ciento dos! | vietnam 102
+sn0 bg2 na 2.19 | Tailandia. Setenta y dos. | tailandia 72
+sn0 ah2 na 2.4 | Filipinas. Ciento dieciocho. | filipinas 118
+sn0 ai2 na 3.5 | Indonesia. Diecisiete mil islas... | indonesia indonesia 17 000 islas
+sn0 ai4 na 4.29 | ¡Doscientos ochenta y ocho kilos! ¡El doble que Rusia! | 288 kilos el doble que rusia
+sn0 aj2 na 5.21 | Tuvalu, nueve gramos. Nauru, doce. Mónaco, treinta y ocho. | tuvalu 9 gramos nauru 12 monaco 38
+sn0 aj3 na 5.58 | ¡Cincuenta países, treinta y un kilos! ¡Cien países, trescientos! | 50 paises 31 kilos 100 paises 300
+sn0 al2 na 7.97 | Nigeria. Doscientos cuarenta y dos. En el año dos mil cien, la ONU espera cuatrocientos setenta y siete. | nigeria 242 en el ano 2100 la onu espera 477
+sn0 am2 na 2.06 | Congo. Ciento dieciséis. | congo 116
+sn0 an2 na 4.25 | ¡Brasil! Doscientos catorce. Casi media Sudamérica. | brasil 214 casi media sudamerica
+sn0 ao3 na 4.27 | Pakistán. ¡Doscientos cincuenta y nueve! Quinto del mundo. | pakistan 259 quinto del mundo
+sn0 ap4 na 4.53 | Ochocientos. Mil doscientos. ¡Mil cuatrocientos trece! | 800 1200 1413
+sn0 ap6 na 2.63 | ¡A sesenta y cuatro kilos del límite! | a 64 kilos del limite y
+sn0 aq5 na 6.53 | Mil. Mil cuatrocientos. Mil cuatrocientos setenta y seis con seis. | 1000 1400 1476 6
+sp0 l5 ru 3.05 | ¡Ciento cuarenta y tres! ¡Fuerte! | 143 fuerte
+sp0 u3 de 3.34 | Ochenta y tres con seis. A la hora exacta. | 83 6 a la hora exacta
+sp0 ac1 ar 1.94 | ¡Tangoooo! | tango por
+sp0 ah1 ph 2.4 | ¡Perdón! ¡Somos siete mil islas! | perdon somos 7000 islas
+sp1 q3 gb 3.16 | Sesenta y nueve con nueve. Más que Francia, creo. | 69 con 9 mas que francia creo
+sp1 bc1 ie 1.2 | ¡Yujuuuu! | yuju
+sp1 ai5 sc 1.24 | Mi muelle... | muelle un
+sp2 ae3 jp 1.51 | Ciento veintidós. | 122
+sp2 ai1 id 1.2 | ¿Solo siete mil? | solo 7000
+sp2 an1 br 2.35 | ¡Goooool! | gol hala
+sx0 cc2 na 1.9 | Bélgica. Once con ocho. | belgica 11 8
+sx0 cf2 na 3.03 | Perú. Treinta y cinco. Llamas no incluidas. | peru 35 llamas no incluidas
+voz 397.7 419.7
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
