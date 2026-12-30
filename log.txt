@@ -1,0 +1,10 @@
+197
+mercury 0.5685134
+mercury_big 119 119
+total 18580
+drwxr-xr-x  2 runner runner     4096 Dec 30 20:36 .
+drwxr-xr-x 10 runner runner     4096 Dec 30 20:36 ..
+-rw-r--r--  1 runner runner 10594836 Dec 30 20:36 mercury.jpg
+-rw-r--r--  1 runner runner  8099844 Dec 30 20:36 mercury_big.jpg
+-rw-r--r--  1 runner runner      714 Dec 30 20:36 mercury_big.json
+-rw-r--r--  1 runner runner   315365 Dec 30 20:36 mercury_big_id.png
