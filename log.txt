@@ -1,0 +1,12 @@
+13020
+13080
+13140
+total 91488
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:08 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:06 ..
+-rw-r--r--  1 runner runner 20864276 Dec 30 21:07 c20_019.mp4
+-rw-r--r--  1 runner runner 16442530 Dec 30 21:08 c22_019.mp4
+-rw-r--r--  1 runner runner 13148495 Dec 30 21:08 c24_019.mp4
+-rw-r--r--  1 runner runner 10673574 Dec 30 21:08 c26_019.mp4
+-rw-r--r--  1 runner runner 32533029 Dec 30 21:07 m019.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:08 n019.txt
