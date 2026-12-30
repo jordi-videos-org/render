@@ -1,0 +1,1 @@
+cp -r fl lilita.ttf w/ ; cd w; npm init -y >/dev/null; npm pkg set type=module >/dev/null; npm i --silent three@0.170 puppeteer-core >/dev/null 2>&1; export CH=$(which google-chrome || which chromium); cd ..
