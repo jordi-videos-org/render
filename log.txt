@@ -1,0 +1,4 @@
+00:01.182  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_ancla.png 9.3
+00:00.309  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_brujula.png 18.9
