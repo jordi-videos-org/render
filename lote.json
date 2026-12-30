@@ -1,0 +1,1 @@
+[{"x": "RAP=1 bash vid.sh 'e_tam.py' 1080x1920x8 180 200 0.45", "o": "n6v-tam2-00180"}, {"x": "RAP=1 bash vid.sh 'e_tam.py' 1080x1920x8 200 220 0.45", "o": "n6v-tam2-00200"}, {"x": "RAP=1 bash vid.sh 'e_tam.py' 1080x1920x8 220 240 0.45", "o": "n6v-tam2-00220"}]
