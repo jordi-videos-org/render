@@ -1,0 +1,4 @@
+00:01.420  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_xifos.png 3.1
+00:00.593  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_corona.png 14.9
