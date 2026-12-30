@@ -1,0 +1,12 @@
+19020
+19080
+19140
+total 93324
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:08 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:06 ..
+-rw-r--r--  1 runner runner 21223139 Dec 30 21:07 c20_028.mp4
+-rw-r--r--  1 runner runner 16084124 Dec 30 21:08 c22_028.mp4
+-rw-r--r--  1 runner runner 12227857 Dec 30 21:08 c24_028.mp4
+-rw-r--r--  1 runner runner  9405307 Dec 30 21:08 c26_028.mp4
+-rw-r--r--  1 runner runner 36598851 Dec 30 21:07 m028.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:08 n028.txt
