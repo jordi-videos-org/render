@@ -1,0 +1,8 @@
+Failed to load resource: the server responded with a status of 404 (Not Found)
+THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.
+THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.
+{"N":3373,"fin":56.21666666666667} 1009 ms
+1400 8826ms
+1420 4777ms
+1440 4603ms
+1460 4531ms
