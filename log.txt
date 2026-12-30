@@ -1,0 +1,24 @@
+00:01.392  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO titan_d A 20.6
+CUADRO titan_d B 37.1
+CUADRO titan_d C 61.0
+00:00.776  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO marte_d A 21.1
+CUADRO marte_d B 38.0
+CUADRO marte_d C 60.3
+00:00.878  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO marte_c A 21.0
+CUADRO marte_c B 38.7
+CUADRO marte_c C 63.0
+marte_c_A.jpg
+marte_c_B.jpg
+marte_c_C.jpg
+marte_c_fg.png
+marte_d_A.jpg
+marte_d_B.jpg
+marte_d_C.jpg
+marte_d_fg.png
+titan_d_A.jpg
+titan_d_B.jpg
+titan_d_C.jpg
+titan_d_fg.png
