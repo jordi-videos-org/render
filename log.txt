@@ -1,0 +1,1 @@
+moon_peq K 171 err max 0.0277 medio 0.00138 trozos 57 t 50.4
