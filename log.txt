@@ -1,0 +1,12 @@
+17160
+17220
+17280
+total 66288
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:08 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:06 ..
+-rw-r--r--  1 runner runner 15076792 Dec 30 21:07 c20_025.mp4
+-rw-r--r--  1 runner runner 11107969 Dec 30 21:07 c22_025.mp4
+-rw-r--r--  1 runner runner  8188246 Dec 30 21:08 c24_025.mp4
+-rw-r--r--  1 runner runner  6111695 Dec 30 21:08 c26_025.mp4
+-rw-r--r--  1 runner runner 27369677 Dec 30 21:07 m025.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:08 n025.txt
