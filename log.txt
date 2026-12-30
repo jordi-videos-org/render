@@ -1,0 +1,12 @@
+25200
+25260
+25320
+total 112312
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:09 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:07 ..
+-rw-r--r--  1 runner runner 25517227 Dec 30 21:08 c20_037.mp4
+-rw-r--r--  1 runner runner 19167359 Dec 30 21:09 c22_037.mp4
+-rw-r--r--  1 runner runner 14397559 Dec 30 21:09 c24_037.mp4
+-rw-r--r--  1 runner runner 10960501 Dec 30 21:09 c26_037.mp4
+-rw-r--r--  1 runner runner 44944127 Dec 30 21:08 m037.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:10 n037.txt
