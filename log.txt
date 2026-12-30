@@ -1,0 +1,16 @@
+teselas 12800 fallos 0 44.788681745529175 211 MB
+niveles 49.977479457855225
+recortes
+total 39832
+drwxr-xr-x 3 runner runner     4096 Dec 30 19:41 .
+drwxr-xr-x 7 runner runner     4096 Dec 30 19:40 ..
+drwxr-xr-x 2 runner runner     4096 Dec 30 19:40 c
+-rw-r--r-- 1 runner runner 40772938 Dec 30 19:41 mundo.jpg
+190M	sal/c
+total 234112
+drwxr-xr-x 2 runner runner     4096 Dec 30 19:41 .
+drwxr-xr-x 7 runner runner     4096 Dec 30 19:40 ..
+-rw-r--r-- 1 runner runner 83886080 Dec 30 19:41 a.aa
+-rw-r--r-- 1 runner runner 83886080 Dec 30 19:41 a.ab
+-rw-r--r-- 1 runner runner 71946240 Dec 30 19:41 a.ac
+-rw-r--r-- 1 runner runner      321 Dec 30 19:41 log.txt
