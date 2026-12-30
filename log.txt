@@ -1,0 +1,4 @@
+  File "/home/runner/work/render/render/e_can.py", line 30, in <module>
+TypeError: torno() got an unexpected keyword argument 'tap'. Did you mean 'tapa'?
+tar: fr: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
