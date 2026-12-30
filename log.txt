@@ -1,0 +1,12 @@
+9660
+9720
+9780
+total 89300
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:35 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:32 ..
+-rw-r--r--  1 runner runner 20402009 Dec 30 21:33 c20_014.mp4
+-rw-r--r--  1 runner runner 15979360 Dec 30 21:34 c22_014.mp4
+-rw-r--r--  1 runner runner 12746397 Dec 30 21:34 c24_014.mp4
+-rw-r--r--  1 runner runner 10345804 Dec 30 21:35 c26_014.mp4
+-rw-r--r--  1 runner runner 31950408 Dec 30 21:33 m014.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:35 n014.txt
