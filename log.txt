@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/horna.py", line 36, in <module>
+    json.dump(dict(pz=D,pk=PK),open('gh/datos.json','w'));print(len(D),sum(os.path.getsize(f) for f in glob.glob('gh/pz/*'))/1e6)
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'gh/datos.json'
