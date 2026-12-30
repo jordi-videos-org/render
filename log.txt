@@ -1,0 +1,5 @@
+  lleno 0.1594
+a1/1 K 10 err max 0.0173 medio 0.00356 huecos 4 trozos 3 t 2.4
+  lleno 0.3122
+a1/2 K 36 err max 0.0075 medio 0.00217 huecos 4 trozos 3 t 6.6
+  lleno 0.5345
