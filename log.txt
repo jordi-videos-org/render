@@ -1,0 +1,11 @@
+cand None 3
+cand 4.5 4
+cand 18 6
+cand 72 7
+cand 288 8
+it 0 err max 0.25261 10
+it 5 err max 0.02530 14
+it 10 err max 0.06533 18
+it 15 err max 0.07349 23
+AREA err max 0.0039 MC medio 0.00068 n 146 lleno 0.9881 huecos sueltos []
+hecho s_pluto 58
