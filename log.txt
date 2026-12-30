@@ -1,0 +1,3 @@
+00:01.199  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_dado_042.jpg 32.3
+CUADRO fr/c_dado_043.jpg 32.1
