@@ -1,0 +1,4 @@
+00:01.252  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_arco_003.jpg 11.5
+CUADRO fr/c_arco_020.jpg 11.5
+CUADRO fr/c_arco_038.jpg 11.7
