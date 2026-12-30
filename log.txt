@@ -1,0 +1,8 @@
+00:01.254  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_faro_000.jpg 29.3
+CUADRO fr/c_faro_001.jpg 29.2
+CUADRO fr/c_faro_002.jpg 29.2
+CUADRO fr/c_faro_003.jpg 28.9
+CUADRO fr/c_faro_004.jpg 28.0
+CUADRO fr/c_faro_005.jpg 28.2
+CUADRO fr/c_faro_006.jpg 28.3
