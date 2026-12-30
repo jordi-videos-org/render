@@ -1,0 +1,12 @@
+3600
+3660
+3720
+total 70216
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:14 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:12 ..
+-rw-r--r--  1 runner runner 16004287 Dec 30 21:13 c20_005.mp4
+-rw-r--r--  1 runner runner 12567145 Dec 30 21:14 c22_005.mp4
+-rw-r--r--  1 runner runner  9919280 Dec 30 21:14 c24_005.mp4
+-rw-r--r--  1 runner runner  7875479 Dec 30 21:14 c26_005.mp4
+-rw-r--r--  1 runner runner 25512742 Dec 30 21:13 m005.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:14 n005.txt
