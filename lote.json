@@ -1,0 +1,1 @@
+[{"x":"pip install -q faster-whisper >/dev/null 2>&1; python a.py ex0; bash cifra.sh fr","o":"b3at-0"},{"x":"pip install -q faster-whisper >/dev/null 2>&1; python a.py sx0; bash cifra.sh fr","o":"b3at-1"}]
