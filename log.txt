@@ -1,0 +1,4 @@
+mars0 12 dentro 153 lleno 0.752 fuera ['ID', 'US2', 'IR', 'NE', 'AO', 'ZA', 'CO', 'EG', 'NG', 'VE', 'PK', 'NA'] 11 s
+mars0 11 dentro 150 lleno 0.749 fuera ['MX', 'ID', 'MN', 'NE', 'AO', 'ML', 'ZA', 'CO', 'MR', 'TZ', 'NG', 'VE'] 11 s
+mars0 13 dentro 147 lleno 0.753 fuera ['ID', 'NE', 'AO', 'ML', 'CO', 'BO', 'MR', 'EG', 'TZ', 'NG', 'VE', 'PK'] 11 s
+mars0 10 dentro 152 lleno 0.745 fuera ['ID', 'SD', 'US2', 'AO', 'ML', 'ZA', 'CO', 'ET', 'BO', 'TZ', 'NG', 'VE'] 11 s
