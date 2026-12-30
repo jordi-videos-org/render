@@ -1,0 +1,1 @@
+pluto_peq K 146 err max 0.0730 medio 0.00183 trozos 18 t 47.5
