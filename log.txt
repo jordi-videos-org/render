@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 3, in <module>
+    import mapa
+  File "/home/runner/work/render/render/mapa.py", line 102, in <module>
+    PG={s['id']:prog(s) for s in T['S'] if s['k']=='mapa'}
+                ~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 93, in prog
+    i=ultimo(a);i.gir=t+.7
+                ^^^^^
+AttributeError: 'NoneType' object has no attribute 'gir' and no __dict__ for setting new attributes
