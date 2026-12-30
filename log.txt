@@ -1,0 +1,24 @@
+00:02.363  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO luna_d A 16.7
+CUADRO luna_d B 31.1
+CUADRO luna_d C 49.7
+00:01.530  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO luna_n A 18.1
+CUADRO luna_n B 33.5
+CUADRO luna_n C 53.8
+00:00.454  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO luna_c A 31.7
+CUADRO luna_c B 63.1
+CUADRO luna_c C 94.5
+luna_c_A.jpg
+luna_c_B.jpg
+luna_c_C.jpg
+luna_c_fg.png
+luna_d_A.jpg
+luna_d_B.jpg
+luna_d_C.jpg
+luna_d_fg.png
+luna_n_A.jpg
+luna_n_B.jpg
+luna_n_C.jpg
+luna_n_fg.png
