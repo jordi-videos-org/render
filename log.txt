@@ -1,0 +1,42 @@
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 16, in <module>
+    try:cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cuadro(float(a)),[1,88])
+                                                          ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 8, in cuadro
+    s=[x for x in T['S'] if x['t0']<=t+1e-6][-1];F=mapa.cuadro(t) if s['k']=='mapa' or tres is None else tres.cuadro(t);F=F.astype(np.float32)*V;u=t-s['t0'];i=T['S'].index(s)
+                                                   ~~~~~~~~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 337, in cuadro
+    if s['id']=='h1' and tierra_h(F,s,t) is None:return gancho(F,s,t)
+                                                        ~~~~~~^^^^^^^
+  File "/home/runner/work/render/render/mapa.py", line 325, in gancho
+    m=next(l for l in s['L'] if l['fx']=='medida')
+StopIteration
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 16, in <module>
+    try:cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cuadro(float(a)),[1,88])
+                                                          ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 8, in cuadro
+    s=[x for x in T['S'] if x['t0']<=t+1e-6][-1];F=mapa.cuadro(t) if s['k']=='mapa' or tres is None else tres.cuadro(t);F=F.astype(np.float32)*V;u=t-s['t0'];i=T['S'].index(s)
+                                                   ~~~~~~~~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 337, in cuadro
+    if s['id']=='h1' and tierra_h(F,s,t) is None:return gancho(F,s,t)
+                                                        ~~~~~~^^^^^^^
+  File "/home/runner/work/render/render/mapa.py", line 325, in gancho
+    m=next(l for l in s['L'] if l['fx']=='medida')
+StopIteration
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 16, in <module>
+    try:cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cuadro(float(a)),[1,88])
+                                                          ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 8, in cuadro
+    s=[x for x in T['S'] if x['t0']<=t+1e-6][-1];F=mapa.cuadro(t) if s['k']=='mapa' or tres is None else tres.cuadro(t);F=F.astype(np.float32)*V;u=t-s['t0'];i=T['S'].index(s)
+                                                   ~~~~~~~~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 337, in cuadro
+    if s['id']=='h1' and tierra_h(F,s,t) is None:return gancho(F,s,t)
+                                                        ~~~~~~^^^^^^^
+  File "/home/runner/work/render/render/mapa.py", line 325, in gancho
+    m=next(l for l in s['L'] if l['fx']=='medida')
+StopIteration
+ERR 0.8
+ERR 2.6
+ERR 7
