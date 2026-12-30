@@ -1,0 +1,1 @@
+[{"x": "pip install -q faster-whisper soundfile >/dev/null 2>&1; python asr.py es fin_es", "o": "fr-eu3-fin_es"}, {"x": "pip install -q faster-whisper soundfile >/dev/null 2>&1; python asr.py de fin_de", "o": "fr-eu3-fin_de"}, {"x": "pip install -q faster-whisper soundfile >/dev/null 2>&1; python asr.py fr fin_fr", "o": "fr-eu3-fin_fr"}]
