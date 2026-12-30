@@ -1,0 +1,1 @@
+[{"x":"pip install -q faster-whisper; python3 a_usca.py usca","o":"lv2-usca"},{"x":"pip install -q faster-whisper; python3 a_inpk.py inpk","o":"lv2-inpk"},{"x":"pip install -q faster-whisper; python3 a_brpt.py brpt","o":"lv2-brpt"}]
