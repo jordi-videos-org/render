@@ -1,0 +1,73 @@
+00:02.528  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 0 40.7
+CUADRO 1 79.7
+CUADRO 2 118.7
+CUADRO 3 157.5
+CUADRO 4 196.7
+CUADRO 5 236.1
+CUADRO 6 275.0
+CUADRO 7 314.4
+CUADRO 8 353.7
+CUADRO 9 392.8
+CUADRO 10 432.3
+CUADRO 11 471.6
+CUADRO 12 511.1
+CUADRO 13 550.8
+CUADRO 14 590.1
+CUADRO 15 629.7
+CUADRO 16 669.4
+CUADRO 17 708.8
+CUADRO 18 748.6
+CUADRO 19 788.4
+CUADRO 20 827.9
+CUADRO 21 867.7
+CUADRO 22 907.6
+CUADRO 23 947.2
+CUADRO 24 987.1
+CUADRO 25 1027.0
+CUADRO 26 1066.4
+CUADRO 27 1106.3
+CUADRO 28 1146.1
+CUADRO 29 1185.6
+CUADRO 30 1225.3
+CUADRO 31 1265.1
+CUADRO 32 1304.6
+CUADRO 33 1344.2
+CUADRO 34 1384.0
+CUADRO 35 1423.2
+titan_d_v000.jpg
+titan_d_v001.jpg
+titan_d_v002.jpg
+titan_d_v003.jpg
+titan_d_v004.jpg
+titan_d_v005.jpg
+titan_d_v006.jpg
+titan_d_v007.jpg
+titan_d_v008.jpg
+titan_d_v009.jpg
+titan_d_v010.jpg
+titan_d_v011.jpg
+titan_d_v012.jpg
+titan_d_v013.jpg
+titan_d_v014.jpg
+titan_d_v015.jpg
+titan_d_v016.jpg
+titan_d_v017.jpg
+titan_d_v018.jpg
+titan_d_v019.jpg
+titan_d_v020.jpg
+titan_d_v021.jpg
+titan_d_v022.jpg
+titan_d_v023.jpg
+titan_d_v024.jpg
+titan_d_v025.jpg
+titan_d_v026.jpg
+titan_d_v027.jpg
+titan_d_v028.jpg
+titan_d_v029.jpg
+titan_d_v030.jpg
+titan_d_v031.jpg
+titan_d_v032.jpg
+titan_d_v033.jpg
+titan_d_v034.jpg
+titan_d_v035.jpg
