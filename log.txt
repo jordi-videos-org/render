@@ -1,0 +1,38 @@
+Failed to load resource: the server responded with a status of 404 (Not Found)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error [TypeError]: Cannot read properties of undefined (reading 'add')
+Vt (http://127.0.0.1:38685/b.js:4385:80777)
+    at #evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:416:19)
+    at async ExecutionContext.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:302:16)
+    at async IsolatedWorld.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:103:16)
+    at async CdpFrame.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:364:20)
+    at async CdpPage.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:809:16)
+    at async file:///home/runner/work/render/render/r.mjs:7:26
+    at window.arranca (http://127.0.0.1:38685/b.js:4386:9878)
+    at Eg (http://127.0.0.1:38685/b.js:4386:2781)
+    at xg (http://127.0.0.1:38685/b.js:4384:89425)
+    at $.montaje (http://127.0.0.1:38685/b.js:4384:13582)
+
+Node.js v24.24.0
+Failed to load resource: the server responded with a status of 404 (Not Found)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error [TypeError]: Cannot read properties of undefined (reading 'add')
+Vt (http://127.0.0.1:41065/b.js:4385:80777)
+    at #evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:416:19)
+    at async ExecutionContext.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:302:16)
+    at async IsolatedWorld.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:103:16)
+    at async CdpFrame.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:364:20)
+    at async CdpPage.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:809:16)
+    at async file:///home/runner/work/render/render/r.mjs:7:26
+    at window.arranca (http://127.0.0.1:41065/b.js:4386:9878)
+    at Eg (http://127.0.0.1:41065/b.js:4386:2781)
+    at xg (http://127.0.0.1:41065/b.js:4384:89425)
+    at $.montaje (http://127.0.0.1:41065/b.js:4384:13582)
+
+Node.js v24.24.0
