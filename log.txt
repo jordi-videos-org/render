@@ -1,0 +1,12 @@
+171 51 11
+171 49 11
+160 24 24
+160 29 24
+155 5 38
+155 8 39
+152 1 54
+152 1 55
+151 0 71
+moon_small 11 dentro 151 lleno 0.537 fuera [] 71 s
+151 0 72
+moon_small 10 dentro 151 lleno 0.537 fuera [] 72 s
