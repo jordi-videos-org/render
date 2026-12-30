@@ -1,0 +1,4 @@
+moon_big 16 dentro 91 lleno 0.822 fuera ['CA', 'CD', 'GL', 'SA', 'MX', 'ID', 'SD', 'LY', 'IR', 'MN', 'PE', 'TD'] 10 s
+moon_big 15 dentro 86 lleno 0.82 fuera ['CA', 'DZ', 'CD', 'GL', 'MX', 'ID', 'SD', 'LY', 'IR', 'PE', 'TD', 'NE'] 10 s
+moon_big 17 dentro 90 lleno 0.827 fuera ['CA', 'DZ', 'CD', 'GL', 'SA', 'MX', 'ID', 'SD', 'LY', 'IR', 'MN', 'AO'] 11 s
+moon_big 14 dentro 91 lleno 0.807 fuera ['CA', 'DZ', 'CD', 'GL', 'SA', 'MX', 'ID', 'SD', 'LY', 'IR', 'MN', 'TD'] 11 s
