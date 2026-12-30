@@ -1,0 +1,31 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+133.0 4.21
+135.7 0.32
+138.4 0.24
+141.1 0.31
+143.8 0.32
+146.5 0.12
+149.2 0.12
+151.9 0.18
+154.6 0.18
+157.3 0.18
+160.0 0.19
+162.7 0.18
+165.4 0.16
+168.1 0.17
+170.8 0.1
+173.5 0.22
+176.2 0.37
+178.9 0.19
+181.6 0.12
+184.3 0.18
+187.0 0.33
+189.7 0.13
+192.4 0.17
+195.1 0.18
