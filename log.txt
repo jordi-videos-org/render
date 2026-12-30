@@ -1,0 +1,24 @@
+00:02.443  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO pluton_d A 25.3
+CUADRO pluton_d B 46.3
+CUADRO pluton_d C 73.4
+00:01.912  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO mercurio_d A 21.2
+CUADRO mercurio_d B 39.7
+CUADRO mercurio_d C 65.5
+00:01.922  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO mercurio_s A 21.9
+CUADRO mercurio_s B 40.7
+CUADRO mercurio_s C 67.0
+mercurio_d_A.jpg
+mercurio_d_B.jpg
+mercurio_d_C.jpg
+mercurio_d_fg.png
+mercurio_s_A.jpg
+mercurio_s_B.jpg
+mercurio_s_C.jpg
+mercurio_s_fg.png
+pluton_d_A.jpg
+pluton_d_B.jpg
+pluton_d_C.jpg
+pluton_d_fg.png
