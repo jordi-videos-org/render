@@ -1,0 +1,12 @@
+8820
+8880
+8940
+total 91272
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:14 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:11 ..
+-rw-r--r--  1 runner runner 20818170 Dec 30 21:12 c20_013.mp4
+-rw-r--r--  1 runner runner 16340368 Dec 30 21:13 c22_013.mp4
+-rw-r--r--  1 runner runner 12880107 Dec 30 21:13 c24_013.mp4
+-rw-r--r--  1 runner runner 10231335 Dec 30 21:14 c26_013.mp4
+-rw-r--r--  1 runner runner 33171586 Dec 30 21:12 m013.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:14 n013.txt
