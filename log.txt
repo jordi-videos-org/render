@@ -1,0 +1,19 @@
+195
+plan 303 1.57
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 17, in <module>
+    try: cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cv2.resize(fot(float(a)),(1920,1080),interpolation=cv2.INTER_AREA) if os.environ.get('MED') else fot(float(a)),[1,90]); print(a,round(time.time()-z,2),flush=True)
+                                                                      ~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 7, in fot
+    s=[x for x in T_['S'] if x['t0']<=t+1e-6][-1]; F=cuadro(t) if s['k']=='mapa' or esc3 is None else esc3.cuadro(t); u=t-s['t0']; i=T_['S'].index(s)
+                                                     ~~~~~~^^^
+  File "/home/runner/work/render/render/mundos.py", line 435, in cuadro
+    if hab and hp is None and hc!='EA' and not(rb and rb[0]==hc) and not(hv and hv[0]==hc) and not(ID=='h1' and hc in('RU','CA','CN')) and 'final' not in ev: invitado(c2,hab,t)
+                                                                                                                                                              ~~~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/mundos.py", line 98, in invitado
+    c=l['c']; u=t-l['t']+.12; fin=min(l['t']+l['d']+.30,l['e1']-.06); z=back(u/.24)*(1-ss((t-fin+.14)/.14))
+                                                        ~^^^^^^
+KeyError: 'e1'
+ERR 309
+314 1.69
+320 0.45
