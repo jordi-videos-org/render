@@ -1,0 +1,1 @@
+[{"x": ". ./prep.sh; timeout 3000 $PY mo11.py 9 fr r 318 654 2>&1 | grep -E \"CUADRO|PLACA|rror|File|line\" | tail -500; bash cifra.sh fr", "o": "n11-x9g-0"}]
