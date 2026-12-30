@@ -1,0 +1,12 @@
+16500
+16560
+16620
+total 76128
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:10 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:07 ..
+-rw-r--r--  1 runner runner 17247976 Dec 30 21:08 c20_024.mp4
+-rw-r--r--  1 runner runner 13058535 Dec 30 21:09 c22_024.mp4
+-rw-r--r--  1 runner runner  9951346 Dec 30 21:09 c24_024.mp4
+-rw-r--r--  1 runner runner  7688127 Dec 30 21:10 c26_024.mp4
+-rw-r--r--  1 runner runner 29989777 Dec 30 21:08 m024.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:10 n024.txt
