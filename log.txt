@@ -1,0 +1,79 @@
+23
+4
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+[ WARN:0@15.144] global loadsave.cpp:279 findDecoder imread_('assets/fl/x_su.png'): can't open/read file: check file path/integrity
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/escena.py", line 99, in <module>
+    for i in range(a,b):p.stdin.write(cuadro(i/60).tobytes());(i%60==0) and print(i,flush=True)
+                                      ~~~~~~^^^^^^
+  File "/home/runner/work/render/render/escena.py", line 79, in cuadro
+    E[k](_Esc(c),v,t)
+    ~~~~^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/e4.py", line 61, in m_
+    if t>=XM['LT'] and 'RU' in rest and t<s('m9'):C(c,v,'SU',72 if t<W_('m8',4)+.9 else 90,t,'triste' if t>s('m8') else 'enfado',pos=(49,56.2 if t<s('m8') else 52.6) if t<W_('m8',4)+.9 else(90,62),mira=(-.8,.2))
+                                                  ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/mot3.py", line 150, in C
+    x,y=v.xy(*(pos or G[k].c));q=quien or k.lower();cara_(v,'x_'+k,x+dx,y+dy,r*1.42,t,ex,hab(q,t),mira,sum(map(ord,k))%7,a)
+                                                    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/mot3.py", line 147, in cara_
+    with _Cap() as cx:cx.save();A3.cara(cx,v.cam,K,e,(cl(mx,-1,1),cl(my,-1,1)),b,.30+.65*(.5+.5*math.sin(t*9.3)),1. if ex=='dormido' else _parp(sem,t),dict(pcara=(lo,la),rpx=r*1.62*Z,u=9),a,1+.03*math.sin(t*2.3+sem)+.08*b,1.,0.,(b*.6,b*.6));cx.restore()
+                                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/arte.py", line 89, in cara
+    if lid>.02: cx.rectangle(x-1,oy-ry-.1,2,yl-(oy-ry)+.1); cv=tono(c)[::-1]/255*.62; cx.set_source(lg(0,oy-ry,0,yl,(0,*cv*.75),(1,*cv))); cx.fill(); cx.move_to(x-rx*1.1,yl); cx.curve_to(x-.1,yl+.035,x+.1,yl+.035,x+rx*1.1,yl); cx.set_source_rgb(*ink); cx.set_line_width(lw*1.2); cx.stroke()
+                                                               ~~~~^^^
+  File "/home/runner/work/render/render/mot3.py", line 63, in tono
+    if not k:return _to0(c)
+                    ~~~~^^^
+  File "/home/runner/work/render/render/g.py", line 72, in tono
+    def tono(c): return flag(c,300).reshape(-1,3).mean(0)
+                        ~~~~^^^^^^^
+  File "/home/runner/work/render/render/mot3.py", line 59, in flag
+    return _fl0(c,w)
+  File "/home/runner/work/render/render/g.py", line 68, in flag
+    i=cv2.imread(f'assets/fl/{c.lower()}.png')[:,:,:3];
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+[ WARN:0@14.739] global loadsave.cpp:279 findDecoder imread_('assets/fl/x_su.png'): can't open/read file: check file path/integrity
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/escena.py", line 99, in <module>
+    for i in range(a,b):p.stdin.write(cuadro(i/60).tobytes());(i%60==0) and print(i,flush=True)
+                                      ~~~~~~^^^^^^
+  File "/home/runner/work/render/render/escena.py", line 79, in cuadro
+    E[k](_Esc(c),v,t)
+    ~~~~^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/e4.py", line 61, in m_
+    if t>=XM['LT'] and 'RU' in rest and t<s('m9'):C(c,v,'SU',72 if t<W_('m8',4)+.9 else 90,t,'triste' if t>s('m8') else 'enfado',pos=(49,56.2 if t<s('m8') else 52.6) if t<W_('m8',4)+.9 else(90,62),mira=(-.8,.2))
+                                                  ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/mot3.py", line 150, in C
+    x,y=v.xy(*(pos or G[k].c));q=quien or k.lower();cara_(v,'x_'+k,x+dx,y+dy,r*1.42,t,ex,hab(q,t),mira,sum(map(ord,k))%7,a)
+                                                    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/mot3.py", line 147, in cara_
+    with _Cap() as cx:cx.save();A3.cara(cx,v.cam,K,e,(cl(mx,-1,1),cl(my,-1,1)),b,.30+.65*(.5+.5*math.sin(t*9.3)),1. if ex=='dormido' else _parp(sem,t),dict(pcara=(lo,la),rpx=r*1.62*Z,u=9),a,1+.03*math.sin(t*2.3+sem)+.08*b,1.,0.,(b*.6,b*.6));cx.restore()
+                                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/arte.py", line 89, in cara
+    if lid>.02: cx.rectangle(x-1,oy-ry-.1,2,yl-(oy-ry)+.1); cv=tono(c)[::-1]/255*.62; cx.set_source(lg(0,oy-ry,0,yl,(0,*cv*.75),(1,*cv))); cx.fill(); cx.move_to(x-rx*1.1,yl); cx.curve_to(x-.1,yl+.035,x+.1,yl+.035,x+rx*1.1,yl); cx.set_source_rgb(*ink); cx.set_line_width(lw*1.2); cx.stroke()
+                                                               ~~~~^^^
+  File "/home/runner/work/render/render/mot3.py", line 63, in tono
+    if not k:return _to0(c)
+                    ~~~~^^^
+  File "/home/runner/work/render/render/g.py", line 72, in tono
+    def tono(c): return flag(c,300).reshape(-1,3).mean(0)
+                        ~~~~^^^^^^^
+  File "/home/runner/work/render/render/mot3.py", line 59, in flag
+    return _fl0(c,w)
+  File "/home/runner/work/render/render/g.py", line 68, in flag
+    i=cv2.imread(f'assets/fl/{c.lower()}.png')[:,:,:3];
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+-rw-r--r-- 1 runner runner 261 Dec 30 20:41 s.mp4
+
+real	0m30.365s
+user	1m0.127s
+sys	0m5.020s
