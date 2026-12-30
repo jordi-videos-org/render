@@ -1,0 +1,4 @@
+pluto_big 13 dentro 62 lleno 0.832 fuera ['CN', 'BR', 'AU', 'US', 'IN', 'AR', 'KZ', 'DZ', 'CD', 'GL', 'SA', 'MX'] 12 s
+pluto_big 12 dentro 63 lleno 0.835 fuera ['CN', 'BR', 'AU', 'US', 'IN', 'AR', 'KZ', 'DZ', 'CD', 'GL', 'SA', 'MX'] 13 s
+pluto_big 10 dentro 62 lleno 0.833 fuera ['CN', 'BR', 'AU', 'US', 'IN', 'AR', 'KZ', 'DZ', 'CD', 'GL', 'SA', 'MX'] 13 s
+pluto_big 11 dentro 66 lleno 0.825 fuera ['CN', 'BR', 'AU', 'US', 'IN', 'AR', 'KZ', 'DZ', 'CD', 'GL', 'SA', 'MX'] 13 s
