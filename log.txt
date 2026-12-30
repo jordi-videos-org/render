@@ -1,0 +1,9 @@
+cand None 14
+it 0 err max 0.06162 15
+it 1 err max 0.01781 16
+it 2 err max 0.00939 16
+it 3 err max 0.00399 17
+it 4 err max 0.00466 18
+it 5 err max 0.00222 18
+AREA err max 0.0024 KW medio 0.00049 n 145 lleno 0.9934 huecos sueltos []
+hecho t1 75
