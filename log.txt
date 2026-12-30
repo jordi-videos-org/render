@@ -1,0 +1,4 @@
+00:01.465  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_tambor.png 34.3
+00:00.359  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_scutum.png 22.3
