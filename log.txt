@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 16, in <module>
+    try:cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cuadro(float(a)),[1,88])
+                                                          ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 8, in cuadro
+    s=[x for x in T['S'] if x['t0']<=t+1e-6][-1];F=mapa.cuadro(t) if s['k']=='mapa' or tres is None else tres.cuadro(t);F=F.astype(np.float32)*V;u=t-s['t0'];i=T['S'].index(s)
+                                                   ~~~~~~~~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 337, in cuadro
+    if s['id']=='h1' and tierra_h(F,s,t) is None:return gancho(F,s,t)
+                                                        ~~~~~~^^^^^^^
+  File "/home/runner/work/render/render/mapa.py", line 325, in gancho
+    m=next(l for l in s['L'] if l['fx']=='medida')
+StopIteration
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 16, in <module>
+    try:cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cuadro(float(a)),[1,88])
+                                                          ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 8, in cuadro
+    s=[x for x in T['S'] if x['t0']<=t+1e-6][-1];F=mapa.cuadro(t) if s['k']=='mapa' or tres is None else tres.cuadro(t);F=F.astype(np.float32)*V;u=t-s['t0'];i=T['S'].index(s)
+                                                   ~~~~~~~~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 337, in cuadro
+    if s['id']=='h1' and tierra_h(F,s,t) is None:return gancho(F,s,t)
+                                                        ~~~~~~^^^^^^^
+  File "/home/runner/work/render/render/mapa.py", line 325, in gancho
+    m=next(l for l in s['L'] if l['fx']=='medida')
+StopIteration
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 16, in <module>
+    try:cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cuadro(float(a)),[1,88])
+                                                          ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 8, in cuadro
+    s=[x for x in T['S'] if x['t0']<=t+1e-6][-1];F=mapa.cuadro(t) if s['k']=='mapa' or tres is None else tres.cuadro(t);F=F.astype(np.float32)*V;u=t-s['t0'];i=T['S'].index(s)
+                                                   ~~~~~~~~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 337, in cuadro
+    if s['id']=='h1' and tierra_h(F,s,t) is None:return gancho(F,s,t)
+                                                        ~~~~~~^^^^^^^
+  File "/home/runner/work/render/render/mapa.py", line 325, in gancho
+    m=next(l for l in s['L'] if l['fx']=='medida')
+StopIteration
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 16, in <module>
+    try:cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cuadro(float(a)),[1,88])
+                                                          ~~~~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 8, in cuadro
+    s=[x for x in T['S'] if x['t0']<=t+1e-6][-1];F=mapa.cuadro(t) if s['k']=='mapa' or tres is None else tres.cuadro(t);F=F.astype(np.float32)*V;u=t-s['t0'];i=T['S'].index(s)
+                                                   ~~~~~~~~~~~^^^
+  File "/home/runner/work/render/render/mapa.py", line 381, in cuadro
+    cara(cx,x,y,R*1.0,em,(0,.05) if hab else (.3*math.sin(t),0),boca(l,t) if hab else 0,parp('EA',t),t,piel=(.45,.62,.80))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/dib.py", line 96, in cara
+    lid,li,te,pu,ch,ca_,mc,mo,ex=a; lid=max(lid,bl); cx.save(); cx.translate(x,y); cx.rotate(ang); cx.scale(r*sq[0],r*sq[1]); cx.set_line_cap(ca.LINE_CAP_ROUND); cx.set_line_join(ca.LINE_JOIN_ROUND)
+                                                                                                   ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 706, in scale
+    self._check_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 107, in _check_status
+    _check_status(cairo.cairo_status(self._pointer))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/__init__.py", line 100, in _check_status
+    raise exception(message, status)
+cairocffi.CairoError: cairo returned CAIRO_STATUS_INVALID_MATRIX: b'invalid matrix (not invertible)'
+ERR 0.3
+ERR 1.3
+ERR 4.5
+ERR 9
