@@ -1,0 +1,134 @@
+  DEPRECATION: Building 'docopt' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'docopt'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+localizadas 165 no [('x649ae7', 0.56, 0.4, 8.5, 11.29, 'Ha ha ha! You could never affo'), ('d037', 1.0, 0.32, 21.76, 27.68, 'Wait. Uruguay costs eighty bil'), ('d039', 0.52, 0.38, 86.16, 20.36, 'I did the math!'), ('d086', 0.68, 0.99, 11.31, 14.46, 'One beach, please! The Bahamas'), ('d105', 0.71, 0.89, 109.29, 112.15, 'Hey. That is MY flag.'), ('d131', 0.83, 0.99, 29.43, 31.63, 'Ghana! And the rice recipe!'), ('d136', 0.78, 1.0, 25.27, 27.39, 'Peru! For the potatoes!')]
+## dup0 65 sin voz []
+  d203 inicio comido 0.32 | I do not have it. | oído: I do not have it | sil 0.615 0.655 | 56.64 58.1 -> 56.32 58.09
+  d009 final comido 0.45 | I will wait for the sales. | oído: I will wait for the sales. | sil 1.275 0.68 | 82.93 84.36 -> 82.98 84.81
+  d201 inicio comido 0.03 | Count again. | oído: count again | sil 0.5 0.945 | 103.81 104.8 -> 103.78 104.67
+  d204 inicio comido 0.49; final comido 0.26 | I do not have it. | oído: I do not have it | sil 0.945 0.87 | 106.11 107.46 -> 105.62 107.72
+  d125 inicio comido 0.25 | So close. | oído: so close. | sil 1.025 1.25 | 124.56 125.72 -> 124.31 125.6
+  d029 arrastra cola anterior 0.59 | It is... humidity. | oído: humidity | sil 0.76 1.065 | 154.46 156.6 -> 155.81 156.47
+  d032 inicio comido 0.44 | No. Not you. ANYONE but you! | oído: no not you anyone but you | sil 1.065 0.5 | 157.98 161.9 -> 157.54 161.78
+  d045 inicio comido 0.35 | We need sun. | oído: we need son | sil 0.95 0.96 | 169.25 170.6 -> 168.9 170.54
+  d050 inicio comido 0.02; final comido 0.11 | One Spain, please. For four people. | oído: one Spain please for four people | sil 0.96 1.35 | 171.52 174.12 -> 171.5 174.23
+## dup1 60 sin voz []
+  d097 inicio comido 0.50 | I told you to save. | oído: I told you to save. | sil 0.025 1.32 | 59.07 60.72 -> 58.57 60.58
+  d113 arrastra siguiente 0.20 | WHERE HAVE I HEARD THAT BEFORE?! | oído: Where have I heard that before? | sil 0.785 0.0 | 112.8 115.38 -> 112.86 115.18
+  d099 final comido 0.20 | Excuse me. | oído: Excuse me | sil 0.59 0.685 | 150.16 151.02 -> 150.21 151.22
+  d104 inicio comido 0.11 | And you, sir, are my parking lot. | oído: and you sir are my parking lot | sil 0.545 0.835 | 156.49 159.3 -> 156.38 159.22
+## dup2 52 sin voz []
+  d083 inicio comido 0.04; final comido 0.28 | My horse thinks the ocean is a legend. | oído: My horse thinks the ocean is a legend | sil 0.505 0.895 | 35.11 37.76 -> 35.07 38.04
+  d084 inicio comido 0.21 | I have a navy. In a lake. | oído: I have a navy in a lake | sil 0.465 0.98 | 42.92 44.99 -> 42.71 44.95
+  d137 inicio comido 0.26 | Which one? I have four thousand. | oído: Which one? I have four thousand | sil 0.65 0.61 | 49.17 51.74 -> 48.91 51.64
+  d109 inicio comido 0.33; final comido 0.07 | The United Kingdom. All of it. | oído: the United Kingdom all of it | sil 0.565 0.455 | 84.94 87.59 -> 84.61 87.66
+  d111 final comido 0.23 | I want my diamond back. | oído: I want my diamond back | sil 0.455 0.87 | 88.06 89.65 -> 88.11 89.88
+  d116 inicio comido 0.14 | I just want to fix one problem. Austria! | oído: I just want to fix one problem Austria | sil 0.395 0.64 | 96.83 100.05 -> 96.69 99.94
+  d119 inicio comido 0.44; final comido 0.02 | Did you hear that? Must be the wind. | oído: did you hear that must be the wind | sil 0.64 0.8 | 101.02 103.29 -> 100.58 103.31
+  d121 final comido 0.19 | Excuse me. I would like to buy New... | oído: Excuse me. I would like to buy new... | sil 0.665 0.555 | 113.83 116.52 -> 113.88 116.71
+  d166 inicio comido 0.02 | Please wrap me carefully. | oído: Please wrap me carefully. | sil 0.55 0.705 | 122.96 124.67 -> 122.94 124.55
+## dun 41 sin voz []
+  d144 inicio comido 0.13 | Strange. That bank is never closed. | oído: Strange. That bank is never closed. | sil 1.025 0.89 | 135.42 138.78 -> 135.29 138.66
+## dux 9 sin voz []
+## bg0 21 sin voz []
+  d002 inicio comido 1.60 | Deal. | oído: deal. | sil 0.69 0.325 | 4.25 4.71 -> 2.65 4.68
+  xb2fd54 inicio comido 0.32; final comido 0.03 | Get in the shopping cart. | oído: Get in the shopping cart. | sil 0.325 0.45 | 5.33 6.26 -> 5.01 6.29
+  x996590 inicio comido 2.14 | You are next, my friend. | oído: you are next my friend. | sil 0.45 0.24 | 8.88 10.03 -> 6.74 10.03
+  d000 final comido 1.09 | Canada. How much? | oído: Canada, how much? | sil 0.24 0.62 | 10.26 11.71 -> 10.27 12.8
+  d015 inicio comido 3.56; final comido 0.34 | Who? | oído: who, | sil 0.62 0.145 | 16.98 17.48 -> 13.42 17.82
+  d021 inicio comido 1.14 | Fine. Panama. To go. | oído: fine, Panama to go. | sil 0.61 0.485 | 20.68 23.07 -> 19.54 23.05
+  d155 inicio comido 0.86; final comido 0.03 | Hey. That was my shopping cart. | oído: hey, that was my shopping cart. | sil 0.485 0.275 | 24.39 26.27 -> 23.53 26.3
+  x27b9ad inicio comido 0.97 | Mexico. Push the cart. We are late. | oído: Mexico, push the cart. We are late. | sil 0.275 0.33 | 27.54 30.34 -> 26.57 30.28
+  d159 inicio comido 0.54 | Brazil. The whole party. | oído: Brazil. The whole party. | sil 0.33 0.555 | 31.15 32.7 -> 30.61 32.67
+  d162 inicio comido 1.07 | And is Canada still... | oído: And is Canada still? | sil 0.555 0.15 | 34.3 35.55 -> 33.23 35.53
+  x22a636 inicio comido 1.04; final comido 0.04 | Switzerland. How much? | oído: Switzerland. How much? | sil 0.33 0.305 | 37.72 38.98 -> 36.68 39.02
+  d172 inicio comido 0.72; final comido 0.02 | And Luxembourg. What is inside? | oído: And Luxembourg. What is inside? | sil 0.305 0.415 | 40.05 41.69 -> 39.33 41.71
+  d180 inicio comido 0.90 | You four. With the beach. | oído: You four. With the beach. | sil 0.415 0.205 | 43.02 44.59 -> 42.12 44.49
+  d188 final comido 1.04 | Me. I have six. | oído: Me. I have six. | sil 0.205 0.37 | 44.68 45.95 -> 44.7 46.98
+  d195 final comido 0.82 | Then I buy everything that is left. | oído: Then I buy everything that is left. | sil 0.37 0.4 | 47.34 48.99 -> 47.35 49.8
+  d208 inicio comido 1.02 | Is that... our money? | oído: Is that our money? | sil 0.765 0.365 | 52.58 54.08 -> 51.56 54.05
+## bg1 18 sin voz ['d039']
+  xa7c4e7 inicio comido 0.21 | It still has a broken wheel. | oído: It still has a broken wheel, | sil 0.51 0.175 | 2.42 4.18 -> 2.21 4.15
+  d010 final comido 0.07 | And me. New Zealand. I am very cheap. | oído: and me. New Zealand, I am very cheap. | sil 0.175 0.345 | 4.31 7.31 -> 4.33 7.38
+  d118 inicio comido 0.23; final comido 0.03 | Neighbor. I am right next to you. | oído: Neighbor, I am right next to you. | sil 0.345 0.345 | 7.95 10.08 -> 7.72 10.11
+  d026 inicio comido 0.14 | They are real zeros. | oído: They are real zeros. | sil 0.63 0.51 | 13.59 15.02 -> 13.45 14.98
+  d042 inicio comido 2.06 | Portugal. Come home. | oído: Portugal. Come home. | sil 1.14 0.23 | 29.62 31.29 -> 27.57 31.25
+## bg2 18 sin voz []
+  d061 inicio comido 0.38 | He still has my statues. | oído: He still has my statues. | sil 0.435 0.445 | 3.14 4.49 -> 2.77 4.46
+  d063 inicio comido 0.78 | Egypt. Wrapped as a gift. | oído: Egypt, wrapped as a gift. | sil 0.295 0.155 | 7.93 9.55 -> 7.15 9.52
+  d175 inicio comido 0.42 | How many times are you going to sell me? | oído: How many times are you going to sell me? | sil 0.275 0.275 | 17.52 19.28 -> 17.11 19.25
+  d100 inicio comido 0.38 | Who said that? | oído: Who said that? | sil 0.275 0.215 | 19.91 20.68 -> 19.52 20.64
+  d103 inicio comido 0.37 | You are the size of my parking lot. | oído: You are the size of my parking lot. | sil 0.215 0.315 | 21.23 23.03 -> 20.86 23.0
+  d102 inicio comido 0.31 | I am buying France. | oído: I am buying France, | sil 0.315 0.325 | 23.63 24.89 -> 23.32 24.86
+  d117 inicio comido 0.35 | This makes it worse. | oído: This makes it worse. | sil 0.345 0.275 | 28.05 29.15 -> 27.7 29.12
+  d154 inicio comido 0.41 | Now I am Chinese? | oído: Now I am Chinese. | sil 0.31 0.395 | 32.32 33.6 -> 31.91 33.57
+  d139 inicio comido 0.42 | Croatia. For the sun. | oído: Croatia for the sun. | sil 0.395 0.475 | 34.38 35.76 -> 33.97 35.76
+  d145 inicio comido 0.30 | Iceland. One bag of ice. | oído: Iceland. One bag of ice. | sil 0.475 0.42 | 36.54 38.69 -> 36.23 38.65
+  d153 inicio comido 0.35 | During the barbecue? | oído: During the barbecue? | sil 0.42 0.125 | 39.42 40.49 -> 39.07 40.47
+A REHACER 51 ['d203', 'd009', 'd204', 'd125', 'd032', 'd045', 'd050', 'd097', 'd099', 'd104', 'd083', 'd084', 'd137', 'd109', 'd111', 'd116', 'd119', 'd121', 'd144', 'd002', 'xb2fd54', 'x996590', 'd000', 'd015', 'd021', 'd155', 'x27b9ad', 'd159', 'd162', 'x22a636', 'd172', 'd180', 'd188', 'd195', 'd208', 'xa7c4e7', 'd010', 'd118', 'd026', 'd042', 'd061', 'd063', 'd175', 'd100', 'd103', 'd102', 'd117', 'd154', 'd139', 'd145', 'd153']
+reconstruida vs original, resto dB -83.7 k [1.6595869074375602]
+d203 437.15 I do not have it. perdido ini 0.32 fin -0.0 vel base 1.05 extra 1.0 mueve -0.22 
+d009 65.66 I will wait for the sales. perdido ini -0.05 fin 0.45 vel base 1.03 extra 1.0 mueve -0.19 
+d204 438.61 I do not have it. perdido ini 0.49 fin 0.26 vel base 1.04 extra 1.0 mueve -0.27 
+d125 298.95 So close. perdido ini 0.25 fin -0.12 vel base 1.04 extra 1.0 mueve -0.13 
+d032 117.71 No. Not you. ANYONE but you! perdido ini 0.44 fin -0.12 vel base 1.05 extra 1.0 mueve -0.13 
+d045 152.96 We need sun. perdido ini 0.35 fin -0.06 vel base 1.04 extra 1.0 mueve -0.22 
+d050 158.97 One Spain, please. For four people. perdido ini 0.02 fin 0.11 vel base 1.04 extra 1.0 mueve -0.02 
+d097 237.27 I told you to save. perdido ini 0.5 fin -0.14 vel base 1.04 extra 1.0 mueve -0.4 
+d099 238.98 Excuse me. perdido ini -0.05 fin 0.2 vel base 1.02 extra 1.0 mueve 0.0 
+d104 247.44 And you, sir, are my parking lot. perdido ini 0.11 fin -0.07 vel base 1.04 extra 1.0 mueve -0.11 
+d083 201.2 My horse thinks the ocean is a legend. perdido ini 0.04 fin 0.28 vel base 1.04 extra 1.0 mueve -0.04 
+d084 204.07 I have a navy. In a lake. perdido ini 0.21 fin -0.04 vel base 1.04 extra 1.0 mueve -0.2 
+d137 308.71 Which one? I have four thousand. perdido ini 0.26 fin -0.1 vel base 1.04 extra 1.0 mueve -0.25 
+d109 259.82 The United Kingdom. All of it. perdido ini 0.33 fin 0.07 vel base 1.04 extra 1.0 mueve -0.22 
+d111 265.08 I want my diamond back. perdido ini -0.05 fin 0.23 vel base 1.04 extra 1.0 mueve 0.0 
+d116 277.81 I just want to fix one problem. Austria! perdido ini 0.14 fin -0.11 vel base 1.04 extra 1.0 mueve -0.13 
+d119 286.53 Did you hear that? Must be the wind. perdido ini 0.44 fin 0.02 vel base 1.03 extra 1.0 mueve -0.43 
+d121 289.1 Excuse me. I would like to buy New... perdido ini -0.05 fin 0.19 vel base 1.04 extra 1.0 mueve 0.0 
+d144 368.42 Strange. That bank is never closed. perdido ini 0.13 fin -0.12 vel base 1.05 extra 1.0 mueve -0.12 
+d002 34.17 DEAL! perdido ini 1.6 fin -0.03 vel base 0.94 extra 1.06 mueve -0.13 
+xb2fd54 38.42 Get in the shopping cart! perdido ini 0.32 fin 0.03 vel base 0.93 extra 1.0 mueve -0.23 
+x996590 57.41 You are next, my friend. perdido ini 2.14 fin 0.0 vel base 0.93 extra 1.12 mueve -0.13 PISA 0.14
+d000 71.5 Canada! How much? perdido ini -0.01 fin 1.09 vel base 0.93 extra 1.0 mueve -0.37 
+d015 75.28 WHO?! perdido ini 3.56 fin 0.34 vel base 0.94 extra 1.12 mueve -0.13 PISA 2.82
+d021 81.53 Fine! Panama! To go! perdido ini 1.14 fin -0.02 vel base 0.92 extra 1.0 mueve -0.13 
+d155 342.2 Hey! That was MY shopping cart! perdido ini 0.86 fin 0.03 vel base 0.93 extra 1.0 mueve -0.74 
+x27b9ad 345.39 Mexico! Push the cart! We are late! perdido ini 0.97 fin -0.06 vel base 0.92 extra 1.0 mueve -1.05 
+d159 351.67 Brazil! The whole party! perdido ini 0.54 fin -0.02 vel base 0.93 extra 1.0 mueve -0.58 
+d162 357.38 And is Canada still... perdido ini 1.07 fin -0.02 vel base 0.93 extra 1.12 mueve -0.4 PISA 0.11
+x22a636 364.5 Switzerland! How much? perdido ini 1.04 fin 0.04 vel base 0.93 extra 1.12 mueve -0.4 PISA 0.09
+d172 371.95 And Luxembourg. What is inside? perdido ini 0.72 fin 0.02 vel base 0.93 extra 1.0 mueve -0.45 
+d180 387.78 You four! With the beach! perdido ini 0.9 fin -0.1 vel base 0.92 extra 1.0 mueve -0.41 
+d188 403.45 ME! I have six! perdido ini -0.02 fin 1.04 vel base 0.93 extra 1.09 mueve -0.13 
+d195 415.59 Then I buy everything that is LEFT! perdido ini -0.01 fin 0.82 vel base 0.93 extra 1.0 mueve 0.0 
+d208 451.61 Is that... OUR money? perdido ini 1.02 fin -0.03 vel base 0.93 extra 1.12 mueve -0.13 PISA 0.14
+xa7c4e7 348.4 It STILL has a broken wheel! perdido ini 0.21 fin -0.03 vel base 0.92 extra 1.0 mueve -0.22 
+d010 67.39 And me! New Zealand! I am very cheap! perdido ini -0.02 fin 0.07 vel base 0.93 extra 1.0 mueve 0.0 
+d118 283.98 Neighbor! I am right NEXT to you! perdido ini 0.23 fin 0.03 vel base 0.92 extra 1.0 mueve -0.31 
+d026 96.56 They are REAL zeros! perdido ini 0.14 fin -0.04 vel base 0.93 extra 1.0 mueve -0.13 
+d042 142.7 Portugal! Come home! perdido ini 2.06 fin -0.04 vel base 0.93 extra 1.01 mueve -0.74 
+d061 181.87 He still has my statues! perdido ini 0.38 fin -0.03 vel base 0.93 extra 1.0 mueve -0.13 
+d063 186.51 Egypt! Wrapped as a gift! perdido ini 0.78 fin -0.03 vel base 0.93 extra 1.0 mueve -0.4 
+d175 379.26 How many times are you going to SELL me? perdido ini 0.42 fin -0.03 vel base 0.93 extra 1.0 mueve -0.13 
+d100 239.87 Who said that? perdido ini 0.38 fin -0.03 vel base 0.98 extra 1.0 mueve -0.05 
+d103 245.25 You are the size of my PARKING LOT! perdido ini 0.37 fin -0.03 vel base 0.92 extra 1.0 mueve -0.4 
+d102 242.34 I am buying France! perdido ini 0.31 fin -0.03 vel base 0.93 extra 1.0 mueve -0.33 
+d117 282.12 This makes it WORSE! perdido ini 0.35 fin -0.02 vel base 0.93 extra 1.0 mueve -0.37 
+d154 340.06 Now I am CHINESE?! perdido ini 0.41 fin -0.03 vel base 0.93 extra 1.05 mueve -0.35 
+d139 311.5 Croatia! For the sun! perdido ini 0.42 fin -0.0 vel base 0.93 extra 1.0 mueve -0.45 
+d145 317.21 Iceland! One bag of ice! perdido ini 0.3 fin -0.04 vel base 0.93 extra 1.0 mueve -0.33 
+d153 338.53 During the BARBECUE?! perdido ini 0.35 fin -0.03 vel base 0.93 extra 1.0 mueve -0.4 
+final vs mezcla: desfase 96 gan 0.987
+pico 0.7894636
