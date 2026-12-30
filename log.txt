@@ -1,0 +1,73 @@
+00:03.810  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 0 47.8
+CUADRO 1 93.3
+CUADRO 2 139.3
+CUADRO 3 185.5
+CUADRO 4 231.6
+CUADRO 5 277.3
+CUADRO 6 323.4
+CUADRO 7 369.5
+CUADRO 8 415.7
+CUADRO 9 462.0
+CUADRO 10 507.9
+CUADRO 11 554.4
+CUADRO 12 600.6
+CUADRO 13 646.4
+CUADRO 14 691.8
+CUADRO 15 737.6
+CUADRO 16 783.3
+CUADRO 17 829.0
+CUADRO 18 874.2
+CUADRO 19 920.1
+CUADRO 20 965.7
+CUADRO 21 1011.3
+CUADRO 22 1056.3
+CUADRO 23 1101.9
+CUADRO 24 1147.2
+CUADRO 25 1192.7
+CUADRO 26 1237.7
+CUADRO 27 1282.7
+CUADRO 28 1327.5
+CUADRO 29 1372.6
+CUADRO 30 1417.3
+CUADRO 31 1462.2
+CUADRO 32 1507.2
+CUADRO 33 1551.9
+CUADRO 34 1596.6
+CUADRO 35 1641.6
+jupiter_d_v000.jpg
+jupiter_d_v001.jpg
+jupiter_d_v002.jpg
+jupiter_d_v003.jpg
+jupiter_d_v004.jpg
+jupiter_d_v005.jpg
+jupiter_d_v006.jpg
+jupiter_d_v007.jpg
+jupiter_d_v008.jpg
+jupiter_d_v009.jpg
+jupiter_d_v010.jpg
+jupiter_d_v011.jpg
+jupiter_d_v012.jpg
+jupiter_d_v013.jpg
+jupiter_d_v014.jpg
+jupiter_d_v015.jpg
+jupiter_d_v016.jpg
+jupiter_d_v017.jpg
+jupiter_d_v018.jpg
+jupiter_d_v019.jpg
+jupiter_d_v020.jpg
+jupiter_d_v021.jpg
+jupiter_d_v022.jpg
+jupiter_d_v023.jpg
+jupiter_d_v024.jpg
+jupiter_d_v025.jpg
+jupiter_d_v026.jpg
+jupiter_d_v027.jpg
+jupiter_d_v028.jpg
+jupiter_d_v029.jpg
+jupiter_d_v030.jpg
+jupiter_d_v031.jpg
+jupiter_d_v032.jpg
+jupiter_d_v033.jpg
+jupiter_d_v034.jpg
+jupiter_d_v035.jpg
