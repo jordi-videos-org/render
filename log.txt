@@ -1,0 +1,73 @@
+00:06.377  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 72 24.5
+CUADRO 73 48.1
+CUADRO 74 71.7
+CUADRO 75 95.2
+CUADRO 76 118.7
+CUADRO 77 142.2
+CUADRO 78 165.7
+CUADRO 79 189.2
+CUADRO 80 212.6
+CUADRO 81 236.1
+CUADRO 82 259.5
+CUADRO 83 282.9
+CUADRO 84 306.3
+CUADRO 85 329.5
+CUADRO 86 352.8
+CUADRO 87 376.0
+CUADRO 88 399.2
+CUADRO 89 422.4
+CUADRO 90 445.6
+CUADRO 91 468.7
+CUADRO 92 491.8
+CUADRO 93 515.0
+CUADRO 94 538.2
+CUADRO 95 561.3
+CUADRO 96 584.5
+CUADRO 97 607.8
+CUADRO 98 631.0
+CUADRO 99 654.3
+CUADRO 100 677.5
+CUADRO 101 700.7
+CUADRO 102 723.9
+CUADRO 103 747.0
+CUADRO 104 770.1
+CUADRO 105 793.2
+CUADRO 106 816.3
+CUADRO 107 839.5
+mercurio_d_v072.jpg
+mercurio_d_v073.jpg
+mercurio_d_v074.jpg
+mercurio_d_v075.jpg
+mercurio_d_v076.jpg
+mercurio_d_v077.jpg
+mercurio_d_v078.jpg
+mercurio_d_v079.jpg
+mercurio_d_v080.jpg
+mercurio_d_v081.jpg
+mercurio_d_v082.jpg
+mercurio_d_v083.jpg
+mercurio_d_v084.jpg
+mercurio_d_v085.jpg
+mercurio_d_v086.jpg
+mercurio_d_v087.jpg
+mercurio_d_v088.jpg
+mercurio_d_v089.jpg
+mercurio_d_v090.jpg
+mercurio_d_v091.jpg
+mercurio_d_v092.jpg
+mercurio_d_v093.jpg
+mercurio_d_v094.jpg
+mercurio_d_v095.jpg
+mercurio_d_v096.jpg
+mercurio_d_v097.jpg
+mercurio_d_v098.jpg
+mercurio_d_v099.jpg
+mercurio_d_v100.jpg
+mercurio_d_v101.jpg
+mercurio_d_v102.jpg
+mercurio_d_v103.jpg
+mercurio_d_v104.jpg
+mercurio_d_v105.jpg
+mercurio_d_v106.jpg
+mercurio_d_v107.jpg
