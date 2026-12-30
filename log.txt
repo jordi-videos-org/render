@@ -1,0 +1,9 @@
+00:01.382  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_brujula_036.jpg 37.5
+CUADRO fr/c_brujula_037.jpg 37.2
+CUADRO fr/c_brujula_038.jpg 36.9
+CUADRO fr/c_brujula_039.jpg 37.1
+CUADRO fr/c_brujula_040.jpg 37.1
+CUADRO fr/c_brujula_041.jpg 37.1
+CUADRO fr/c_brujula_042.jpg 37.6
+CUADRO fr/c_brujula_043.jpg 37.3
