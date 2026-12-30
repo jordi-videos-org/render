@@ -1,0 +1,9 @@
+00:04.127  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:17.977  render           | Saved: '/home/runner/work/render/render/fr/00001.jpg'
+CUADRO 0.02 13.9
+00:30.936  render           | Saved: '/home/runner/work/render/render/fr/00064.jpg'
+CUADRO 2.13 13.0
+00:44.193  render           | Saved: '/home/runner/work/render/render/fr/00094.jpg'
+CUADRO 3.15 13.3
+00:57.170  render           | Saved: '/home/runner/work/render/render/fr/00128.jpg'
+CUADRO 4.26 13.0
