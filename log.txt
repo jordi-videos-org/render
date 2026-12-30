@@ -1,0 +1,12 @@
+4800
+4860
+4920
+total 85324
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:08 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:06 ..
+-rw-r--r--  1 runner runner 19449053 Dec 30 21:07 c20_007.mp4
+-rw-r--r--  1 runner runner 14940681 Dec 30 21:08 c22_007.mp4
+-rw-r--r--  1 runner runner 11471411 Dec 30 21:08 c24_007.mp4
+-rw-r--r--  1 runner runner  8889294 Dec 30 21:08 c26_007.mp4
+-rw-r--r--  1 runner runner 32597730 Dec 30 21:07 m007.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:08 n007.txt
