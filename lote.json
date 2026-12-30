@@ -1,0 +1,1 @@
+[{"x": ". ./cam.sh; for i in 1 2; do timeout 900 node r.mjs a 1920x1080 fr f 220.5 && break; done; bash cifra.sh fr", "o": "l3eo00"}, {"x": ". ./cam.sh; for i in 1 2; do timeout 900 node r.mjs a 1920x1080 fr f 517 && break; done; bash cifra.sh fr", "o": "l3eo01"}]
