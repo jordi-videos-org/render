@@ -1,0 +1,1 @@
+[{"x": ". ./cam.sh; for i in 1 2; do node r.mjs a 1920x1080 fr r 13311 13572 && [ $(ffprobe -v error -count_packets -show_entries stream=nb_read_packets -of csv=p=0 fr/a_13311.mp4 | tr -d ,) = 261 ] && break; done; bash cifra.sh fr", "o": "r3byo51"}]
