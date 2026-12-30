@@ -1,0 +1,40 @@
+Failed to load resource: the server responded with a status of 404 (Not Found)
+{"N":31320} 3837 ms
+93 4558
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error [TypeError]: Cannot read properties of undefined (reading 'length')
+    at evaluate (evaluate at file:///home/runner/work/render/render/r.mjs:8:61, <anonymous>:0:8)
+    at #evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:416:19)
+    at async ExecutionContext.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:302:16)
+    at async IsolatedWorld.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:103:16)
+    at async CdpFrame.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:364:20)
+    at async CdpPage.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:809:16)
+    at async file:///home/runner/work/render/render/r.mjs:8:53
+    at window.foto (http://127.0.0.1:34575/b.js:3841:60771)
+    at cuadro (http://127.0.0.1:34575/b.js:3841:60075)
+    at Ur.render (http://127.0.0.1:34575/b.js:3823:18904)
+
+Node.js v24.24.0
+Failed to load resource: the server responded with a status of 404 (Not Found)
+{"N":31320} 3940 ms
+93 4460
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error [TypeError]: Cannot read properties of undefined (reading 'length')
+    at evaluate (evaluate at file:///home/runner/work/render/render/r.mjs:8:61, <anonymous>:0:8)
+    at #evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:416:19)
+    at async ExecutionContext.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:302:16)
+    at async IsolatedWorld.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:103:16)
+    at async CdpFrame.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:364:20)
+    at async CdpPage.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:809:16)
+    at async file:///home/runner/work/render/render/r.mjs:8:53
+    at window.foto (http://127.0.0.1:40367/b.js:3841:60771)
+    at cuadro (http://127.0.0.1:40367/b.js:3841:60075)
+    at Ur.render (http://127.0.0.1:40367/b.js:3823:18904)
+
+Node.js v24.24.0
