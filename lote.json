@@ -1,0 +1,1 @@
+[{"x": "pip install -q faster-whisper; python3 asr.py mz4_liberia", "o": "mz4asr-liberia"}, {"x": "pip install -q faster-whisper; python3 asr.py mz4_palau", "o": "mz4asr-palau"}, {"x": "pip install -q faster-whisper; python3 asr.py mz4_ivory", "o": "mz4asr-ivory"}]
