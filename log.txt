@@ -1,0 +1,12 @@
+1080
+1140
+1200
+total 86812
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:11 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:08 ..
+-rw-r--r--  1 runner runner 19587354 Dec 30 21:10 c20_001.mp4
+-rw-r--r--  1 runner runner 14817426 Dec 30 21:10 c22_001.mp4
+-rw-r--r--  1 runner runner 11346267 Dec 30 21:11 c24_001.mp4
+-rw-r--r--  1 runner runner  8781306 Dec 30 21:11 c26_001.mp4
+-rw-r--r--  1 runner runner 34338285 Dec 30 21:09 m001.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:11 n001.txt
