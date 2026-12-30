@@ -1,0 +1,7 @@
+https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73751/world.topo.bathy.200407.3x21600x21600.A1.jpg 28 curl: (28) Failed to connect to eoimages.gsfc.nasa.gov port 443 after 133168 ms: Could not connect to server
+curl: (28)  False
+https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73751/world.topo.bathy.200407.3x21600x21600.A1.png 28 curl: (28) Failed to connect to eoimages.gsfc.nasa.gov port 443 after 135158 ms: Could not connect to server
+curl: (28)  False
+https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/73000/73751/world.topo.bathy.200407.3x21600x21600.A1.jpg 22 curl: (22) The requested URL returned error: 404
+ False
+sin A1
