@@ -1,0 +1,10 @@
+Failed to load resource: the server responded with a status of 404 (Not Found)
+{"N":31110} 3417 ms
+THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.
+3960 4418ms
+3980 4191ms
+4000 5373ms
+4020 5578ms
+4040 5687ms
+4060 5751ms
+4080 5794ms
