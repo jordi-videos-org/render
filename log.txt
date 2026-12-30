@@ -1,0 +1,49 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+[ WARN:0@3.226] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_009.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.285] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_009.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.340] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_009.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.405] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_009.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.475] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_011.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.533] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_011.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.589] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_011.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.635] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_011.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.692] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_011.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.765] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_013.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.859] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_013.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@3.990] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_013.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.083] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_013.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.199] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_015.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.275] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_015.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.346] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_015.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.457] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_015.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.542] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_017.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.612] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_017.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.689] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_017.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.800] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_019.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.882] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_019.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@4.980] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_021.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.060] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_023.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.123] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_023.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.209] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_025.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.274] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_025.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.357] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_027.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.440] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_029.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.522] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_029.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.609] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_031.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.684] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_031.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.768] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_033.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.864] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_035.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@5.932] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_035.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@6.035] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_037.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@6.108] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_037.jpg'): can't open/read file: check file path/integrity
+[ WARN:0@6.193] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/render/render/n8/f9/c_canones_039.jpg'): can't open/read file: check file path/integrity
+total 7144
+drwxr-xr-x 2 runner runner    4096 Dec 30 15:47 .
+drwxr-xr-x 7 runner runner    4096 Dec 30 15:47 ..
+-rw-r--r-- 1 runner runner 7305842 Dec 30 15:48 cq_01186.mp4
