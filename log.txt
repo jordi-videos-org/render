@@ -1,0 +1,57 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import importlib,sys;importlib.import_module('z1').V.render(460,690,'s.mp4')
+                         ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/runner/work/render/render/z1.py", line 1, in <module>
+    from doc import *
+  File "/home/runner/work/render/render/doc.py", line 3, in <module>
+    from scipy.interpolate import PchipInterpolator as PC
+ModuleNotFoundError: No module named 'scipy'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import importlib,sys;importlib.import_module('z1').V.render(460,690,'s.mp4')
+                         ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/runner/work/render/render/z1.py", line 1, in <module>
+    from doc import *
+  File "/home/runner/work/render/render/doc.py", line 3, in <module>
+    from scipy.interpolate import PchipInterpolator as PC
+ModuleNotFoundError: No module named 'scipy'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import importlib,sys;importlib.import_module('z1').V.render(460,690,'s.mp4')
+                         ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/runner/work/render/render/z1.py", line 1, in <module>
+    from doc import *
+  File "/home/runner/work/render/render/doc.py", line 3, in <module>
+    from scipy.interpolate import PchipInterpolator as PC
+ModuleNotFoundError: No module named 'scipy'
+Can't open "s.mp4" for reading, No such file or directory
+4067E5689B7F0000:error:80000002:system library:BIO_new_file:No such file or directory:../crypto/bio/bss_file.c:67:calling fopen(s.mp4, rb)
+4067E5689B7F0000:error:10000080:BIO routines:BIO_new_file:no such file:../crypto/bio/bss_file.c:75:
