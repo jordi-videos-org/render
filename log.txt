@@ -1,0 +1,12 @@
+21780
+21840
+21900
+total 91600
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:14 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:09 ..
+-rw-r--r--  1 runner runner 20777120 Dec 30 21:11 c20_032.mp4
+-rw-r--r--  1 runner runner 16053686 Dec 30 21:12 c22_032.mp4
+-rw-r--r--  1 runner runner 12558150 Dec 30 21:13 c24_032.mp4
+-rw-r--r--  1 runner runner  9989831 Dec 30 21:14 c26_032.mp4
+-rw-r--r--  1 runner runner 34399746 Dec 30 21:10 m032.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:14 n032.txt
