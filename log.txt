@@ -1,0 +1,7 @@
+cand None 12
+it 0 err max 0.07560 14
+it 5 err max 0.18827 16
+it 10 err max 0.26730 18
+it 15 err max 0.28913 20
+AREA err max 0.0047 BZ medio 0.00023 n 115 lleno 0.5346 huecos sueltos []
+hecho a1 70
