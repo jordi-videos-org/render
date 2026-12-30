@@ -1,0 +1,10 @@
+197
+titan 0.3521978
+titan_ 126 126
+total 16520
+drwxr-xr-x  2 runner runner    4096 Dec 30 20:36 .
+drwxr-xr-x 10 runner runner    4096 Dec 30 20:36 ..
+-rw-r--r--  1 runner runner 8636413 Dec 30 20:36 titan.jpg
+-rw-r--r--  1 runner runner 7946977 Dec 30 20:36 titan_.jpg
+-rw-r--r--  1 runner runner     756 Dec 30 20:36 titan_.json
+-rw-r--r--  1 runner runner  314825 Dec 30 20:36 titan__id.png
