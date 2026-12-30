@@ -1,0 +1,10 @@
+tierra 197
+jupiter 0.66761714
+total 22336
+drwxr-xr-x  2 runner runner    4096 Dec 30 20:36 .
+drwxr-xr-x 10 runner runner    4096 Dec 30 20:35 ..
+-rw-r--r--  1 runner runner 9832970 Dec 30 20:35 earth.jpg
+-rw-r--r--  1 runner runner 9656622 Dec 30 20:36 earth_f.jpg
+-rw-r--r--  1 runner runner    1182 Dec 30 20:36 earth_f.json
+-rw-r--r--  1 runner runner  265574 Dec 30 20:36 earth_f_id.png
+-rw-r--r--  1 runner runner 3099419 Dec 30 20:36 jupiter.jpg
