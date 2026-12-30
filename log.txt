@@ -1,0 +1,10 @@
+europa_peq K 164 err max 0.0256 medio 0.00203 huecos 1 trozos 123 t 91.8
+cand None 4
+cand 70.0 6
+cand 280.0 8
+it 0 err max 0.22791 9
+it 5 err max 0.04436 13
+it 10 err max 0.06095 17
+it 15 err max 0.06539 21
+AREA err max 0.0038 NR medio 0.00123 n 164 lleno 0.9768 huecos sueltos []
+hecho s_europa 62
