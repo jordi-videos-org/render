@@ -1,0 +1,12 @@
+12180
+12240
+12300
+total 83436
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:10 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:07 ..
+-rw-r--r--  1 runner runner 18996361 Dec 30 21:09 c20_018.mp4
+-rw-r--r--  1 runner runner 14535501 Dec 30 21:09 c22_018.mp4
+-rw-r--r--  1 runner runner 11124734 Dec 30 21:10 c24_018.mp4
+-rw-r--r--  1 runner runner  8597426 Dec 30 21:10 c26_018.mp4
+-rw-r--r--  1 runner runner 32167648 Dec 30 21:08 m018.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:10 n018.txt
