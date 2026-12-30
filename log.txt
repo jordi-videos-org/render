@@ -1,0 +1,7 @@
+e1/0 K 38 err max 0.0073 medio 0.00177 huecos 1 trozos 19 t 9.1
+  lleno 0.7516
+cand None 3
+it 0 err max 0.05605 4
+it 5 err max 0.00268 5
+AREA err max 0.0017 BA medio 0.00032 n 45 lleno 0.7516 huecos sueltos []
+hecho e1 17
