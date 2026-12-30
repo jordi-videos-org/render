@@ -1,0 +1,15 @@
+00:02.546  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO titan_d A 21.1
+CUADRO titan_d B 37.8
+CUADRO titan_d C 62.4
+00:03.652  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO nubes_c A 27.4
+CUADRO nubes_c B 50.6
+CUADRO nubes_c C 80.2
+nubes_c_A.jpg
+nubes_c_B.jpg
+nubes_c_C.jpg
+titan_d_A.jpg
+titan_d_B.jpg
+titan_d_C.jpg
+titan_d_fg.png
