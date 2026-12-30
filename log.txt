@@ -1,0 +1,11 @@
+/home/runner/work/render/render/e_fab.py:49: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  GI=vac(0,0,-60); mt=D.materials.new('tierra'); mt.use_nodes=True; n_=mt.node_tree; bs=next(x for x in n_.nodes if x.type=='BSDF_PRINCIPLED'); nz=n_.nodes.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value=1.35; nz.inputs['Detail'].default_value=4; tc=n_.nodes.new('ShaderNodeTexCoord'); n_.links.new(tc.outputs['Object'],nz.inputs['Vector']); cr_=n_.nodes.new('ShaderNodeValToRGB'); e=cr_.color_ramp.elements; e[0].position=.52; e[0].color=(*lin('#2a8fe8'),1); e[1].position=.55; e[1].color=(*lin('#4fc55a'),1); n_.links.new(nz.outputs[0],cr_.inputs[0]); n_.links.new(cr_.outputs[0],bs.inputs['Base Color']); bs.inputs['Roughness'].default_value=.35; bs.inputs['Coat Weight'].default_value=.5
+00:15.358  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:29.055  render           | Saved: '/home/runner/work/render/render/fr/00801.jpg'
+CUADRO 26.71 13.7
+00:42.083  render           | Saved: '/home/runner/work/render/render/fr/00864.jpg'
+CUADRO 28.81 13.0
+00:54.999  render           | Saved: '/home/runner/work/render/render/fr/00916.jpg'
+CUADRO 30.55 12.9
+01:08.261  render           | Saved: '/home/runner/work/render/render/fr/00943.jpg'
+CUADRO 31.43 13.3
