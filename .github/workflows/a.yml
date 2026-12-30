@@ -1,0 +1,12 @@
+name: dobasr
+on: {push: {branches: ["dobasr-*"]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {x: [hi_ca,hi_cb,hi_cc,de_cd]}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q faster-whisper; python3 asr.py ${{ matrix.x }}; mkdir o; mv *.json o/; cd o; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/dobr-c1-${{ matrix.x }}
