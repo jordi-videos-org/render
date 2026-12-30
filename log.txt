@@ -1,0 +1,10 @@
+197
+moon 0.8051736
+moon_big 91 91
+total 15568
+drwxr-xr-x  2 runner runner    4096 Dec 30 20:50 .
+drwxr-xr-x 10 runner runner    4096 Dec 30 20:50 ..
+-rw-r--r--  1 runner runner 8997883 Dec 30 20:50 moon.jpg
+-rw-r--r--  1 runner runner 6672953 Dec 30 20:50 moon_big.jpg
+-rw-r--r--  1 runner runner     546 Dec 30 20:50 moon_big.json
+-rw-r--r--  1 runner runner  252009 Dec 30 20:50 moon_big_id.png
