@@ -1,0 +1,11 @@
+teselas 12800 fallos 0 52.5487961769104 211 MB
+niveles 61.17864465713501
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/a.py", line 47, in <module>
+    x,y,v=vista(g['b']);m=1.6;cv2.imwrite(f'sal/c/{c}.jpg',nit(grad(saca1(x,y,v*m,1728,3072))),q)
+                                                                    ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/a.py", line 29, in saca1
+    k=min([z for z in P if z>=min(ss,16)] or [16]);q=P[k];return cv2.remap(q,np.repeat((PX/k-.5)[None],h,0).astype(np.float32),np.repeat((PY/k-.5)[:,None],w,1).astype(np.float32),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+                                                                 ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/imgwarp.cpp:1454: error: (-215:Assertion failed) dst.cols < SHRT_MAX && dst.rows < SHRT_MAX && src.cols < SHRT_MAX && src.rows < SHRT_MAX in function 'remap'
+
