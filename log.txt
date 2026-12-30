@@ -1,0 +1,14 @@
+cand None 4
+cand 70.0 6
+cand 280.0 8
+it 0 err max 0.15390 9
+it 1 err max 0.08642 10
+it 2 err max 0.04677 11
+it 3 err max 0.05142 12
+it 4 err max 0.04416 12
+it 5 err max 0.03018 13
+it 6 err max 0.03354 14
+it 7 err max 0.03018 15
+it 8 err max 0.03354 15
+AREA err max 0.0335 VA medio 0.00091 n 171 lleno 0.9791 huecos sueltos []
+hecho s_moon 56
