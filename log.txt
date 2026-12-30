@@ -1,0 +1,7 @@
+00:01.714  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_flota_030.jpg 62.3
+CUADRO fr/c_flota_031.jpg 62.0
+CUADRO fr/c_flota_032.jpg 61.7
+CUADRO fr/c_flota_033.jpg 60.9
+CUADRO fr/c_flota_034.jpg 61.0
+CUADRO fr/c_flota_035.jpg 60.2
