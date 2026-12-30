@@ -1,0 +1,1 @@
+[{"x":"python3 a.py && tar cf - -C sal . | split -b 80M - salida/a. && ls -la salida","o":"n8r12-arteb"}]
