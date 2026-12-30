@@ -1,0 +1,25 @@
+23
+4
+Mem:              15           1          11           0           3          14
+4
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+24840 0.14
+24900 0.15
+24960 0.14
+25020 0.17
+25080 0.2
+25140 0.2
+25200 0.2
+25260 0.2
+25320 0.21
+25380 0.21
+25440 0.21
+25500 0.2
+25560 0.21
+-rw-r--r-- 1 runner runner 14034727 Dec 30 21:42 s.mp4
