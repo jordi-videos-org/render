@@ -1,0 +1,9 @@
+cand None 3
+cand 70.0 5
+cand 280.0 6
+it 0 err max 5.93364 7
+it 5 err max 5.93364 11
+it 10 err max 5.93364 14
+it 15 err max 5.93364 17
+AREA err max 6.9579 VA medio 0.03738 n 189 lleno 0.9503 huecos sueltos []
+hecho s_mercury 56
