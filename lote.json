@@ -1,0 +1,1 @@
+[{"x": "bash trozo.sh s3 0 440", "o": "n2b3-000"}, {"x": "bash trozo.sh s3 440 880", "o": "n2b3-001"}, {"x": "bash trozo.sh s3 880 1320", "o": "n2b3-002"}, {"x": "bash trozo.sh s3 1320 1760", "o": "n2b3-003"}, {"x": "bash trozo.sh s3 1760 2200", "o": "n2b3-004"}, {"x": "bash trozo.sh s3 2200 2640", "o": "n2b3-005"}]
