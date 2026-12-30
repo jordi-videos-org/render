@@ -1,0 +1,17 @@
+200 35654 0.258736
+https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_ShadedRelief_Bathymetry/default/500m/7/15/85.jpeg
+200 35654 0.237987
+https://gibs-a.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_ShadedRelief_Bathymetry/default/500m/7/15/85.jpeg
+200 35654 0.240987
+https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_ShadedRelief_Bathymetry/default/2004-07-01/500m/7/15/85.jpeg
+200 33684 0.143259
+https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_NextGeneration/default/500m/7/15/85.jpeg
+200 33684 0.191553
+https://gibs-a.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_NextGeneration/default/500m/7/15/85.jpeg
+200 33684 0.151160
+https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_NextGeneration/default/2004-07-01/500m/7/15/85.jpeg
+<ows:Identifier>VIIRS_Black_Marble
+<ows:Identifier>BlueMarble_NextGeneration
+<ows:Identifier>BlueMarble_ShadedRelief
+<ows:Identifier>BlueMarble_ShadedRelief_Bathymetry
+200 24361 0.645117
