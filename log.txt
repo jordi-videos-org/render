@@ -1,0 +1,11 @@
+/home/runner/work/render/render/e_eq2.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new('v'); m.use_nodes=True; n=m.node_tree; b=next(x for x in n.nodes if x.type=='BSDF_PRINCIPLED'); L=n.links.new; N=n.nodes.new
+/home/runner/work/render/render/e_eq2.py:25: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  LUN=mat('#ffe9c4',.95,em=0.,bump=.9,esc=.0,var=.0) if 0 else D.materials.new('luna'); LUN.use_nodes=True; n9=LUN.node_tree; b9=next(x for x in n9.nodes if x.type=='BSDF_PRINCIPLED'); t9=n9.nodes.new('ShaderNodeTexNoise'); t9.inputs['Scale'].default_value=1.7; t9.inputs['Detail'].default_value=3; c9=n9.nodes.new('ShaderNodeTexCoord'); n9.links.new(c9.outputs['Object'],t9.inputs['Vector']); r9=n9.nodes.new('ShaderNodeValToRGB'); e9=r9.color_ramp.elements; e9[0].position=.40; e9[0].color=(*lin('#c9a98a'),1); e9[1].position=.60; e9[1].color=(*lin('#fff3d6'),1); n9.links.new(t9.outputs[0],r9.inputs[0]); n9.links.new(r9.outputs[0],b9.inputs['Emission Color']); b9.inputs['Emission Strength'].default_value=.80; b9.inputs['Base Color'].default_value=(0,0,0,1)
+00:03.315  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:16.954  render           | Saved: '/home/runner/work/render/render/fr/00223.jpg'
+CUADRO 223 3.71 13.6
+00:29.287  render           | Saved: '/home/runner/work/render/render/fr/00249.jpg'
+CUADRO 249 4.15 12.3
+00:43.016  render           | Saved: '/home/runner/work/render/render/fr/00305.jpg'
+CUADRO 305 5.08 13.7
