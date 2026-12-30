@@ -1,0 +1,1 @@
+[ WARN:0@0.524] global loadsave.cpp:279 findDecoder imread_('pl/nubes_c_fg.png'): can't open/read file: check file path/integrity
