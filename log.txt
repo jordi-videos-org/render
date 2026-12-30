@@ -1,0 +1,77 @@
+  DEPRECATION: Building 'docopt' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'docopt'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+localizadas 158 no [('s11_4', 0.83, 0.76, 104.2, 106.78, 'Say it. Messi is the best.'), ('s11_5', 0.79, 0.84, 101.62, 103.68, 'I want to go home.'), ('s14_4', 0.69, 0.98, 107.38, 111.73, 'I opened a kebab shop. There i')]
+## sq0 37 sin voz []
+  s17_7 final comido 0.02 | There was traffic. | oído: There was traffic. | sil 1.29 1.095 | 40.86 41.91 -> 40.9 41.93
+  s18_1 inicio comido 0.15 | I am not leaving. | oído: I am not leaving | sil 0.38 0.62 | 58.63 60.17 -> 58.48 60.05
+  s10_2 inicio comido 0.08 | A hill. | oído: a hill? | sil 0.675 0.8 | 63.49 64.43 -> 63.41 64.31
+  s12_3 inicio comido 0.26 | What do you think I am? Hawaii? | oído: What do you think I am Hawaii? | sil 0.47 0.855 | 70.25 72.79 -> 69.99 72.67
+  s09_1 inicio comido 0.13 | The bread is... square. | oído: the bread is Square | sil 0.83 0.4 | 81.68 84.42 -> 81.55 84.3
+  s09_3 inicio comido 0.14 | It comes in a can?! IN A CAN?! | oído: it comes in a can in a can | sil 0.4 0.675 | 84.84 87.95 -> 84.7 87.83
+## sq1 33 sin voz []
+  s11_1 inicio comido 0.17 | At last! I am in Europe! I told you! | oído: At last! I am in Europe! I told you! | sil 0.425 1.05 | 29.6 33.41 -> 29.43 33.31
+  s03_4 final comido 0.27 | You can touch it. | oído: You can touch it. | sil 0.64 1.08 | 50.9 51.87 -> 50.95 52.14
+  s14_3 inicio comido 0.05 | That was the mild one. | oído: That was the mild one. | sil 1.365 1.19 | 59.49 61.1 -> 59.44 60.98
+  s04_2 inicio comido 0.08 | That is early. | oído: That is early. | sil 1.61 1.535 | 71.09 72.2 -> 71.01 72.08
+  s04_4 inicio comido 0.08 | Why is the floor moving?! | oído: Why is the floor moving? | sil 0.5 0.93 | 88.18 89.99 -> 88.1 89.86
+## sq2 33 sin voz []
+  s10_1 inicio comido 0.05 | What is this thing? | oído: what is this thing | sil 0.62 0.7 | 33.3 34.9 -> 33.25 34.78
+  s10_3 inicio comido 0.33 | I have... twenty three million... bicycles. | oído: I have 23 million bicycles | sil 0.7 0.315 | 35.81 40.67 -> 35.48 40.55
+  s12_5 inicio comido 0.20 | They are not talking. That is a fight. | oído: they are not talking that is a fight | sil 0.315 0.79 | 41.06 43.93 -> 40.86 43.83
+  s07_5 inicio comido 0.13 | Did you say pierogi? | oído: did you say pierogi | sil 0.655 0.635 | 47.54 49.16 -> 47.41 49.03
+  s12_4 final comido 0.15 | Everybody here talks with their hands! | oído: everybody here talks with their hands | sil 0.635 1.055 | 49.62 51.94 -> 49.67 52.09
+  s10_4 inicio comido 0.34 | I have a beach! I always wanted a navy! | oído: I have a beach I always wanted a Navy | sil 0.455 0.67 | 85.78 89.73 -> 85.44 89.6
+  s10_5 inicio comido 0.03 | Against who? You are neutral. | oído: against who you are neutral | sil 0.67 0.665 | 90.3 92.91 -> 90.27 92.79
+  s11_3 inicio comido 0.33 | Look at this space! I can finally stretch! | oído: look at this space I can finally stretch | sil 1.035 1.125 | 95.27 98.93 -> 94.94 98.81
+## sy1 14 sin voz []
+  sy20 inicio comido 0.25 | In September. | oído: in September. | sil 0.545 0.44 | 37.28 38.22 -> 37.03 38.1
+  sy08 inicio comido 0.16 | I can turn around! I have never turned around! | oído: I can turn around. I have never turned around | sil 0.44 0.74 | 38.7 42.12 -> 38.54 41.99
+## sy2 14 sin voz []
+  sy15 final comido 0.11 | That is all of it. | oído: That is all of it. | sil 1.09 0.755 | 21.24 23.0 -> 21.29 23.11
+  sy25 final comido 0.02 | They are very shy, mate. | oído: They are very shy, mate. | sil 0.505 0.78 | 29.11 30.86 -> 29.16 30.88
+## zs 17 sin voz []
+  sz06 final comido 0.02 | This is the best day of my life. | oído: This is the best day of my life. | sil 0.865 0.655 | 13.0 15.27 -> 13.05 15.29
+  sz13 final comido 0.12 | Why does the ground have smoke? | oído: Why does the ground have smoke? | sil 0.875 0.625 | 30.12 32.06 -> 30.17 32.19
+## zl 26 sin voz []
+## nn 48 sin voz []
+  s02_0 inicio comido 0.06 | Brazil swaps with Canada. Beach for snow. | oído: Brazil swaps with Canada, beach for snow | sil 1.74 1.71 | 154.72 158.4 -> 154.66 158.25
+## zz 0 sin voz []
+A REHACER 22 ['s18_1', 's10_2', 's12_3', 's09_1', 's09_3', 's11_1', 's03_4', 's14_3', 's04_2', 's04_4', 's10_1', 's10_3', 's12_5', 's07_5', 's12_4', 's10_4', 's11_3', 'sy20', 'sy08', 'sy15', 'sz13', 's02_0']
+reconstruida vs original, resto dB -7.7 k [2.344228815319922, 1.0471285480508996]
+s18_1 511.16 I am not leaving. perdido ini 0.15 fin -0.12 vel base 1.0 extra 1.0 mueve -0.15 
+s10_2 246.24 A hill. perdido ini 0.08 fin -0.12 vel base 1.0 extra 1.0 mueve -0.08 
+s12_3 295.62 What do you think I am? Hawaii? perdido ini 0.26 fin -0.12 vel base 1.0 extra 1.0 mueve -0.24 
+s09_1 219.43 The bread is... square. perdido ini 0.13 fin -0.12 vel base 1.0 extra 1.0 mueve -0.13 
+s09_3 223.33 It comes in a can?! IN A CAN?! perdido ini 0.14 fin -0.12 vel base 1.0 extra 1.0 mueve -0.14 
+s11_1 267.88 At last! I am in Europe! I told you! perdido ini 0.17 fin -0.1 vel base 1.0 extra 1.0 mueve -0.17 
+s03_4 96.5 You can touch it. perdido ini -0.05 fin 0.27 vel base 1.0 extra 1.0 mueve 0.0 
+s14_3 332.77 That was the mild one. perdido ini 0.05 fin -0.12 vel base 1.0 extra 1.0 mueve -0.05 
+s04_2 113.03 That is early. perdido ini 0.08 fin -0.12 vel base 1.0 extra 1.0 mueve -0.08 
+s04_4 116.77 Why is the floor moving?! perdido ini 0.08 fin -0.13 vel base 1.0 extra 1.0 mueve -0.08 
+s10_1 244.45 What is this thing? perdido ini 0.05 fin -0.12 vel base 1.0 extra 1.0 mueve -0.05 
+s10_3 247.36 I have... twenty three million... bicycl perdido ini 0.33 fin -0.12 vel base 1.0 extra 1.0 mueve -0.24 
+s12_5 302.97 They are not talking. That is a fight. perdido ini 0.2 fin -0.1 vel base 1.0 extra 1.0 mueve -0.2 
+s07_5 188.32 Did you say pierogi? perdido ini 0.13 fin -0.12 vel base 1.0 extra 1.0 mueve -0.13 
+s12_4 300.46 Everybody here talks with their hands! perdido ini -0.05 fin 0.15 vel base 1.0 extra 1.0 mueve -0.04 
+s10_4 252.75 I have a beach! I always wanted a navy! perdido ini 0.34 fin -0.13 vel base 1.0 extra 1.0 mueve -0.34 
+s11_3 275.15 Look at this space! I can finally stretc perdido ini 0.33 fin -0.12 vel base 1.0 extra 1.0 mueve -0.33 
+sy20 313.8 In September. perdido ini 0.25 fin -0.12 vel base 1.0 extra 1.0 mueve -0.24 
+sy08 171.84 I can turn around! I have never turned a perdido ini 0.16 fin -0.13 vel base 1.0 extra 1.0 mueve -0.16 
+sy15 231.86 That is all of it. perdido ini -0.05 fin 0.11 vel base 1.0 extra 1.0 mueve 0.0 
+sz13 387.57 Why does the ground have smoke? perdido ini -0.05 fin 0.12 vel base 1.0 extra 1.0 mueve 0.0 
+s02_0 59.5 Brazil swaps with Canada. Beach for snow perdido ini 0.06 fin -0.14 vel base 1.0 extra 1.0 mueve -0.06 
+final vs mezcla: desfase 0 gan 1.008
+pico 0.8142379
