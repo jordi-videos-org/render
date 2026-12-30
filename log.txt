@@ -1,0 +1,73 @@
+00:03.644  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 36 41.4
+CUADRO 37 80.5
+CUADRO 38 119.4
+CUADRO 39 158.7
+CUADRO 40 197.6
+CUADRO 41 237.0
+CUADRO 42 276.5
+CUADRO 43 315.3
+CUADRO 44 354.1
+CUADRO 45 392.8
+CUADRO 46 431.1
+CUADRO 47 469.9
+CUADRO 48 508.3
+CUADRO 49 546.5
+CUADRO 50 585.0
+CUADRO 51 623.3
+CUADRO 52 661.3
+CUADRO 53 699.7
+CUADRO 54 737.4
+CUADRO 55 775.3
+CUADRO 56 813.3
+CUADRO 57 850.7
+CUADRO 58 888.5
+CUADRO 59 926.1
+CUADRO 60 963.4
+CUADRO 61 1001.0
+CUADRO 62 1038.2
+CUADRO 63 1075.7
+CUADRO 64 1113.3
+CUADRO 65 1150.4
+CUADRO 66 1187.8
+CUADRO 67 1225.0
+CUADRO 68 1262.0
+CUADRO 69 1299.2
+CUADRO 70 1336.0
+CUADRO 71 1373.2
+venus_d_v036.jpg
+venus_d_v037.jpg
+venus_d_v038.jpg
+venus_d_v039.jpg
+venus_d_v040.jpg
+venus_d_v041.jpg
+venus_d_v042.jpg
+venus_d_v043.jpg
+venus_d_v044.jpg
+venus_d_v045.jpg
+venus_d_v046.jpg
+venus_d_v047.jpg
+venus_d_v048.jpg
+venus_d_v049.jpg
+venus_d_v050.jpg
+venus_d_v051.jpg
+venus_d_v052.jpg
+venus_d_v053.jpg
+venus_d_v054.jpg
+venus_d_v055.jpg
+venus_d_v056.jpg
+venus_d_v057.jpg
+venus_d_v058.jpg
+venus_d_v059.jpg
+venus_d_v060.jpg
+venus_d_v061.jpg
+venus_d_v062.jpg
+venus_d_v063.jpg
+venus_d_v064.jpg
+venus_d_v065.jpg
+venus_d_v066.jpg
+venus_d_v067.jpg
+venus_d_v068.jpg
+venus_d_v069.jpg
+venus_d_v070.jpg
+venus_d_v071.jpg
