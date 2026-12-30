@@ -1,0 +1,9 @@
+cand None 3
+cand 70.0 4
+cand 280.0 6
+it 0 err max 12.38319 7
+it 5 err max 12.38319 10
+it 10 err max 12.38319 13
+it 15 err max 12.38319 16
+AREA err max 0.2873 NR medio 0.00201 n 195 lleno 0.9243 huecos sueltos []
+hecho s_mars 51
