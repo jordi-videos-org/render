@@ -1,0 +1,12 @@
+18420
+18480
+18540
+total 124648
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:11 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:08 ..
+-rw-r--r--  1 runner runner 28333596 Dec 30 21:10 c20_027.mp4
+-rw-r--r--  1 runner runner 21915549 Dec 30 21:10 c22_027.mp4
+-rw-r--r--  1 runner runner 17026129 Dec 30 21:11 c24_027.mp4
+-rw-r--r--  1 runner runner 13370131 Dec 30 21:11 c26_027.mp4
+-rw-r--r--  1 runner runner 46970540 Dec 30 21:09 m027.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:11 n027.txt
