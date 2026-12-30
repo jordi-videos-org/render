@@ -1,0 +1,7 @@
+00:01.608  cycles           | WARNING CUEW initialization failed: Error opening the library
+PLACA n 6.7
+CUADRO 18.76 10 9.29
+CUADRO 19.56 10 0.57
+PLACA n 6.7
+CUADRO 20.18 11 7.5
+CUADRO 20.73 11 0.75
