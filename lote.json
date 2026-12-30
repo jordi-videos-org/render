@@ -1,0 +1,1 @@
+[{"x": "RAP=1 FPS=60 bash vid.sh 'e_eq2.py' 1080x1920x14 99 102 .32", "o": "m6x-eq2-0"}, {"x": "RAP=1 FPS=60 bash vid.sh 'e_eq2.py' 1080x1920x14 99 102 .32", "o": "m6x-eq2-1"}, {"x": "RAP=1 FPS=60 bash vid.sh 'e_eq2.py' 1080x1920x14 99 102 .32", "o": "m6x-eq2-2"}]
