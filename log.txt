@@ -1,0 +1,10 @@
+197
+venus 0.5067549
+venus_ 197 197
+total 28816
+drwxr-xr-x  2 runner runner     4096 Dec 30 20:45 .
+drwxr-xr-x 10 runner runner     4096 Dec 30 20:45 ..
+-rw-r--r--  1 runner runner 14731865 Dec 30 20:45 venus.jpg
+-rw-r--r--  1 runner runner 14439402 Dec 30 20:45 venus_.jpg
+-rw-r--r--  1 runner runner     1183 Dec 30 20:45 venus_.json
+-rw-r--r--  1 runner runner   319385 Dec 30 20:45 venus__id.png
