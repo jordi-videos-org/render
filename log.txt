@@ -1,0 +1,4 @@
+titan 17 dentro 117 lleno 0.775 fuera ['AU', 'US', 'IN', 'KZ', 'DZ', 'CD', 'SA', 'MX', 'ID', 'SD', 'LY', 'US2'] 18 s
+titan 15 dentro 123 lleno 0.768 fuera ['BR', 'AU', 'US', 'CD', 'GL', 'SA', 'MX', 'ID', 'SD', 'LY', 'US2', 'IR'] 18 s
+titan 14 dentro 122 lleno 0.767 fuera ['BR', 'AU', 'US', 'CD', 'GL', 'SA', 'MX', 'ID', 'LY', 'US2', 'IR', 'MN'] 18 s
+titan 16 dentro 120 lleno 0.767 fuera ['BR', 'AU', 'AR', 'KZ', 'DZ', 'CD', 'GL', 'SA', 'MX', 'ID', 'LY', 'US2'] 19 s
