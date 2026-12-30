@@ -1,0 +1,1 @@
+[{"x":"pip install -q faster-whisper; python3 asr.py fin_de de","o":"swv-finde-fin_de"},{"x":"pip install -q faster-whisper; python3 asr.py de_clips de","o":"swv-finde-de_clips"}]
