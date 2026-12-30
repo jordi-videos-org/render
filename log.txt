@@ -1,0 +1,10 @@
+197
+mars 0.41025737
+mars0 145 145
+total 23612
+drwxr-xr-x  2 runner runner     4096 Dec 30 20:45 .
+drwxr-xr-x 10 runner runner     4096 Dec 30 20:45 ..
+-rw-r--r--  1 runner runner 14042005 Dec 30 20:45 mars.jpg
+-rw-r--r--  1 runner runner  9768237 Dec 30 20:45 mars0.jpg
+-rw-r--r--  1 runner runner      870 Dec 30 20:45 mars0.json
+-rw-r--r--  1 runner runner   349443 Dec 30 20:45 mars0_id.png
