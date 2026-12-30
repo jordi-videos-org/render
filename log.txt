@@ -1,0 +1,5 @@
+  lleno 0.4017
+y1/1 K 12 err max 0.0013 medio 0.00054 trozos 0 t 1.8
+  lleno 0.6389
+y1/2 K 13 err max 0.0172 medio 0.00421 trozos 0 t 1.3
+  lleno 0.9339
