@@ -1,0 +1,73 @@
+00:07.995  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 72 32.0
+CUADRO 73 63.5
+CUADRO 74 95.2
+CUADRO 75 126.5
+CUADRO 76 157.6
+CUADRO 77 188.9
+CUADRO 78 220.1
+CUADRO 79 251.8
+CUADRO 80 282.7
+CUADRO 81 314.1
+CUADRO 82 345.2
+CUADRO 83 376.5
+CUADRO 84 407.0
+CUADRO 85 438.1
+CUADRO 86 469.6
+CUADRO 87 500.8
+CUADRO 88 531.4
+CUADRO 89 562.2
+CUADRO 90 593.2
+CUADRO 91 624.0
+CUADRO 92 655.1
+CUADRO 93 686.0
+CUADRO 94 716.9
+CUADRO 95 748.4
+CUADRO 96 779.4
+CUADRO 97 810.3
+CUADRO 98 841.4
+CUADRO 99 872.1
+CUADRO 100 902.9
+CUADRO 101 933.8
+CUADRO 102 964.7
+CUADRO 103 995.7
+CUADRO 104 1026.9
+CUADRO 105 1057.4
+CUADRO 106 1088.8
+CUADRO 107 1119.3
+luna_d_v072.jpg
+luna_d_v073.jpg
+luna_d_v074.jpg
+luna_d_v075.jpg
+luna_d_v076.jpg
+luna_d_v077.jpg
+luna_d_v078.jpg
+luna_d_v079.jpg
+luna_d_v080.jpg
+luna_d_v081.jpg
+luna_d_v082.jpg
+luna_d_v083.jpg
+luna_d_v084.jpg
+luna_d_v085.jpg
+luna_d_v086.jpg
+luna_d_v087.jpg
+luna_d_v088.jpg
+luna_d_v089.jpg
+luna_d_v090.jpg
+luna_d_v091.jpg
+luna_d_v092.jpg
+luna_d_v093.jpg
+luna_d_v094.jpg
+luna_d_v095.jpg
+luna_d_v096.jpg
+luna_d_v097.jpg
+luna_d_v098.jpg
+luna_d_v099.jpg
+luna_d_v100.jpg
+luna_d_v101.jpg
+luna_d_v102.jpg
+luna_d_v103.jpg
+luna_d_v104.jpg
+luna_d_v105.jpg
+luna_d_v106.jpg
+luna_d_v107.jpg
