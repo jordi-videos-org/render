@@ -1,0 +1,1 @@
+[{"x": "export HOME=/home/runner; source prep.sh; (cd w; node r.mjs inpk 1080x1920 ../fr r 280 315 2>&1 | grep -v ReadPixels); bash cifra.sh fr", "o": "m3r280-00280"}, {"x": "export HOME=/home/runner; source prep.sh; (cd w; node r.mjs inpk 1080x1920 ../fr r 315 350 2>&1 | grep -v ReadPixels); bash cifra.sh fr", "o": "m3r280-00315"}]
