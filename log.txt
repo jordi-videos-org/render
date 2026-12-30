@@ -1,0 +1,10 @@
+00:01.373  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_galeon_009.jpg 64.6
+CUADRO fr/c_galeon_010.jpg 64.4
+CUADRO fr/c_galeon_011.jpg 63.3
+CUADRO fr/c_galeon_012.jpg 63.3
+CUADRO fr/c_galeon_013.jpg 63.0
+CUADRO fr/c_galeon_014.jpg 62.4
+CUADRO fr/c_galeon_015.jpg 61.8
+CUADRO fr/c_galeon_016.jpg 62.2
+CUADRO fr/c_galeon_017.jpg 61.8
