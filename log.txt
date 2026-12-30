@@ -1,0 +1,8 @@
+00:01.722  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_testudo_007.jpg 64.5
+CUADRO fr/c_testudo_008.jpg 64.1
+CUADRO fr/c_testudo_009.jpg 64.1
+CUADRO fr/c_testudo_010.jpg 63.9
+CUADRO fr/c_testudo_011.jpg 64.0
+CUADRO fr/c_testudo_012.jpg 63.7
+CUADRO fr/c_testudo_013.jpg 64.1
