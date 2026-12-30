@@ -1,0 +1,1 @@
+[{"x":"pip install -q faster-whisper; python3 asr.py fin_de","o":"budv2-d-fin_de"}]
