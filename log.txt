@@ -1,0 +1,16 @@
+00:03.040  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO marte_c A 303.7
+CUADRO marte_c B 544.7
+CUADRO marte_c C 896.3
+00:02.099  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO venus_d A 295.7
+CUADRO venus_d B 517.6
+CUADRO venus_d C 852.5
+marte_c_A.jpg
+marte_c_B.jpg
+marte_c_C.jpg
+marte_c_fg.png
+venus_d_A.jpg
+venus_d_B.jpg
+venus_d_C.jpg
+venus_d_fg.png
