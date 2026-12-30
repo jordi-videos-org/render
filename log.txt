@@ -1,0 +1,10 @@
+197
+pluto 0.66427016
+pluto_big 66 66
+total 11668
+drwxr-xr-x  2 runner runner    4096 Dec 30 20:36 .
+drwxr-xr-x 10 runner runner    4096 Dec 30 20:36 ..
+-rw-r--r--  1 runner runner 6335850 Dec 30 20:36 pluto.jpg
+-rw-r--r--  1 runner runner 5375120 Dec 30 20:36 pluto_big.jpg
+-rw-r--r--  1 runner runner     396 Dec 30 20:36 pluto_big.json
+-rw-r--r--  1 runner runner  220251 Dec 30 20:36 pluto_big_id.png
