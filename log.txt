@@ -1,0 +1,4 @@
+00:01.993  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO nubes_d A 341.3
+CUADRO nubes_d B 624.7
+CUADRO nubes_d C 1123.1
