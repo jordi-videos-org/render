@@ -1,0 +1,1 @@
+[{"x": "RAP=1 $PY e_tam.py 540x960x10 fr f 6.4 7.6 16.4 17.6 2>&1 | tail -25; tar cf f.tar fr && bash cifra.sh f.tar", "o": "n6t-u-tam-00"}, {"x": "RAP=1 $PY e_car.py 540x960x10 fr f 15.5 17 18.4 2>&1 | tail -25; tar cf f.tar fr && bash cifra.sh f.tar", "o": "n6t-u-car-00"}]
