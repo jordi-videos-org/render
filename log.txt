@@ -1,0 +1,12 @@
+20280
+20340
+20400
+total 91648
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:09 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:07 ..
+-rw-r--r--  1 runner runner 20807726 Dec 30 21:08 c20_030.mp4
+-rw-r--r--  1 runner runner 15791994 Dec 30 21:08 c22_030.mp4
+-rw-r--r--  1 runner runner 12025029 Dec 30 21:09 c24_030.mp4
+-rw-r--r--  1 runner runner  9275802 Dec 30 21:09 c26_030.mp4
+-rw-r--r--  1 runner runner 35922258 Dec 30 21:07 m030.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:09 n030.txt
