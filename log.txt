@@ -1,0 +1,11 @@
+/home/runner/work/render/render/e_eq.py:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=D.materials.new('v'); m.use_nodes=True; n=m.node_tree; b=next(x for x in n.nodes if x.type=='BSDF_PRINCIPLED'); L=n.links.new; N=n.nodes.new
+00:02.652  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:23.847  render           | Saved: '/home/runner/work/render/render/fr/00673.jpg'
+CUADRO 22.43 21.2
+00:42.182  render           | Saved: '/home/runner/work/render/render/fr/00699.jpg'
+CUADRO 23.31 18.3
+00:58.000  render           | Saved: '/home/runner/work/render/render/fr/00734.jpg'
+CUADRO 24.46 15.8
+01:15.377  render           | Saved: '/home/runner/work/render/render/fr/00803.jpg'
+CUADRO 26.77 17.4
