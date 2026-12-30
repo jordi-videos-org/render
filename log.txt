@@ -1,0 +1,9 @@
+cand None 5
+cand 70.0 7
+cand 280.0 10
+it 0 err max 0.41241 12
+it 5 err max 0.03136 16
+it 10 err max 0.02867 21
+it 15 err max 0.02861 25
+AREA err max 0.0089 VA medio 0.00058 n 190 lleno 0.9456 huecos sueltos []
+hecho s_titan 84
