@@ -1,0 +1,33 @@
+Failed to load resource: the server responded with a status of 404 (Not Found)
+Failed to load resource: the server responded with a status of 404 (Not Found)
+Failed to load resource: the server responded with a status of 404 (Not Found)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error: p1.jpg
+    at #evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:416:19)
+    at async ExecutionContext.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:302:16)
+    at async IsolatedWorld.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:103:16)
+    at async CdpFrame.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:364:20)
+    at async CdpPage.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:809:16)
+    at async file:///home/runner/work/render/render/r.mjs:7:26
+    at p.onerror (http://127.0.0.1:45461/b.js:4386:9270)
+
+Node.js v24.24.0
+Failed to load resource: the server responded with a status of 404 (Not Found)
+Failed to load resource: the server responded with a status of 404 (Not Found)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error: p1.jpg
+    at #evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:416:19)
+    at async ExecutionContext.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/ExecutionContext.js:302:16)
+    at async IsolatedWorld.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/cdp/IsolatedWorld.js:103:16)
+    at async CdpFrame.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:364:20)
+    at async CdpPage.evaluate (file:///home/runner/work/render/render/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:809:16)
+    at async file:///home/runner/work/render/render/r.mjs:7:26
+    at p.onerror (http://127.0.0.1:40107/b.js:4386:9270)
+
+Node.js v24.24.0
