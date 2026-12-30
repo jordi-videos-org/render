@@ -1,0 +1,5 @@
+  lleno 0.3853
+t1/1 K 35 err max 0.0164 medio 0.00315 trozos 8 t 6.5
+  lleno 0.6615
+t1/2 K 46 err max 1.0000 medio 0.04517 trozos -1 t 5.0
+  lleno 0.9937
