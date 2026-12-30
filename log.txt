@@ -1,0 +1,1 @@
+[ WARN:0@0.728] global loadsave.cpp:279 findDecoder imread_('pl/jupiter_d_fg.png'): can't open/read file: check file path/integrity
