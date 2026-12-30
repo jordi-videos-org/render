@@ -1,0 +1,6 @@
+y3/0 K 10 err max 0.0014 medio 0.00044 huecos 1 trozos 0 t 6.9
+  lleno 0.9833
+cand None 4
+it 0 err max 0.00150 5
+AREA err max 0.0015 AR medio 0.00052 n 10 lleno 0.983 huecos sueltos []
+hecho y3 17
