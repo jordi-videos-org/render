@@ -1,0 +1,12 @@
+27420
+27480
+27540
+total 82000
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:10 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:06 ..
+-rw-r--r--  1 runner runner 18862835 Dec 30 21:08 c20_040.mp4
+-rw-r--r--  1 runner runner 14688513 Dec 30 21:09 c22_040.mp4
+-rw-r--r--  1 runner runner 11630063 Dec 30 21:10 c24_040.mp4
+-rw-r--r--  1 runner runner  9380899 Dec 30 21:10 c26_040.mp4
+-rw-r--r--  1 runner runner 29379791 Dec 30 21:08 m040.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:10 n040.txt
