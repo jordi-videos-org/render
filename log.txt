@@ -1,0 +1,73 @@
+00:04.484  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 36 37.6
+CUADRO 37 73.8
+CUADRO 38 110.2
+CUADRO 39 146.3
+CUADRO 40 182.8
+CUADRO 41 219.0
+CUADRO 42 255.1
+CUADRO 43 291.7
+CUADRO 44 327.7
+CUADRO 45 364.0
+CUADRO 46 400.2
+CUADRO 47 436.1
+CUADRO 48 472.4
+CUADRO 49 508.3
+CUADRO 50 544.5
+CUADRO 51 580.5
+CUADRO 52 616.3
+CUADRO 53 652.4
+CUADRO 54 688.0
+CUADRO 55 723.9
+CUADRO 56 759.7
+CUADRO 57 795.2
+CUADRO 58 831.1
+CUADRO 59 866.5
+CUADRO 60 902.3
+CUADRO 61 937.8
+CUADRO 62 973.1
+CUADRO 63 1008.6
+CUADRO 64 1043.7
+CUADRO 65 1079.1
+CUADRO 66 1114.1
+CUADRO 67 1149.4
+CUADRO 68 1184.5
+CUADRO 69 1219.4
+CUADRO 70 1254.6
+CUADRO 71 1289.4
+pluton_d_v036.jpg
+pluton_d_v037.jpg
+pluton_d_v038.jpg
+pluton_d_v039.jpg
+pluton_d_v040.jpg
+pluton_d_v041.jpg
+pluton_d_v042.jpg
+pluton_d_v043.jpg
+pluton_d_v044.jpg
+pluton_d_v045.jpg
+pluton_d_v046.jpg
+pluton_d_v047.jpg
+pluton_d_v048.jpg
+pluton_d_v049.jpg
+pluton_d_v050.jpg
+pluton_d_v051.jpg
+pluton_d_v052.jpg
+pluton_d_v053.jpg
+pluton_d_v054.jpg
+pluton_d_v055.jpg
+pluton_d_v056.jpg
+pluton_d_v057.jpg
+pluton_d_v058.jpg
+pluton_d_v059.jpg
+pluton_d_v060.jpg
+pluton_d_v061.jpg
+pluton_d_v062.jpg
+pluton_d_v063.jpg
+pluton_d_v064.jpg
+pluton_d_v065.jpg
+pluton_d_v066.jpg
+pluton_d_v067.jpg
+pluton_d_v068.jpg
+pluton_d_v069.jpg
+pluton_d_v070.jpg
+pluton_d_v071.jpg
