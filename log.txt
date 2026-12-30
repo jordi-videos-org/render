@@ -1,0 +1,4 @@
+p2/0 K 37 err max 0.0071 medio 0.00081 trozos 0 t 7.0
+  lleno 0.3331
+p2/1 K 36 err max 1.0000 medio 0.05609 trozos 0 t 5.7
+  lleno 0.9719
