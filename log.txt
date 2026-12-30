@@ -1,0 +1,16 @@
+00:04.869  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO mercurio_d A 132.1
+CUADRO mercurio_d B 242.8
+CUADRO mercurio_d C 404.1
+00:04.051  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO mercurio_s A 138.1
+CUADRO mercurio_s B 252.2
+CUADRO mercurio_s C 422.6
+mercurio_d_A.jpg
+mercurio_d_B.jpg
+mercurio_d_C.jpg
+mercurio_d_fg.png
+mercurio_s_A.jpg
+mercurio_s_B.jpg
+mercurio_s_C.jpg
+mercurio_s_fg.png
