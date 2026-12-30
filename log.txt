@@ -1,0 +1,3 @@
+00:01.219  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_globo_042.jpg 9.9
+CUADRO fr/c_globo_043.jpg 9.6
