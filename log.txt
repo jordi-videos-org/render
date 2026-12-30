@@ -1,0 +1,12 @@
+28260
+28320
+28380
+total 61932
+drwxr-xr-x  2 runner runner     4096 Dec 30 21:11 .
+drwxr-xr-x 11 runner runner     4096 Dec 30 21:07 ..
+-rw-r--r--  1 runner runner 14216066 Dec 30 21:09 c20_041.mp4
+-rw-r--r--  1 runner runner 10868685 Dec 30 21:10 c22_041.mp4
+-rw-r--r--  1 runner runner  8500134 Dec 30 21:11 c24_041.mp4
+-rw-r--r--  1 runner runner  6823416 Dec 30 21:11 c26_041.mp4
+-rw-r--r--  1 runner runner 22986954 Dec 30 21:08 m041.mp4
+-rw-r--r--  1 runner runner        4 Dec 30 21:11 n041.txt
