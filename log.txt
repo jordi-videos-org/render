@@ -1,0 +1,73 @@
+00:02.082  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 72 32.7
+CUADRO 73 63.3
+CUADRO 74 94.0
+CUADRO 75 124.5
+CUADRO 76 155.0
+CUADRO 77 185.6
+CUADRO 78 216.1
+CUADRO 79 246.7
+CUADRO 80 277.6
+CUADRO 81 308.6
+CUADRO 82 339.3
+CUADRO 83 369.7
+CUADRO 84 400.0
+CUADRO 85 430.2
+CUADRO 86 460.5
+CUADRO 87 490.7
+CUADRO 88 521.0
+CUADRO 89 551.2
+CUADRO 90 581.5
+CUADRO 91 612.0
+CUADRO 92 642.4
+CUADRO 93 673.0
+CUADRO 94 703.2
+CUADRO 95 733.3
+CUADRO 96 763.3
+CUADRO 97 793.5
+CUADRO 98 823.7
+CUADRO 99 853.8
+CUADRO 100 883.8
+CUADRO 101 913.9
+CUADRO 102 944.1
+CUADRO 103 974.3
+CUADRO 104 1004.5
+CUADRO 105 1034.6
+CUADRO 106 1064.9
+CUADRO 107 1095.3
+nubes_d_v072.jpg
+nubes_d_v073.jpg
+nubes_d_v074.jpg
+nubes_d_v075.jpg
+nubes_d_v076.jpg
+nubes_d_v077.jpg
+nubes_d_v078.jpg
+nubes_d_v079.jpg
+nubes_d_v080.jpg
+nubes_d_v081.jpg
+nubes_d_v082.jpg
+nubes_d_v083.jpg
+nubes_d_v084.jpg
+nubes_d_v085.jpg
+nubes_d_v086.jpg
+nubes_d_v087.jpg
+nubes_d_v088.jpg
+nubes_d_v089.jpg
+nubes_d_v090.jpg
+nubes_d_v091.jpg
+nubes_d_v092.jpg
+nubes_d_v093.jpg
+nubes_d_v094.jpg
+nubes_d_v095.jpg
+nubes_d_v096.jpg
+nubes_d_v097.jpg
+nubes_d_v098.jpg
+nubes_d_v099.jpg
+nubes_d_v100.jpg
+nubes_d_v101.jpg
+nubes_d_v102.jpg
+nubes_d_v103.jpg
+nubes_d_v104.jpg
+nubes_d_v105.jpg
+nubes_d_v106.jpg
+nubes_d_v107.jpg
