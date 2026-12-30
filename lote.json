@@ -1,0 +1,1 @@
+[{"x":"sudo apt-get install -y -qq libcairo2 >/dev/null 2>&1; pip install -q cairosvg scipy >/dev/null 2>&1; python3 horna.py && bash cif.sh gh","o":"l1hh-0"}]
