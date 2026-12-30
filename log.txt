@@ -1,0 +1,6 @@
+cand None 11
+it 0 err max 0.08558 13
+it 5 err max 0.00844 15
+it 10 err max 0.00462 17
+AREA err max 0.0023 PA medio 0.00016 n 89 lleno 0.9339 huecos sueltos []
+hecho y1 43
