@@ -1,0 +1,4 @@
+00:01.034  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_spqr.png 3.3
+00:00.257  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/o_gladius.png 2.0
