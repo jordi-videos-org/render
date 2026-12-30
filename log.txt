@@ -1,0 +1,16 @@
+00:06.538  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO mercurio_s A 15.1
+CUADRO mercurio_s B 28.1
+CUADRO mercurio_s C 45.6
+00:01.945  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO venus_d A 19.0
+CUADRO venus_d B 34.5
+CUADRO venus_d C 55.6
+mercurio_s_A.jpg
+mercurio_s_B.jpg
+mercurio_s_C.jpg
+mercurio_s_fg.png
+venus_d_A.jpg
+venus_d_B.jpg
+venus_d_C.jpg
+venus_d_fg.png
