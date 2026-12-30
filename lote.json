@@ -1,0 +1,1 @@
+[{"x":". ./prep_r.sh; time bash trozo.sh escena.py 20 60","o":"r4p-0"},{"x":". ./prep_r.sh; time bash trozo.sh escena.py 4000 4040","o":"r4p-1"},{"x":". ./prep_r.sh; time bash trozo.sh escena.py 26400 26440","o":"r4p-2"}]
