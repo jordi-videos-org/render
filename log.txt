@@ -1,0 +1,51 @@
+node:fs:487
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/render/render/node_modules/flag-icons/flags/1x1/gb.svg'
+    at Object.readFileSync (node:fs:487:20)
+    at Module.cargaBola (file:///home/runner/work/render/render/nucleo.mjs:45:16)
+    at precarga (file:///home/runner/work/render/render/escena.mjs:30:321)
+    at async file:///home/runner/work/render/render/render.mjs:2:99 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/render/render/node_modules/flag-icons/flags/1x1/gb.svg'
+}
+
+Node.js v24.24.0
+node:fs:487
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/render/render/node_modules/flag-icons/flags/1x1/gb.svg'
+    at Object.readFileSync (node:fs:487:20)
+    at Module.cargaBola (file:///home/runner/work/render/render/nucleo.mjs:45:16)
+    at precarga (file:///home/runner/work/render/render/escena.mjs:30:321)
+    at async file:///home/runner/work/render/render/render.mjs:2:99 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/render/render/node_modules/flag-icons/flags/1x1/gb.svg'
+}
+
+Node.js v24.24.0
+node:fs:487
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/render/render/node_modules/flag-icons/flags/1x1/gb.svg'
+    at Object.readFileSync (node:fs:487:20)
+    at Module.cargaBola (file:///home/runner/work/render/render/nucleo.mjs:45:16)
+    at precarga (file:///home/runner/work/render/render/escena.mjs:30:321)
+    at async file:///home/runner/work/render/render/render.mjs:2:99 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/render/render/node_modules/flag-icons/flags/1x1/gb.svg'
+}
+
+Node.js v24.24.0
+Can't open "s.mp4" for reading, No such file or directory
+40A7E226AA7F0000:error:80000002:system library:BIO_new_file:No such file or directory:../crypto/bio/bss_file.c:67:calling fopen(s.mp4, rb)
+40A7E226AA7F0000:error:10000080:BIO routines:BIO_new_file:no such file:../crypto/bio/bss_file.c:75:
