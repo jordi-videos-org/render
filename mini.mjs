@@ -1,0 +1,8 @@
+import * as N from './nucleo.mjs';import {CAM,ESP,FX} from './escena.mjs';import fs from 'fs';const{txt,bola,mapa,icon,YEL}=N;
+const O='/mnt/user-data/outputs/221_usa_europa/';fs.mkdirSync(O,{recursive:true});
+for(const b of['us','pt','fr','gb','de','es','it'])await N.cargaBola(b);for(const i of['anger_symbol','snowflake','red_exclamation_mark'])await N.cargaIcono(i);
+const M=async(n,f)=>{const c=N.createCanvas(1920,1080),x=c.getContext('2d');N.setBase([1,0,0,1,0,0]);await f(x);fs.writeFileSync(O+n,c.toBuffer('image/jpeg',93))};
+const vin=x=>{const v=x.createRadialGradient(960,560,480,960,560,1200);v.addColorStop(0,'rgba(8,6,40,0)');v.addColorStop(1,'rgba(8,6,40,.5)');x.fillStyle=v;x.fillRect(0,0,1920,1080)};
+const T=(x,s,y=135,z=190)=>{const w=s.split('|');x.font=z+'px M9';const a=x.measureText(w[0]+' ').width,b=x.measureText(w[1]).width,X=960-(a+b)/2;txt(x,w[0],X,y,z,{align:'left',sw:.2});txt(x,w[1],X+a,y,z,{align:'left',sw:.2,fill:'#ffb300'})};
+await M('mini_A_wrong_house.jpg',x=>{mapa(x,{x:-14,y:-44.5,z:36},{k:1});vin(x);bola(x,{c:'fr',x:1610,y:470,r:165,e:'big'});bola(x,{c:'gb',x:1230,y:430,r:160,e:'angry'});bola(x,{c:'es',x:1700,y:830,r:185,e:'big'});bola(x,{c:'pt',x:1290,y:800,r:215,e:'big',rot:.12});bola(x,{c:'us',x:560,y:735,r:300,e:'happy',rot:.05});T(x,'WRONG|HOUSE',118,175)});
+await M('mini_C_go_home.jpg',x=>{mapa(x,{x:4,y:-50,z:27},{k:1,nieve:.9});vin(x);bola(x,{c:'us',x:960,y:745,r:245,e:'cry'});bola(x,{c:'pt',x:300,y:560,r:200,e:'angry',hat:'snow'});bola(x,{c:'gb',x:520,y:860,r:190,e:'angry'});bola(x,{c:'de',x:1400,y:860,r:190,e:'angry',hat:'snow'});bola(x,{c:'fr',x:1620,y:560,r:200,e:'angry',hat:'snow'});if(FX.snow)FX.snow.f(x,{t:2,u:.5,d:2,T:2,f:120});T(x,'GO|HOME!',118,185)});
