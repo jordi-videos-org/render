@@ -1,0 +1,41 @@
+195
+                                                   ~~~~~~~^^^
+  File "/home/runner/work/render/render/mundos.py", line 346, in bolita2
+    a=bolita(c).copy(); d=a.shape[0]; S=ca.ImageSurface.create_for_data(memoryview(np.ascontiguousarray(a)),ca.FORMAT_ARGB32,d,d); cx=ca.Context(S); r=d/2; cx.set_line_cap(ca.LINE_CAP_ROUND); cx.set_source_rgb(.10,.04,.05); cx.set_line_width(5.2*Z)
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/surfaces.py", line 739, in create_for_data
+    return cls(format, width, height, data, stride)
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/surfaces.py", line 726, in __init__
+    raise ValueError('Got a %d bytes buffer, needs at least %d.'
+                     % (length, stride * height))
+ValueError: Got a 98 bytes buffer, needs at least 38416.
+Traceback (most recent call last):
+  File "/home/runner/work/render/render/render.py", line 17, in <module>
+    try: cv2.imwrite(f'{sys.argv[2]}/{float(a):07.2f}.jpg',cv2.resize(fot(float(a)),(1920,1080),interpolation=cv2.INTER_AREA) if os.environ.get('MED') else fot(float(a)),[1,90]); print(a,round(time.time()-z,2),flush=True)
+                                                                      ~~~^^^^^^^^^^
+  File "/home/runner/work/render/render/render.py", line 7, in fot
+    s=[x for x in T_['S'] if x['t0']<=t+1e-6][-1]; F=cuadro(t) if s['k']=='mapa' or esc3 is None else esc3.cuadro(t); u=t-s['t0']; i=T_['S'].index(s)
+                                                     ~~~~~~^^^
+  File "/home/runner/work/render/render/mundos.py", line 365, in cuadro
+    ring(F,cam,t,0,Rp,LF); LQ=[]; dm=0.
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/render/render/mundos.py", line 343, in ring
+    k=FOCO/(1+cam.al-z); e=back((t-tk)/.35); pon(F,bolita2(c),cam.ox+x*k*(1-.35*(1-min(e,1))),cam.oy-(yy_-.02)*k-abs(math.sin(t*5+i*1.7))*16*Z,(.62+.75*(k*(1+cam.al)/FOCO-.55))*max(e,.02)*(1.35 if n<9 else 1.),1. if g else .8)
+                                                   ~~~~~~~^^^
+  File "/home/runner/work/render/render/mundos.py", line 346, in bolita2
+    a=bolita(c).copy(); d=a.shape[0]; S=ca.ImageSurface.create_for_data(memoryview(np.ascontiguousarray(a)),ca.FORMAT_ARGB32,d,d); cx=ca.Context(S); r=d/2; cx.set_line_cap(ca.LINE_CAP_ROUND); cx.set_source_rgb(.10,.04,.05); cx.set_line_width(5.2*Z)
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/surfaces.py", line 739, in create_for_data
+    return cls(format, width, height, data, stride)
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/surfaces.py", line 726, in __init__
+    raise ValueError('Got a %d bytes buffer, needs at least %d.'
+                     % (length, stride * height))
+ValueError: Got a 98 bytes buffer, needs at least 38416.
+ERR 368.43
+ERR 371.8
+375.17 1.38
+378.54 0.56
+381.91 0.37
+385.28 0.34
+388.65 0.41
+392.02 0.24
