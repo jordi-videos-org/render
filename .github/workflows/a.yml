@@ -1,0 +1,15 @@
+name: l2emb
+on: {push: {branches: ["l2emb-*"]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: l2asr-e4, path: src}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu; pip install -q "setuptools<80" resemblyzer; TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1 python3 emb.py; cd o; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/l2e-eua
