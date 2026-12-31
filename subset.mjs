@@ -1,0 +1,3 @@
+import fs from 'fs';import * as N from './nucleo.mjs';import{PL,ESP}from'./escena.mjs';const W=process.argv[2]+'/';const I=new Set(),B=new Set();for(const p of PL){p.ic.forEach(i=>I.add(i.n));p.b.forEach(b=>B.add(b.c))}for(const e of Object.values(ESP)){(e.iconos||[]).forEach(i=>I.add(i));(e.bolas||[]).forEach(b=>B.add(b))}
+const J=JSON.parse(fs.readFileSync('/home/claude/vis/m/node_modules/@iconify-json/fluent-emoji/icons.json')),o={width:J.width,height:J.height,icons:{}};for(const i of I){const k=N.iconoBody(i);if(!k)throw Error('icono '+i);o.icons[k]=J.icons[k]}fs.writeFileSync(W+'iconos.json',JSON.stringify(o));
+for(const b of B)if(b!='ak')fs.copyFileSync(`node_modules/flag-icons/flags/1x1/${b}.svg`,W+'banderas/'+b+'.svg');
