@@ -1,0 +1,14 @@
+name: hd
+on: {push: {branches: ["hdin-*"]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {x: [0, 1, 2]}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu; pip install -q spandrel pillow numpy
+          curl -sSfL -o m.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth
+          python3 hd.py ${{ matrix.x }}; cd o; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/hdout-sm1-${{ matrix.x }}
